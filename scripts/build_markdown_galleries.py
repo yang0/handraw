@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate pure-English STYLES.md, LAYOUTS.md, and COLORS.md for GitHub browsing."""
+"""Generate STYLES.md, STYLES_CATALOG.md, LAYOUTS.md, and COLORS.md for GitHub browsing."""
 from __future__ import annotations
 
 import json
@@ -80,8 +80,8 @@ def build_styles_md() -> None:
                 ref = s.get("reference", "")
                 traits = s.get("traits", "").replace("|", "&#124;").replace("\n", "<br>")
                 cell = f"<img src='images/individual/{cat}/{num}.webp' width='220' alt='{num} {gen_name}'><br>**{num}** · {gen_name}"
-                if ref:
-                    cell += f"<br><sub>School: {ref}</sub>"
+                if ref and ref.strip().lower() != gen_name.strip().lower():
+                    cell += f"<br><sub>Aesthetic: {ref}</sub>"
                 if traits:
                     cell += f"<br><details><summary>View Traits</summary><br>{traits}</details>"
                 row_cells.append(cell)
@@ -93,6 +93,35 @@ def build_styles_md() -> None:
 
     (ROOT / "STYLES.md").write_text("\n".join(lines).strip() + "\n", encoding="utf-8")
     print(f"Built STYLES.md ({total_styles} styles)")
+
+
+def build_styles_catalog_md() -> None:
+    styles = json.loads(STYLES_JSON.read_text(encoding="utf-8"))
+    total_styles = len(styles)
+    lines = [
+        f"# Handraw Visual Style Catalog ({total_styles} Curated Styles)",
+        "",
+        "> Organized into 9 independent categories (`FA`–`FI`). Every entry uses copyright-safe visual descriptors and English art-direction traits.",
+        "",
+    ]
+    for cat_id, title, _ in STYLE_CATEGORIES:
+        cat_styles = [s for s in styles if s["number"].startswith(f"{cat_id}-")]
+        if not cat_styles:
+            continue
+        lines.append(f"## {cat_id} · {title}")
+        lines.append("")
+        lines.append("| ID · Aesthetic | Style Name | Core Visual Traits |")
+        lines.append("|---|---|---|")
+        for s in cat_styles:
+            num = s["number"]
+            ref = s.get("reference", "").replace("|", "&#124;")
+            gen_name = s.get("generation_name", "").replace("|", "&#124;")
+            traits = s.get("traits", "").replace("|", "&#124;").replace("\n", " ")
+            lines.append(f"| `{num}` · {ref} | {gen_name} | {traits} |")
+        lines.append("")
+
+    (ROOT / "STYLES_CATALOG.md").write_text("\n".join(lines).strip() + "\n", encoding="utf-8")
+    print(f"Built STYLES_CATALOG.md ({total_styles} styles)")
 
 
 def build_layouts_md() -> None:
@@ -114,8 +143,8 @@ def build_layouts_md() -> None:
          "Clear hierarchical logic and visual data structures for explainers, comparison matrices, timelines, and step-by-step guides."),
         ("comic-storyboard", f"3. Comic Storyboards ({counts['comic-storyboard']} Layouts)",
          "Multi-panel sequential storytelling with clear camera pacing for comic strips, webtoons, and visual essays."),
-        ("ip-character", f"4. IP & Mascot Design ({counts['ip-character']} Layouts)",
-         "Character turnaround sheets, expression grids, outfit studies, and mascot brand specifications."),
+        ("ip-character", f"4. Characters & Mascots ({counts['ip-character']} Layouts)",
+         "Character turnaround sheets, expression packs, wardrobe studies, and brand mascot specifications."),
         ("ecommerce", f"5. E-commerce ({counts['ecommerce']} Layouts)",
          "Product hero frames, exploded hardware callouts, lifestyle scenes, and comparison graphics."),
         ("logo", f"6. Logo Design ({counts['logo']} Layouts)",
@@ -123,9 +152,9 @@ def build_layouts_md() -> None:
     ]
 
     lines = [
-        f"# Handraw Layout Composition Visual Sheet ({len(layouts)} Layouts)",
+        f"# Handraw Layout Gallery ({len(layouts)} Layouts)",
         "",
-        f"> Visual previews and deterministic prompts for all **{len(layouts)} layout compositions** across Social Cards, Infographics, Comic Storyboards, IP Design, E-commerce, and Logo Design. Reference any layout ID (e.g., `SC-001`, `IG-003`, `SB-001`, `IP-001`, `EC-001`, `LG-001`) to control framing and visual hierarchy.",
+        f"> Visual previews and deterministic prompts for all **{len(layouts)} layout compositions** across Social Cards, Infographics, Comic Storyboards, Characters & Mascots, E-commerce, and Logo Design. Reference any layout ID (e.g., `SC-001`, `IG-003`, `SB-001`, `IP-001`, `EC-001`, `LG-001`) to control framing and visual hierarchy.",
         "",
         "## Table of Contents",
         "",
@@ -170,8 +199,8 @@ def build_colors_md() -> None:
     colors = json.loads(COLORS_JSON.read_text(encoding="utf-8"))
     sheets = [
         (1, "Classic Blue (6 Colors)", "Calm, rational, and timeless blue tones for editorial, tech, nocturnal, and ocean scenes."),
-        (2, "Fresh Green (6 Colors)", "Natural, restorative green tones for wellness, botanical, food, and outdoor themes."),
-        (3, "Classic Red & Vintage (6 Colors)", "Rich classical vermilion, crimson, and heritage reds for dramatic accents and vintage posters."),
+        (2, "Aqua & Fresh Green (6 Colors)", "Natural, restorative aqua and green tones for wellness, botanical, food, and outdoor themes."),
+        (3, "Deep Green & Heritage Red (6 Colors)", "Deep woodland greens paired with classical vermilion, crimson, and heritage reds for dramatic accents and vintage posters."),
         (4, "Romantic Pink & Purple (6 Colors)", "Expressive blush, violet, and dusk gradients for lifestyle, poetry, and dreamlike artwork."),
         (5, "Warm Sun & Earth (6 Colors)", "Sunlit ochre, terracotta, and cozy coffee neutrals for warm daily life and autumn scenes."),
         (6, "Classic Neutral Tones (6 Colors)", "Restrained charcoal, ivory, taupe, and slate neutrals for architectural clarity and minimalism."),
@@ -222,6 +251,7 @@ def build_colors_md() -> None:
 
 def main() -> None:
     build_styles_md()
+    build_styles_catalog_md()
     build_layouts_md()
     build_colors_md()
 

@@ -76,18 +76,18 @@
     "sheet": 2,
     "category": "green",
     "category_name": "Fresh Green",
-    "name": "Robin Egg Turquoise",
+    "name": "Robin's Egg Turquoise",
     "hex": "#81D8D0",
     "quote": "A SWEETER LIFE",
     "image": "../../../images/colors/C-07.webp",
     "sheet_image": "../../../images/colors/sheet_02.webp",
-    "prompt": "Theme color: Robin Egg Turquoise."
+    "prompt": "Theme color: Robin's Egg Turquoise."
   },
   {
     "id": "C-08",
     "sheet": 2,
-    "category": "green",
-    "category_name": "Fresh Green",
+    "category": "blue",
+    "category_name": "Classic Blue",
     "name": "Cerulean Blue",
     "hex": "#2A85B8",
     "quote": "A LIGHTER SUMMER",
@@ -138,7 +138,7 @@
     "category_name": "Fresh Green",
     "name": "Olive Green",
     "hex": "#6B7F46",
-    "quote": "A RICHER LIFE",
+    "quote": "GROUNDED WARMTH",
     "image": "../../../images/colors/C-12.webp",
     "sheet_image": "../../../images/colors/sheet_02.webp",
     "prompt": "Theme color: Olive Green."
@@ -146,11 +146,11 @@
   {
     "id": "C-13",
     "sheet": 3,
-    "category": "red",
-    "category_name": "Classic Red & Vintage",
+    "category": "green",
+    "category_name": "Fresh Green",
     "name": "Veronese Green",
     "hex": "#3B7A57",
-    "quote": "A MORE TIMELESS YOU",
+    "quote": "TIMELESS POISE",
     "image": "../../../images/colors/C-13.webp",
     "sheet_image": "../../../images/colors/sheet_03.webp",
     "prompt": "Theme color: Veronese Green."
@@ -158,8 +158,8 @@
   {
     "id": "C-14",
     "sheet": 3,
-    "category": "red",
-    "category_name": "Classic Red & Vintage",
+    "category": "green",
+    "category_name": "Fresh Green",
     "name": "Forest Green",
     "hex": "#224B36",
     "quote": "A QUIETER WORLD",
@@ -186,7 +186,7 @@
     "category_name": "Classic Red & Vintage",
     "name": "Vermilion Scarlet",
     "hex": "#C8102E",
-    "quote": "A BRIGHTER TOGETHER",
+    "quote": "BRIGHTER TOGETHER",
     "image": "../../../images/colors/C-16.webp",
     "sheet_image": "../../../images/colors/sheet_03.webp",
     "prompt": "Theme color: Vermilion Scarlet."
@@ -198,7 +198,7 @@
     "category_name": "Classic Red & Vintage",
     "name": "Burgundy",
     "hex": "#72162A",
-    "quote": "A RICHER LIFE",
+    "quote": "DEEP VELVET GRACE",
     "image": "../../../images/colors/C-17.webp",
     "sheet_image": "../../../images/colors/sheet_03.webp",
     "prompt": "Theme color: Burgundy."
@@ -294,7 +294,7 @@
     "category_name": "Warm Sun & Earth",
     "name": "Saddle Tangerine",
     "hex": "#F37021",
-    "quote": "A RICHER LIFE",
+    "quote": "BOLD CITRUS SPIRIT",
     "image": "../../../images/colors/C-25.webp",
     "sheet_image": "../../../images/colors/sheet_05.webp",
     "prompt": "Theme color: Saddle Tangerine."
@@ -354,7 +354,7 @@
     "category_name": "Warm Sun & Earth",
     "name": "Ivory",
     "hex": "#F5F0E6",
-    "quote": "A PURER BEAUTY",
+    "quote": "QUIET LUMINOUS WARMTH",
     "image": "../../../images/colors/C-30.webp",
     "sheet_image": "../../../images/colors/sheet_05.webp",
     "prompt": "Theme color: Ivory."
@@ -364,12 +364,12 @@
     "sheet": 6,
     "category": "neutral",
     "category_name": "Classic Neutral Tones",
-    "name": "Payne's Grey",
+    "name": "Payne's Gray",
     "hex": "#536878",
-    "quote": "A CALMER MIND",
+    "quote": "QUIET HORIZON",
     "image": "../../../images/colors/C-31.webp",
     "sheet_image": "../../../images/colors/sheet_06.webp",
-    "prompt": "Theme color: Payne's Grey."
+    "prompt": "Theme color: Payne's Gray."
   },
   {
     "id": "C-32",
@@ -388,12 +388,12 @@
     "sheet": 6,
     "category": "neutral",
     "category_name": "Classic Neutral Tones",
-    "name": "Warm Grey",
+    "name": "Warm Gray",
     "hex": "#8C857B",
-    "quote": "A KINDER HOME",
+    "quote": "SOFT ARCHITECTURAL CALM",
     "image": "../../../images/colors/C-33.webp",
     "sheet_image": "../../../images/colors/sheet_06.webp",
-    "prompt": "Theme color: Warm Grey."
+    "prompt": "Theme color: Warm Gray."
   },
   {
     "id": "C-34",
@@ -402,7 +402,7 @@
     "category_name": "Classic Neutral Tones",
     "name": "Cream White",
     "hex": "#FBF8F1",
-    "quote": "A PURER BEAUTY",
+    "quote": "PURE CANVAS LIGHT",
     "image": "../../../images/colors/C-34.webp",
     "sheet_image": "../../../images/colors/sheet_06.webp",
     "prompt": "Theme color: Cream White."

@@ -16,7 +16,7 @@ Analyze narrative structure, pace visual anchors evenly (`400–1,200` words apa
 
 Enforce four hard rules whenever illustrating educational content:
 1. **No Physical Desk Props or Miniature Diorama Clutter**: Never add wooden desks, coffee mugs, chalkboards, bokeh lighting, or knolling trinkets behind charts. Keep 100% of the canvas focused on crisp geometric information hierarchy on clean paper or solid light backgrounds.
-2. **No Unrelated Mascot Fairy Characters**: Diagrams communicate through spatial geometry, comparison columns (`IG-004`), step sequences (`IG-008`), funnels (`IG-013`), pyramids (`IG-001`), and annotated callouts (`IG-002`)—not cartoon figures posing beside flipcharts.
+2. **No Decorative Mascots or Clip-Art Characters**: Diagrams communicate through spatial geometry, comparison columns (`IG-004`), step sequences (`IG-008`), funnels (`IG-013`), pyramids (`IG-001`), and annotated callouts (`IG-002`)—not cartoon characters posing beside flipcharts.
 3. **Zero Knowledge Loss on Formulas & Metrics**: Never strip mathematical formulas, thresholds, weights, or concrete metrics when pruning prose (`replace_text` / `simplified_prose`). Render exact numbers inside diagram nodes AND preserve key equations/numbers in concise prose summaries.
 4. **True Visual Metaphors**: Map hierarchy transitions to ladders/pyramids (`IG-001`, `IG-010`), conversion drops to funnels (`IG-013`), trade-offs to dual columns (`IG-004`), and system architectures to center callouts (`IG-002`).
 

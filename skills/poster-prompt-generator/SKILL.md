@@ -5,7 +5,7 @@ description: Structured 8-field AI poster architect deep-linked with all 329 Han
 
 # Poster Prompt Generator
 
-Build editorial poster prompts built for modern multimodal image generators (`GPT Image 2.6`, `GPT Image 2`, etc.) without verbose camera clutter.
+Craft editorial poster prompts tailored for modern multimodal image generators (`GPT Image 2.6`, `GPT Image 2`, etc.) without verbose camera clutter.
 
 ---
 
@@ -20,8 +20,8 @@ Build editorial poster prompts built for modern multimodal image generators (`GP
   5. **Emotional Tone**: Primary atmospheric keywords
   6. **Theme Color(s)**: Single, duotone, or triadic selections from `C-01`–`C-36`
   7. **Editorial Direction**: Layout and typographic discipline (e.g., `Swiss Modernist Bold Typography Poster`)
-  8. **Artistic Style**: Resolved via `skills/handraw/scripts/resolve_reference.py` (`Style name`, `Reference visual school`, positive `Core style traits`, plus reference path if required by model)
-- **Native Typography Mandate**: Because posters depend on interplay between illustration and headline hierarchy, always append the graphic-text composition suffix (`--mode graphic-text`).
+  8. **Artistic Style**: Resolved via `skills/handraw/scripts/resolve_reference.py` (`Style name`, `Reference aesthetic`, positive `Core style traits`, plus reference path if required by model)
+- **Native Typography Mandate**: Because posters depend on interplay between illustration and headline hierarchy, always enable integrated typography (`--mode text-image` or `--mode graphic-text`).
 
 ---
 
@@ -31,6 +31,6 @@ Build editorial poster prompts built for modern multimodal image generators (`GP
 python skills/handraw/scripts/prompt_style.py \
   --style FE-005 \
   --color C-26 \
-  --mode graphic-text \
+  --mode text-image \
   --theme "Autumn Botanical Harvest Market · Oct 18 · Covent Garden"
 ```

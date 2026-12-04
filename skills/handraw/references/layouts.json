@@ -18,12 +18,12 @@
   {
     "id": "SB-002",
     "category": "comic-storyboard",
-    "name": "Four-Panel Kish\u014dtenketsu",
+    "name": "Four-Panel Kishōtenketsu",
     "image": "../../../images/layouts/comic-storyboards/SB-002.webp",
     "prompt_file": "layouts/SB-002.md",
     "keywords": [
       "Comic Storyboard",
-      "Four-Panel Kish\u014dtenketsu",
+      "Four-Panel Kishōtenketsu",
       "Four-Panel",
       "Kish",
       "tenketsu",
@@ -1138,7 +1138,7 @@
   {
     "id": "EC-001",
     "category": "ecommerce",
-    "name": "Single Product Hero Image",
+    "name": "Single Product Hero",
     "image": "../../../images/layouts/ecommerce/EC-001.webp",
     "prompt_file": "layouts/EC-001.md",
     "keywords": [
@@ -1154,7 +1154,7 @@
   {
     "id": "EC-002",
     "category": "ecommerce",
-    "name": "Multi-Angle Display Image",
+    "name": "Multi-Angle Product Showcase",
     "image": "../../../images/layouts/ecommerce/EC-002.webp",
     "prompt_file": "layouts/EC-002.md",
     "keywords": [
@@ -1170,7 +1170,7 @@
   {
     "id": "EC-003",
     "category": "ecommerce",
-    "name": "Detail Closeup Image",
+    "name": "Macro Detail Close-Up",
     "image": "../../../images/layouts/ecommerce/EC-003.webp",
     "prompt_file": "layouts/EC-003.md",
     "keywords": [
@@ -1186,7 +1186,7 @@
   {
     "id": "EC-004",
     "category": "ecommerce",
-    "name": "Packaging / Set / Contents Display Image",
+    "name": "What's in the Box & Kit Breakdown",
     "image": "../../../images/layouts/ecommerce/EC-004.webp",
     "prompt_file": "layouts/EC-004.md",
     "keywords": [
@@ -1202,7 +1202,7 @@
   {
     "id": "EC-005",
     "category": "ecommerce",
-    "name": "Feature Callout Image",
+    "name": "Feature Callout Graphic",
     "image": "../../../images/layouts/ecommerce/EC-005.webp",
     "prompt_file": "layouts/EC-005.md",
     "keywords": [
@@ -1218,7 +1218,7 @@
   {
     "id": "EC-006",
     "category": "ecommerce",
-    "name": "Function Demonstration Image",
+    "name": "How It Works Demonstration",
     "image": "../../../images/layouts/ecommerce/EC-006.webp",
     "prompt_file": "layouts/EC-006.md",
     "keywords": [
@@ -1234,7 +1234,7 @@
   {
     "id": "EC-007",
     "category": "ecommerce",
-    "name": "Specification & Dimension Image",
+    "name": "Specs & Dimensions Sheet",
     "image": "../../../images/layouts/ecommerce/EC-007.webp",
     "prompt_file": "layouts/EC-007.md",
     "keywords": [
@@ -1250,7 +1250,7 @@
   {
     "id": "EC-008",
     "category": "ecommerce",
-    "name": "Material / Structure Exploded Image",
+    "name": "Exploded Material & Structure View",
     "image": "../../../images/layouts/ecommerce/EC-008.webp",
     "prompt_file": "layouts/EC-008.md",
     "keywords": [
@@ -1266,7 +1266,7 @@
   {
     "id": "EC-009",
     "category": "ecommerce",
-    "name": "Lifestyle Scenario Image",
+    "name": "Lifestyle Scene Showcase",
     "image": "../../../images/layouts/ecommerce/EC-009.webp",
     "prompt_file": "layouts/EC-009.md",
     "keywords": [
@@ -1282,7 +1282,7 @@
   {
     "id": "EC-010",
     "category": "ecommerce",
-    "name": "In-Use Demonstration Image",
+    "name": "In-Use Demonstration",
     "image": "../../../images/layouts/ecommerce/EC-010.webp",
     "prompt_file": "layouts/EC-010.md",
     "keywords": [
@@ -1298,7 +1298,7 @@
   {
     "id": "EC-011",
     "category": "ecommerce",
-    "name": "Multi-Scenario Application Image",
+    "name": "Multi-Scenario Use Cases",
     "image": "../../../images/layouts/ecommerce/EC-011.webp",
     "prompt_file": "layouts/EC-011.md",
     "keywords": [
@@ -1314,7 +1314,7 @@
   {
     "id": "EC-012",
     "category": "ecommerce",
-    "name": "Usage Steps / Tutorial Image",
+    "name": "Step-by-Step Usage Guide",
     "image": "../../../images/layouts/ecommerce/EC-012.webp",
     "prompt_file": "layouts/EC-012.md",
     "keywords": [
@@ -1330,7 +1330,7 @@
   {
     "id": "EC-013",
     "category": "ecommerce",
-    "name": "Comparative Advantage Image",
+    "name": "Competitive Comparison Card",
     "image": "../../../images/layouts/ecommerce/EC-013.webp",
     "prompt_file": "layouts/EC-013.md",
     "keywords": [
@@ -1346,7 +1346,7 @@
   {
     "id": "EC-014",
     "category": "ecommerce",
-    "name": "Model / SKU Comparison Image",
+    "name": "Model & SKU Comparison Chart",
     "image": "../../../images/layouts/ecommerce/EC-014.webp",
     "prompt_file": "layouts/EC-014.md",
     "keywords": [
@@ -1362,7 +1362,7 @@
   {
     "id": "EC-015",
     "category": "ecommerce",
-    "name": "Fit / Selection Guide Image",
+    "name": "Fit & Buying Guide",
     "image": "../../../images/layouts/ecommerce/EC-015.webp",
     "prompt_file": "layouts/EC-015.md",
     "keywords": [
@@ -1378,7 +1378,7 @@
   {
     "id": "EC-016",
     "category": "ecommerce",
-    "name": "FAQ / Precautions Image",
+    "name": "FAQ & Care Guide",
     "image": "../../../images/layouts/ecommerce/EC-016.webp",
     "prompt_file": "layouts/EC-016.md",
     "keywords": [
@@ -1394,7 +1394,7 @@
   {
     "id": "EC-017",
     "category": "ecommerce",
-    "name": "Quality & Craftsmanship Explanatory Image",
+    "name": "Craftsmanship & Materials Story",
     "image": "../../../images/layouts/ecommerce/EC-017.webp",
     "prompt_file": "layouts/EC-017.md",
     "keywords": [
@@ -1410,7 +1410,7 @@
   {
     "id": "EC-018",
     "category": "ecommerce",
-    "name": "Certification & Data Proof Image",
+    "name": "Certifications & Lab Proof",
     "image": "../../../images/layouts/ecommerce/EC-018.webp",
     "prompt_file": "layouts/EC-018.md",
     "keywords": [
@@ -1426,7 +1426,7 @@
   {
     "id": "EC-019",
     "category": "ecommerce",
-    "name": "Review & Word-of-Mouth Image",
+    "name": "Customer Reviews & Social Proof",
     "image": "../../../images/layouts/ecommerce/EC-019.webp",
     "prompt_file": "layouts/EC-019.md",
     "keywords": [
@@ -1442,7 +1442,7 @@
   {
     "id": "EC-020",
     "category": "ecommerce",
-    "name": "Brand & Origin Story Image",
+    "name": "Brand & Origin Story",
     "image": "../../../images/layouts/ecommerce/EC-020.webp",
     "prompt_file": "layouts/EC-020.md",
     "keywords": [
@@ -1458,7 +1458,7 @@
   {
     "id": "EC-021",
     "category": "ecommerce",
-    "name": "New Arrival Launch Image",
+    "name": "New Arrival Launch Banner",
     "image": "../../../images/layouts/ecommerce/EC-021.webp",
     "prompt_file": "layouts/EC-021.md",
     "keywords": [
@@ -1474,7 +1474,7 @@
   {
     "id": "EC-022",
     "category": "ecommerce",
-    "name": "Promotion & Sales Event Image",
+    "name": "Promo & Sale Announcement",
     "image": "../../../images/layouts/ecommerce/EC-022.webp",
     "prompt_file": "layouts/EC-022.md",
     "keywords": [
@@ -1490,7 +1490,7 @@
   {
     "id": "EC-023",
     "category": "ecommerce",
-    "name": "Content Seeding & UGC Image",
+    "name": "Creator UGC & Community Spotlight",
     "image": "../../../images/layouts/ecommerce/EC-023.webp",
     "prompt_file": "layouts/EC-023.md",
     "keywords": [
@@ -1506,7 +1506,7 @@
   {
     "id": "EC-024",
     "category": "ecommerce",
-    "name": "Key Visual & Hero Art (KV)",
+    "name": "Campaign Hero Banner",
     "image": "../../../images/layouts/ecommerce/EC-024.webp",
     "prompt_file": "layouts/EC-024.md",
     "keywords": [
@@ -2130,7 +2130,7 @@
   {
     "id": "IP-001",
     "category": "ip-character",
-    "name": "IP Positioning Card",
+    "name": "Character Positioning Sheet",
     "image": "../../../images/layouts/ip-characters/IP-001.webp",
     "prompt_file": "layouts/IP-001.md",
     "keywords": [
@@ -2162,7 +2162,7 @@
   {
     "id": "IP-003",
     "category": "ip-character",
-    "name": "16-Grid Character Reaction Sticker Sheet",
+    "name": "16-Expression Reaction Sticker Pack",
     "image": "../../../images/layouts/ip-characters/IP-003.webp",
     "prompt_file": "layouts/IP-003.md",
     "keywords": [
@@ -2178,7 +2178,7 @@
   {
     "id": "IP-004",
     "category": "ip-character",
-    "name": "IP Outfit & Props Card",
+    "name": "Wardrobe & Signature Props Sheet",
     "image": "../../../images/layouts/ip-characters/IP-004.webp",
     "prompt_file": "layouts/IP-004.md",
     "keywords": [
@@ -2194,7 +2194,7 @@
   {
     "id": "IP-005",
     "category": "ip-character",
-    "name": "IP Content Communication Showcase Card",
+    "name": "Character Editorial & Content Showcase",
     "image": "../../../images/layouts/ip-characters/IP-005.webp",
     "prompt_file": "layouts/IP-005.md",
     "keywords": [
@@ -2210,7 +2210,7 @@
   {
     "id": "IP-006",
     "category": "ip-character",
-    "name": "IP Character Family Lineup Card",
+    "name": "Character Cast & Family Lineup",
     "image": "../../../images/layouts/ip-characters/IP-006.webp",
     "prompt_file": "layouts/IP-006.md",
     "keywords": [
@@ -2226,7 +2226,7 @@
   {
     "id": "IP-007",
     "category": "ip-character",
-    "name": "IP Commercial Mockup Card",
+    "name": "Merchandise & Brand Mockup Sheet",
     "image": "../../../images/layouts/ip-characters/IP-007.webp",
     "prompt_file": "layouts/IP-007.md",
     "keywords": [
@@ -2242,7 +2242,7 @@
   {
     "id": "IP-008",
     "category": "ip-character",
-    "name": "IP Character Relationship Card",
+    "name": "Character Relationship Map",
     "image": "../../../images/layouts/ip-characters/IP-008.webp",
     "prompt_file": "layouts/IP-008.md",
     "keywords": [
@@ -2258,7 +2258,7 @@
   {
     "id": "IP-009",
     "category": "ip-character",
-    "name": "IP Character A Day in the Life Photo Album",
+    "name": "Day-in-the-Life Photo Album",
     "image": "../../../images/layouts/ip-characters/IP-009.webp",
     "prompt_file": "layouts/IP-009.md",
     "keywords": [
@@ -2274,7 +2274,7 @@
   {
     "id": "IP-010",
     "category": "ip-character",
-    "name": "IP Character Social Feed Card",
+    "name": "Character Social Feed Mockup",
     "image": "../../../images/layouts/ip-characters/IP-010.webp",
     "prompt_file": "layouts/IP-010.md",
     "keywords": [
@@ -2290,7 +2290,7 @@
   {
     "id": "IP-011",
     "category": "ip-character",
-    "name": "IP Character Messaging Group Chat Card",
+    "name": "Character Group Chat Thread",
     "image": "../../../images/layouts/ip-characters/IP-011.webp",
     "prompt_file": "layouts/IP-011.md",
     "keywords": [
@@ -2306,7 +2306,7 @@
   {
     "id": "IP-012",
     "category": "ip-character",
-    "name": "IP Character Creator Profile Card",
+    "name": "Character Creator Profile Card",
     "image": "../../../images/layouts/ip-characters/IP-012.webp",
     "prompt_file": "layouts/IP-012.md",
     "keywords": [
@@ -2322,7 +2322,7 @@
   {
     "id": "IP-013",
     "category": "ip-character",
-    "name": "IP Signature Poses & Action Lines Card",
+    "name": "Signature Poses & Action Lines Sheet",
     "image": "../../../images/layouts/ip-characters/IP-013.webp",
     "prompt_file": "layouts/IP-013.md",
     "keywords": [

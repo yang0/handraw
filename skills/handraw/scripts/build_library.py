@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the pure-English adaptive waterfall style gallery from styles.json."""
+"""Build the adaptive waterfall style gallery from styles.json."""
 from __future__ import annotations
 
 import html
@@ -87,17 +87,23 @@ def gallery_html(styles: list[dict[str, str]]) -> str:
             ref = s["reference"]
             traits = s["traits"]
             img_src = individual_image_path(num)
+            ref_html = (
+                f'<span class="style-ref">{html.escape(ref)}</span>'
+                if ref and ref.strip().lower() != gen_name.strip().lower()
+                else ""
+            )
+            title_suffix = f" ({html.escape(ref, quote=True)})" if ref and ref.strip().lower() != gen_name.strip().lower() else ""
             g_cards.append(
                 f'<button class="style-card" type="button" data-number="{num}" data-group="{g}" '
                 f'data-image="{img_src}" data-name="{html.escape(gen_name, quote=True)}" '
                 f'data-reference="{html.escape(ref, quote=True)}" data-traits="{html.escape(traits, quote=True)}" '
-                f'title="#{num} · {html.escape(gen_name, quote=True)} ({html.escape(ref, quote=True)})" '
+                f'title="#{num} · {html.escape(gen_name, quote=True)}{title_suffix}" '
                 f'aria-label="View #{num} {html.escape(gen_name, quote=True)}">'
                 f'<img src="{img_src}"{img_dim_attrs(img_src)} alt="#{num} {html.escape(gen_name, quote=True)}" loading="lazy">'
                 f'<span class="style-info"><span class="style-header"><span class="style-num">#{num}</span>'
                 f'<span class="style-group-pill">{g}</span></span>'
                 f'<span class="style-name">{html.escape(gen_name)}</span>'
-                f'<span class="style-ref">{html.escape(ref)}</span></span></button>'
+                f'{ref_html}</span></button>'
             )
         title = GROUP_LABELS.get(g, g)
         first_cls = " is-first" if idx == 0 else ""
@@ -111,7 +117,7 @@ def gallery_html(styles: list[dict[str, str]]) -> str:
 
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Handraw Style Visual Gallery</title>
+<title>Handraw Style Gallery</title>
 {BRAND_HEAD_TAGS}
 <script src="index-thumbnails.js"></script>{IMAGE_FALLBACK_SCRIPT}
 <style>
@@ -142,7 +148,7 @@ dialog#preview{{width:min(94vw,960px);max-height:92vh;overflow-y:auto;padding:18
 </header>
 <main data-local-version="{version}" data-remote-version-url="{REMOTE_VERSION_URL}">
 <div class="gallery-title-bar">
-<h1>Handraw Style Visual Gallery</h1>
+<h1>Handraw Style Gallery</h1>
 <div class="size-switcher" role="group" aria-label="Thumbnail Size">
 <span class="size-label">Size</span>
 <div class="size-btn-group">
@@ -154,8 +160,8 @@ dialog#preview{{width:min(94vw,960px);max-height:92vh;overflow-y:auto;padding:18
 <p class="lead">Browse {total_count} copyright-safe artistic styles. Click any card to inspect full traits and copy generation commands.</p>
 <section class="prompt-examples" aria-labelledby="prompt-examples-title">
 <h2 id="prompt-examples-title">Prompt Examples</h2>
-<div class="prompt-example"><span class="prompt-label">1 · Render Style</span><code class="prompt-value">Style: FA-001, Theme: A young girl eating ice cream</code></div>
-<div class="prompt-example"><span class="prompt-label">2 · Graphic-Text Mode</span><code class="prompt-value">Switch to graphic-text mode</code></div>
+<div class="prompt-example"><span class="prompt-label">1 · Style Prompt</span><code class="prompt-value">Style: FA-001, Theme: A young girl eating ice cream</code></div>
+<div class="prompt-example"><span class="prompt-label">2 · Text + Image Mode</span><code class="prompt-value">Switch to text + image mode</code></div>
 <div class="prompt-example"><span class="prompt-label">3 · Editorial Poster</span><code class="prompt-value">Generate a poster prompt for theme: Autumn Jazz Night</code></div>
 <div class="prompt-notice">Follow <a href="https://x.com/yang02010" target="_blank" rel="noopener noreferrer">@yang02010 on X</a> or star <a href="https://github.com/yang0/handraw" target="_blank" rel="noopener noreferrer">yang0/handraw on GitHub</a> for new style drops and updates.</div>
 </section>
@@ -212,7 +218,9 @@ function openPreview(card){{
   const img=card.querySelector('img');
   preview.src=(img&&img.src)?img.src:card.dataset.image;
   dialogTitle.textContent=`#${{card.dataset.number}} · ${{card.dataset.name}}`;
-  dialogRef.textContent=card.dataset.reference?`School: ${{card.dataset.reference}}`:'';
+  const refVal=(card.dataset.reference||'').trim();
+  const nameVal=(card.dataset.name||'').trim();
+  dialogRef.textContent=(refVal&&refVal.toLowerCase()!==nameVal.toLowerCase())?`Aesthetic: ${{refVal}}`:'';
   dialogTraits.textContent=card.dataset.traits||'';
   preview.alt=`#${{card.dataset.number}} ${{card.dataset.name}}`;
   copyCmdBtn.textContent='Copy Style Command';

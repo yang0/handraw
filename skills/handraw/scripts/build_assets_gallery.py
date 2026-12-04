@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the offline pure-English custom assets library gallery (characters, props, scenes)."""
+"""Build the offline custom assets library gallery (characters, props, scenes)."""
 from __future__ import annotations
 
 import html
@@ -41,7 +41,7 @@ def render_cards(items: list[dict[str, object]], category_label: str) -> str:
         tags_html = "".join(f'<span class="char-tag">{html.escape(str(t))}</span>' for t in tags)
         is_custom = bool(item.get("is_custom"))
         badge_cls = "custom-badge" if is_custom else "preset-badge"
-        badge_text = "Custom Asset" if is_custom else "Official Preset"
+        badge_text = "Custom Asset" if is_custom else "Built-in Sample"
 
         cards.append(f'''<article class="char-card" data-id="{item_id}" data-name="{name_en}" data-image="{img_src}">
   <div class="char-thumb-wrap" tabindex="0" role="button" aria-label="View {name_en} reference sheet">
@@ -56,7 +56,7 @@ def render_cards(items: list[dict[str, object]], category_label: str) -> str:
     <h3 class="char-name">{name_en}</h3>
     <div class="char-tags">{tags_html}</div>
     <div class="char-card-actions">
-      <button type="button" class="btn-action preview-btn">Enlarge</button>
+      <button type="button" class="btn-action preview-btn">Preview</button>
       <a class="btn-action use-char-btn" href="tutorials.html?asset={item_id}">Use in Prompt</a>
     </div>
   </div>
@@ -160,7 +160,7 @@ dialog img {{ display: block; width: auto; height: auto; max-width: 100%; max-he
 <div class="page-header">
   <div>
     <h1>Custom Asset Library</h1>
-    <p class="page-lead">Archive your own IP characters, signature props, and recurring scenes for consistent multi-scene illustration.</p>
+    <p class="page-lead">Save your own original characters, signature props, and recurring scenes for consistent multi-scene illustration.</p>
   </div>
   <button type="button" class="btn-help" id="char-help-btn">How to Add Assets</button>
 </div>
@@ -171,12 +171,12 @@ dialog img {{ display: block; width: auto; height: auto; max-width: 100%; max-he
     <button type="button" class="btn-action" id="close-char-guide-btn">Hide Guide</button>
   </div>
   <div class="init-notice-banner">
-    <strong>Local Storage Privacy:</strong> Custom assets live in your local library folder outside Git tracking so personal IPs and client assets never leak when syncing updates.
+    <strong>Local Storage Privacy:</strong> Custom assets live in your local library folder outside Git tracking so personal characters and client assets never leak when pulling updates.
   </div>
   <ol class="guide-steps-list">
-    <li>Design a multi-view character sheet via Layout <code>IP-001</code> or <code>IP-002</code> (classic turnaround + expressions).</li>
-    <li>Tell your AI assistant: <code>"Add image to character library"</code> (or prop/scene library).</li>
-    <li>Reference any saved ID (such as <code>CH-001</code>) in future prompts or launch directly from the Prompts Workbench.</li>
+    <li>Design a character sheet using layout <code>IP-001</code> (positioning) or <code>IP-002</code> (3-view turnaround).</li>
+    <li>Tell your AI assistant: <code>"Add this image to my character library"</code> (or prop / scene library).</li>
+    <li>Reference any saved ID (such as <code>CH-001</code>) in future prompts or launch directly into the Prompt Builder.</li>
   </ol>
 </section>
 
@@ -284,7 +284,7 @@ function hydrateCustomAssets() {{
       card.dataset.id = itemId;
       card.dataset.name = nameEn;
       card.dataset.image = item.image || '';
-      card.innerHTML = `<div class="char-thumb-wrap" tabindex="0" role="button"><img src="${{escapeHtml(item.image||'')}}" alt="${{escapeHtml(nameEn)}}" loading="lazy"><span class="view-badge">${{cat.label}}</span></div><div class="char-card-body"><div class="char-card-header"><span class="char-id">${{escapeHtml(itemId)}}</span><span class="char-status-badge custom-badge">Custom Asset</span></div><h3 class="char-name">${{escapeHtml(nameEn)}}</h3><div class="char-tags">${{tagsHtml}}</div><div class="char-card-actions"><button type="button" class="btn-action preview-btn">Enlarge</button><a class="btn-action use-char-btn" href="tutorials.html?asset=${{encodeURIComponent(itemId)}}">Use in Prompt</a></div></div>`;
+      card.innerHTML = `<div class="char-thumb-wrap" tabindex="0" role="button"><img src="${{escapeHtml(item.image||'')}}" alt="${{escapeHtml(nameEn)}}" loading="lazy"><span class="view-badge">${{cat.label}}</span></div><div class="char-card-body"><div class="char-card-header"><span class="char-id">${{escapeHtml(itemId)}}</span><span class="char-status-badge custom-badge">Custom Asset</span></div><h3 class="char-name">${{escapeHtml(nameEn)}}</h3><div class="char-tags">${{tagsHtml}}</div><div class="char-card-actions"><button type="button" class="btn-action preview-btn">Preview</button><a class="btn-action use-char-btn" href="tutorials.html?asset=${{encodeURIComponent(itemId)}}">Use in Prompt</a></div></div>`;
       grid.appendChild(card);
       card.querySelector('.char-thumb-wrap').addEventListener('click', () => openPreview(card));
       card.querySelector('.preview-btn').addEventListener('click', () => openPreview(card));

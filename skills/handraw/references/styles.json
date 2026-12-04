@@ -93,8 +93,8 @@
   {
     "number": "FA-014",
     "group": "FA · Editorial & Humor Doodle",
-    "reference": "British Anti-Inspiration Pen Doodle",
-    "generation_name": "Handwritten British Anti-Inspiration Cartoon",
+    "reference": "British Demotivational Pen Doodle",
+    "generation_name": "Handwritten British Demotivational Cartoon",
     "traits": "Casual fountain-pen linework with organic nib pressure and slight wobble, cheeky irreverent British deadpan wit, unvarnished paper sketch feel."
   },
   {
@@ -130,13 +130,13 @@
     "group": "FA · Editorial & Humor Doodle",
     "reference": "Explosive Webcomic Exaggeration",
     "generation_name": "Explosive Webcomic Exaggeration",
-    "traits": "Bold black ink outlines, wildly exaggerated round eyes, flailing dynamic limbs, frantic slapstick energy with restrained flat grey-and-black shading."
+    "traits": "Bold black ink outlines, wildly exaggerated round eyes, flailing dynamic limbs, frantic slapstick energy with restrained flat gray-and-black shading."
   },
   {
     "number": "FA-020",
     "group": "FA · Editorial & Humor Doodle",
-    "reference": "Low-Fi Frenzy MS-Paint Cartoon",
-    "generation_name": "Low-Fi Frenzy Cartoon",
+    "reference": "Lo-Fi Frenzy MS-Paint Cartoon",
+    "generation_name": "Lo-Fi Frenzy Cartoon",
     "traits": "Raw lo-fi digital brush feel, unpolished wobbly contours, extreme manic wide-eyed expressions, bright flat neon-pink accents, unhinged internet comedy."
   },
   {
@@ -157,7 +157,7 @@
     "number": "FA-023",
     "group": "FA · Editorial & Humor Doodle",
     "reference": "Warm Minimalist Pen & Spot-Color",
-    "generation_name": "Warm Minimal Female Line Cartoon",
+    "generation_name": "Warm Minimal Editorial Figure Line Art",
     "traits": "Ultra-minimalist fine black nib lines, restrained geometric flat fills, occasional saturated warm coral or crimson accent, vast pure white negative space."
   },
   {
@@ -172,7 +172,7 @@
     "group": "FA · Editorial & Humor Doodle",
     "reference": "One-Panel Absurd Social Cartoon",
     "generation_name": "One-Panel Absurd Social Cartoon",
-    "traits": "Classic single-panel gag cartoon, crisp black ink lines, dry surreal social irony, muted olive-grey watercolor wash, straight-faced comedic staging."
+    "traits": "Classic single-panel gag cartoon, crisp black ink lines, dry surreal social irony, muted olive-gray watercolor wash, straight-faced comedic staging."
   },
   {
     "number": "FA-026",
@@ -212,8 +212,8 @@
   {
     "number": "FA-031",
     "group": "FA · Editorial & Humor Doodle",
-    "reference": "High-Contrast Black-White Memoir",
-    "generation_name": "High-Contrast Black-White Memoir Cartoon",
+    "reference": "High-Contrast Black-and-White Memoir",
+    "generation_name": "High-Contrast Black-and-White Memoir Cartoon",
     "traits": "Stark black-and-white woodcut contrast, bold heavy silhouettes, simplified expressive faces carved out of solid black ink fields, graphic memoir poise."
   },
   {
@@ -345,22 +345,22 @@
   {
     "number": "FB-010",
     "group": "FB · Picture Book & Watercolor",
-    "reference": "Minimal Poetic Picturebook Doodle",
-    "generation_name": "Minimal Poetic Picturebook Doodle",
+    "reference": "Minimal Poetic Picture Book Doodle",
+    "generation_name": "Minimal Poetic Picture Book Doodle",
     "traits": "Ultra-simple minimalist figures, loose tactile painted color fields, hand-lettered whimsy, poetic cosmic curiosity and dry gentle humor."
   },
   {
     "number": "FB-011",
     "group": "FB · Picture Book & Watercolor",
-    "reference": "Bold Geometric Picturebook",
-    "generation_name": "Bold Geometric Picturebook",
+    "reference": "Bold Geometric Picture Book",
+    "generation_name": "Bold Geometric Picture Book",
     "traits": "Chunky cut-paper geometric blocks, bold stark silhouettes, high-contrast saturated flat inks, minimal facial marks, striking graphic composition."
   },
   {
     "number": "FB-012",
     "group": "FB · Picture Book & Watercolor",
-    "reference": "Muted Deadpan Picturebook",
-    "generation_name": "Muted Deadpan Picturebook",
+    "reference": "Muted Deadpan Picture Book",
+    "generation_name": "Muted Deadpan Picture Book",
     "traits": "Simplified minimalist shapes, half-lidded deadpan eyes, muted earthy low-saturation gouache tones, crisp quiet visual comedy."
   },
   {
@@ -459,7 +459,7 @@
     "group": "FB · Picture Book & Watercolor",
     "reference": "Warm Gouache & Colored Pencil",
     "generation_name": "Warm Gouache & Colored Pencil Storybook Character",
-    "traits": "Cozy gouache layered with soft grainy colored-pencil shading, rounded approachable geometry, warm storybook warmth."
+    "traits": "Cozy gouache layered with soft grainy colored-pencil shading, rounded approachable geometry, inviting storybook warmth."
   },
   {
     "number": "FB-027",
@@ -478,8 +478,8 @@
   {
     "number": "FB-029",
     "group": "FB · Picture Book & Watercolor",
-    "reference": "Children Crayon Storybook",
-    "generation_name": "Charming Children Crayon Storybook",
+    "reference": "Children's Crayon Storybook",
+    "generation_name": "Charming Children's Crayon Storybook",
     "traits": "Playful wax crayon texture with bold hand-colored strokes, simplified naive geometry, bright warm pastel colors, clean uncluttered composition."
   },
   {
@@ -506,8 +506,8 @@
   {
     "number": "FB-033",
     "group": "FB · Picture Book & Watercolor",
-    "reference": "Forest Children Storybook",
-    "generation_name": "Forest Children Storybook Illustration",
+    "reference": "Forest Children's Storybook",
+    "generation_name": "Forest Children's Storybook Illustration",
     "traits": "Flat geometric 2D nature storybook aesthetic, fresh sage-green and earthy ochre shapes, soft diffused ambient glow, calm decorative vitality."
   },
   {
@@ -541,7 +541,7 @@
   {
     "number": "FB-038",
     "group": "FB · Picture Book & Watercolor",
-    "reference": "Bold Crayon & Watercolor Picturebook",
+    "reference": "Bold Crayon & Watercolor Picture Book",
     "generation_name": "Bold Crayon & Watercolor Storybook",
     "traits": "Energetic painterly oil-pastel and watercolor strokes, fearless expressive proportions, rich tactile paper grain, unsentimental storybook vitality."
   },
@@ -576,7 +576,7 @@
   {
     "number": "FB-043",
     "group": "FB · Picture Book & Watercolor",
-    "reference": "Bold Acrylic Cinematic Picturebook",
+    "reference": "Bold Acrylic Cinematic Picture Book",
     "generation_name": "Bold Acrylic Cinematic Storybook",
     "traits": "Rich opaque acrylic brushwork, dramatic flat shadows, warm ochre and burnt-sienna palettes, strong mid-century cinematic framing."
   },
@@ -620,7 +620,7 @@
     "group": "FB · Picture Book & Watercolor",
     "reference": "Vintage Folk Ink & Watercolor",
     "generation_name": "Vintage Ink & Watercolor Folk Storybook",
-    "traits": "Warm heirloom picturebook craftsmanship, fine ink contours, soft layered watercolor glazes, rich archival storybook detail."
+    "traits": "Warm heirloom picture book craftsmanship, fine ink contours, soft layered watercolor glazes, rich archival storybook detail."
   },
   {
     "number": "FB-050",
@@ -655,7 +655,7 @@
     "group": "FB · Picture Book & Watercolor",
     "reference": "Philosophical Collage & Chalk",
     "generation_name": "Philosophical Collage & Chalk Storybook",
-    "traits": "Dry pastel chalk textures mixed with crisp paper-collage cutouts, sparse open paper background, dry philosophical picturebook wit."
+    "traits": "Dry pastel chalk textures mixed with crisp paper-collage cutouts, sparse open paper background, dry philosophical picture book wit."
   },
   {
     "number": "FB-055",
@@ -703,7 +703,7 @@
     "number": "FB-061",
     "group": "FB · Picture Book & Watercolor",
     "reference": "Bold Geometric Mid-Century Storybook",
-    "generation_name": "Bold Geometric Midcentury Graphic Storybook",
+    "generation_name": "Bold Geometric Mid-Century Graphic Storybook",
     "traits": "Mid-century modernist geometric shapes, bold flat screenprinted inks, witty minimalist angles, crisp retro design energy."
   },
   {
@@ -786,8 +786,8 @@
   {
     "number": "FC-007",
     "group": "FC · Modern Graphic & Pop",
-    "reference": "Midcentury Geometric Fairytale",
-    "generation_name": "Midcentury Geometric Fairytale",
+    "reference": "Mid-Century Geometric Fairytale",
+    "generation_name": "Mid-Century Geometric Fairytale",
     "traits": "Mid-century modernist fairytale color blocks, bold playful architectural asymmetry, rich jewel-toned gouache flat shapes."
   },
   {
@@ -1775,7 +1775,7 @@
     "group": "FH · Indie Zine, Risograph & Mixed Media",
     "reference": "Classic Magazine Single-Panel",
     "generation_name": "Classic Magazine Single-Panel Cartoon",
-    "traits": "Traditional magazine ink wash cartoon, understated adult social scenes, dry deadpan posture, crisp monochrome ink-and-grey wash."
+    "traits": "Traditional magazine ink wash cartoon, understated adult social scenes, dry deadpan posture, crisp monochrome ink-and-gray wash."
   },
   {
     "number": "FH-005",
@@ -1983,8 +1983,8 @@
   {
     "number": "FH-034",
     "group": "FH · Indie Zine, Risograph & Mixed Media",
-    "reference": "Oil-Pastel Healing",
-    "generation_name": "Oil-Pastel Healing Illustration",
+    "reference": "Soothing Oil-Pastel Illustration",
+    "generation_name": "Soothing Oil-Pastel Illustration",
     "traits": "Thick chunky oil-pastel texture, creamy wax smudges, rich warm saturated tones, gentle rustic heartwarming simplicity."
   },
   {
@@ -1997,8 +1997,8 @@
   {
     "number": "FH-036",
     "group": "FH · Indie Zine, Risograph & Mixed Media",
-    "reference": "Black-White Pen Deadpan",
-    "generation_name": "Black-White Pen Deadpan Humor",
+    "reference": "Black-and-White Pen Deadpan",
+    "generation_name": "Black-and-White Pen Deadpan Humor",
     "traits": "Ultra-minimalist fine black pen linework, deadpan stillness, vast pure white space, sharp visual gag clarity."
   },
   {

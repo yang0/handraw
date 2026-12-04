@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the offline pure-English theme colors gallery from canonical colors index."""
+"""Build the offline theme colors gallery from canonical colors index."""
 from __future__ import annotations
 
 import html
@@ -58,7 +58,7 @@ def gallery_html(colors: list[dict[str, object]]) -> str:
 
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Classic Monochrome Colors Gallery</title>
+<title>Handraw Color Palettes</title>
 {BRAND_HEAD_TAGS}
 <script src="colors-thumbnails.js"></script>{IMAGE_FALLBACK_SCRIPT}
 <style>
@@ -84,7 +84,7 @@ dialog{{width:min(94vw,900px);max-height:92vh;overflow-y:auto;box-sizing:border-
 </header>
 <main>
 <div class="gallery-title-bar">
-<h1>Classic Monochrome Colors Gallery</h1>
+<h1>Handraw Color Palettes</h1>
 <div class="size-switcher" role="group" aria-label="Thumbnail Size">
 <span class="size-label">Size</span>
 <div class="size-btn-group">

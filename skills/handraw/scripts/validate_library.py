@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate pure-English assets, rebuilt HTML/Markdown galleries, CLI prompt contract, and hygiene guards."""
+"""Validate English assets, rebuilt HTML/Markdown galleries, CLI prompt contract, and hygiene guards."""
 from __future__ import annotations
 
 import json

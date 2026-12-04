@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Shared pure-English UI chrome, navigation, and image fallback helpers for Handraw galleries."""
+"""Shared UI chrome, navigation, and image fallback helpers for Handraw galleries."""
 from __future__ import annotations
 
 from functools import lru_cache
@@ -68,7 +68,7 @@ NAV_ITEMS = (
     ("layouts.html", "Layouts"),
     ("colors.html", "Colors"),
     ("assets.html", "Custom Library"),
-    ("tutorials.html", "Prompts"),
+    ("tutorials.html", "Prompt Builder"),
 )
 
 SHARED_NAV_CSS = (

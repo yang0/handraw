@@ -76,7 +76,7 @@
     "name": "Muted / Hazy Tone",
     "category": "atmosphere",
     "category_name": "Atmosphere & Style",
-    "desc": "Atmospheric haze, gentle dissipation of detail, poetic and dreamy",
+    "desc": "Atmospheric haze, softly diffused details, poetic and dreamy",
     "image": "../../../images/tones/T-10.webp"
   },
   {
@@ -92,7 +92,7 @@
     "name": "Silhouette Tone",
     "category": "atmosphere",
     "category_name": "Atmosphere & Style",
-    "desc": "Strong backlight silhouettes the subject, stark contours, profound aura",
+    "desc": "Strong backlight silhouettes the subject, stark contours, dramatic presence",
     "image": "../../../images/tones/T-12.webp"
   },
   {
@@ -100,7 +100,7 @@
     "name": "Luminous / Clear Tone",
     "category": "atmosphere",
     "category_name": "Atmosphere & Style",
-    "desc": "Crystal-clear lighting, ultra-high transparency, vivid, crisp and fresh",
+    "desc": "Crystal-clear lighting, luminous clarity, vivid, crisp and fresh",
     "image": "../../../images/tones/T-13.webp"
   },
   {
@@ -108,7 +108,7 @@
     "name": "Film Tone",
     "category": "atmosphere",
     "category_name": "Atmosphere & Style",
-    "desc": "Analogue film color science, organic grain, nostalgic cinematic warmth",
+    "desc": "Analog film color science, organic grain, nostalgic cinematic warmth",
     "image": "../../../images/tones/T-14.webp"
   },
   {

@@ -1,6 +1,6 @@
 ---
 name: custom-asset-manager
-description: Lifecycle manager for user-owned custom character (CH-*), prop (PR-*), and scene (SCN-*) reference libraries stored outside Git tracking. Supports initializing/attaching library folders, archiving generated WebPs, replacing benchmark sheets, renaming metadata, deleting assets, and rebuilding browser galleries.
+description: Lifecycle manager for user-owned custom character (CH-*), prop (PR-*), and scene (SCN-*) reference libraries stored outside Git tracking. Supports initializing/attaching library folders, saving generated WebPs, replacing reference sheets, renaming metadata, deleting assets, and rebuilding browser galleries.
 ---
 
 # Custom Asset Manager
@@ -19,7 +19,7 @@ All operations invoke [`skills/handraw/scripts/custom_library_manager.py`](../ha
    - Mirrors images cleanly into gitignored `images/custom/` and refreshes `assets.html` + `tutorials.html`.
 2. **Archive New Asset (`save_asset`)**:
    - Assigns next sequential ID (`CH-002`, `PR-001`, `SCN-001`), converts to `.webp` via Pillow, updates `library.json`, and refreshes galleries.
-3. **Replace Benchmark Sheet (`replace_asset_image`)**:
+3. **Replace Reference Sheet (`replace_asset_image`)**:
    - Swaps the image file while preserving ID and metadata.
 4. **Update Metadata (`update_asset_metadata` / CLI `rename`)**:
    - Run directly:
@@ -27,4 +27,4 @@ All operations invoke [`skills/handraw/scripts/custom_library_manager.py`](../ha
      python skills/handraw/scripts/custom_library_manager.py rename CH-002 "Pip the Pocket Fox"
      ```
 5. **Delete Asset (`delete_asset`)**:
-   - Safely removes user custom assets (official preset `CH-001` is read-only) and rebuilds galleries.
+   - Safely removes user custom assets (built-in sample `CH-001` is read-only) and rebuilds galleries.

@@ -47,33 +47,47 @@ def find_color(color_arg: str, colors: list[dict[str, object]]) -> dict[str, obj
     raise SystemExit(f"Unknown color ID or name: {color_arg}")
 
 
-def auto_recommend(theme: str, styles: list[dict[str, object]], colors: list[dict[str, object]], layouts: list[dict[str, object]]) -> tuple[dict[str, object], dict[str, object], dict[str, object] | None, str]:
+def auto_recommend(theme: str, styles: list[dict[str, object]], colors: list[dict[str, object]], layouts: list[dict[str, object]]) -> tuple[dict[str, object], dict[str, object] | None, dict[str, object] | None, str]:
     t = theme.lower()
     if any(k in t for k in ("comic", "story", "strip", "panel", "dialogue", "humor", "funny", "cat", "dog")):
         style_id, color_id, layout_id = "FA-018", "C-29", "SB-001"
-        reason = "Playful humorous dialogue pairs cleanly with Minimal Deadpan Cartoon (FA-018), Ochre (C-29), and a classic 4-panel storyboard (SB-001)."
+        lead = "Playful humorous dialogue pairs cleanly with"
     elif any(k in t for k in ("guide", "roadmap", "steps", "architecture", "workflow", "checklist", "comparison", "infographic", "tips")):
         style_id, color_id, layout_id = "FA-001", "C-10", "IG-003"
-        reason = "Structured knowledge or step-by-step explainers shine with Editorial Ink Watercolor (FA-001), Sage Green (C-10), and an Illustrated Explainer Layout (IG-003)."
+        lead = "Structured knowledge or step-by-step explainers shine with"
     elif any(k in t for k in ("logo", "brand", "cafe", "studio", "shop", "bakery", "bookshop", "emblem", "badge")):
         style_id, color_id, layout_id = "FB-003", "C-26", "LG-003"
-        reason = "Boutique brand identity matches Classic Storybook Gouache (FB-003), Persimmon Orange (C-26), and Emblem Lockup (LG-003)."
+        lead = "Boutique brand identity matches"
     elif any(k in t for k in ("product", "bottle", "sneaker", "skincare", "packaging", "ecommerce", "bag")):
         style_id, color_id, layout_id = "FI-001", "C-30", "EC-001"
-        reason = "Commercial product showcase fits Clean Editorial Studio Photography (FI-001), Ivory (C-30), and Hero Product Card (EC-001)."
+        lead = "Commercial product showcase fits"
     elif any(k in t for k in ("autumn", "coffee", "tea", "rain", "book", "cozy", "kitchen", "bakery")):
         style_id, color_id, layout_id = "FB-001", "C-29", "SC-001"
-        reason = "Warm lifestyle storytelling fits Storybook Watercolor & Ink (FB-001), Ochre (C-29), and Airy Social Card (SC-001)."
+        lead = "Warm lifestyle storytelling fits"
     elif any(k in t for k in ("neon", "cyber", "synth", "future", "space", "sci-fi", "night", "tokyo", "city")):
         style_id, color_id, layout_id = "FG-004", "C-04", None
-        reason = "Nocturnal futuristic energy pairs vividly with Retro VHS City Anime Cel (FG-004) and Cobalt Blue (C-04)."
+        lead = "Nocturnal cinematic energy pairs vividly with"
     else:
         style_id, color_id, layout_id = "FD-001", "C-06", None
-        reason = "Balanced contemporary illustration with Clean Airy Line & Soft Wash (FD-001) and Peacock Blue (C-06)."
+        lead = "Balanced contemporary illustration fits"
 
     chosen_style = next(s for s in styles if s["number"] == style_id)
     chosen_color = next(c for c in colors if c["id"] == color_id) if colors else None
     chosen_layout = next((l for l in layouts if l["id"] == layout_id), None) if layout_id else None
+
+    picked = [f"{chosen_style['generation_name']} ({chosen_style['number']})"]
+    if chosen_color:
+        picked.append(f"{chosen_color['name']} ({chosen_color['id']})")
+    if chosen_layout:
+        layout_label = chosen_layout.get("name_en") or chosen_layout["name"]
+        picked.append(f"{layout_label} ({chosen_layout['id']})")
+    if len(picked) > 2:
+        summary = ", ".join(picked[:-1]) + f", and {picked[-1]}"
+    elif len(picked) == 2:
+        summary = f"{picked[0]} and {picked[1]}"
+    else:
+        summary = picked[0]
+    reason = f"{lead} {summary}."
     return chosen_style, chosen_color, chosen_layout, reason
 
 
@@ -84,7 +98,7 @@ def main() -> None:
     parser.add_argument("--color", help="Color ID or name (e.g. C-01 or 'Klein Blue').")
     parser.add_argument("--theme", required=True, help="Scene theme, topic, or subject description.")
     parser.add_argument("--model", default="gpt-image-2.6", help="Target image model.")
-    parser.add_argument("--mode", choices=["pure-image", "graphic-text"], default="pure-image", help="Output text mode.")
+    parser.add_argument("--mode", choices=["pure-image", "image-only", "graphic-text", "text-image"], default="pure-image", help="Output text mode.")
     parser.add_argument("--extra", default="", help="Optional extra modifiers.")
     parser.add_argument("--auto", action="store_true", help="Automatically recommend style, color, and layout for the theme.")
     args = parser.parse_args()
@@ -115,8 +129,8 @@ def main() -> None:
     if style_arg:
         res = resolve(args.model, style_arg, styles=styles)
         parts.append(f"Style name: {res['generation_name']}.")
-        if res.get("reference"):
-            parts.append(f"Reference visual school: {res['reference']}.")
+        if res.get("reference") and str(res["reference"]).strip().lower() != str(res["generation_name"]).strip().lower():
+            parts.append(f"Reference aesthetic: {res['reference']}.")
         if res.get("prompt_traits"):
             parts.append(f"Core style traits: {res['prompt_traits']}.")
         if res.get("use_reference_image") and res.get("reference_path"):
@@ -145,18 +159,19 @@ def main() -> None:
     if args.extra.strip():
         parts.append(args.extra.strip())
 
+    is_text_mode = args.mode in {"graphic-text", "text-image"}
     if is_logo:
         parts.append(LOGO_SUFFIX.strip())
-    elif args.mode == "graphic-text" or layout_needs_text:
-        if layout_needs_text and args.mode == "pure-image":
-            print("Note: Selected layout includes text zones — automatically enabling graphic-text composition.")
+    elif is_text_mode or layout_needs_text:
+        if layout_needs_text and not is_text_mode:
+            print("Note: Selected layout includes text zones — automatically enabling Text + Image composition.")
         parts.append(GRAPHIC_TEXT_SUFFIX.strip())
 
     prompt = " ".join(p for p in parts if p)
     print("\nEnglish prompt:")
     print(prompt)
-    if args.mode == "pure-image" and not layout_needs_text and not is_logo:
-        print('\nCurrent mode: Pure Image. Reply "Switch to graphic-text mode" to integrate native typography.')
+    if not is_text_mode and not layout_needs_text and not is_logo:
+        print('\nCurrent mode: Pure Image. Reply "Switch to text + image mode" to integrate native typography.')
 
 
 if __name__ == "__main__":

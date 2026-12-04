@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the offline pure-English 5-step visual Prompt Assembler Studio & Tutorials gallery."""
+"""Build the offline 5-step visual Prompt Builder & Playbook gallery."""
 from __future__ import annotations
 
 import html
@@ -29,22 +29,22 @@ TUTORIALS = [
     {
         "id": "poster-mindset",
         "summary": "What if preset infographic templates aren't enough? Treat infographics as posters — just provide the information you want to present and your distribution context, and let the Poster skill orchestrate hierarchy and visual metaphor.",
-        "prompt": "Design an Ultralight Mountain Camping Gear Checklist poster categorizing sleep system (tent, quilt), cookware (stove, titanium mug), and lighting (lantern) under 8 kg total weight, outdoor vintage silkscreen style.",
+        "prompt": "Design an Ultralight Mountain Camping Gear Checklist poster categorizing sleep system (tent, quilt), cookware (stove, titanium mug), and lighting (lantern) under 15 lb (7 kg) total weight, vintage outdoor silkscreen style.",
     },
     {
-        "id": "gacha-mode",
-        "summary": "Not sure which aesthetic matches your concept? Let Handraw draw a harmonious Style + Color + Layout pairing automatically using --auto or Smart Match.",
-        "prompt": "Style: FE-001, Color: C-01, Theme: Coastal harbor storm at dawn, pick the rest for me.",
+        "id": "auto-match-mode",
+        "summary": "Not sure which aesthetic fits your concept? Let Handraw auto-match a harmonious Style + Color + Layout pairing using --auto or Smart Match.",
+        "prompt": "Style: FE-001, Color: C-01, Theme: Coastal harbor storm at dawn, auto-select remaining options.",
     },
     {
         "id": "precise-assembly",
-        "summary": "Combine specific Layout, Style, Color, Mood Tone, and Character/Prop/Scene asset IDs cleanly in Step 4 above for cohesive multi-image editorial or IP series.",
-        "prompt": "Layout: SC-001, Style: FD-001, Theme color: C-10, Character: CH-001, Aspect ratio: 3:4, Mood: Healing, Relaxed, Theme: A slow morning pour-over coffee ritual by a sunlit window.",
+        "summary": "Combine specific Layout, Style, Color, Visual Tone, and Character/Prop/Scene reference IDs cleanly in Step 4 above for cohesive multi-image editorial or character series.",
+        "prompt": "Layout: SC-001, Style: FD-001, Theme color: C-10, Character: CH-001, Aspect ratio: 3:4, Mood: Cozy, Relaxed, Theme: A slow morning pour-over coffee ritual by a sunlit window.",
     },
     {
         "id": "modes-rule",
-        "summary": "Want automatically integrated editorial typography inside your illustration? Switch to Graphic-Text mode so lettering breathes natively alongside the brushwork.",
-        "prompt": "Switch to graphic-text mode",
+        "summary": "Want integrated editorial typography inside your illustration? Switch to Text + Image mode so lettering breathes naturally alongside the brushwork.",
+        "prompt": "Switch to text + image mode",
     },
 ]
 
@@ -188,7 +188,7 @@ def build_html() -> str:
 
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prompt Assembler Studio · Handraw</title>{BRAND_HEAD_TAGS}<style>
+<title>Prompt Builder · Handraw</title>{BRAND_HEAD_TAGS}<style>
 :root{{color:#24211e;background:#f7f5f0;font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}}
 body{{margin:0}}
 img{{max-width:100%;box-sizing:border-box}}
@@ -405,14 +405,14 @@ dialog::backdrop{{background:#000a}}
 {build_site_nav("tutorials.html")}
 </header>
 <main>
-<!-- Prompt Assembler Studio -->
+<!-- Prompt Builder -->
 <section class="assembler-section">
   <div class="assembler-box">
     <div class="assembler-header">
       <div class="assembler-title-wrap">
-        <h1 class="assembler-title">🛠️ Prompt Assembler</h1>
+        <h1 class="assembler-title">🛠️ Prompt Builder</h1>
       </div>
-      <p class="assembler-sub">Visually select layout, style, color, tone, and custom assets to assemble structured prompt commands in real time.</p>
+      <p class="assembler-sub">Visually combine layouts, artistic styles, color palettes, tones, and custom references into ready-to-paste prompts in real time.</p>
     </div>
 
     <div class="assembler-steps">
@@ -430,7 +430,7 @@ dialog::backdrop{{background:#000a}}
               <span class="mode-label">Mode:</span>
               <div class="mode-group" role="radiogroup" aria-label="Generation Mode">
                 <button type="button" class="mode-btn is-active" data-mode="pure">Image Only</button>
-                <button type="button" class="mode-btn" data-mode="graphic-text">Graphic-Text</button>
+                <button type="button" class="mode-btn" data-mode="graphic-text">Text + Image</button>
                 <button type="button" class="mode-btn" data-mode="poster">Poster</button>
                 <button type="button" class="mode-btn" data-mode="article-illust">Article Illustration</button>
                 <button type="button" class="mode-btn" data-mode="article-cover">Article Cover</button>
@@ -440,9 +440,9 @@ dialog::backdrop{{background:#000a}}
             <div class="mode-item">
               <span class="mode-label">Negative Space:</span>
               <div class="density-group" role="radiogroup" aria-label="Negative Space">
-                <button type="button" class="density-btn is-active" data-whitespace="normal">Normal</button>
-                <button type="button" class="density-btn" data-whitespace="moderate" title="[Generous negative space]">Moderate</button>
-                <button type="button" class="density-btn" data-whitespace="high" title="[Generous negative space, scene shows only essential parts, do not show in full]">Generous</button>
+                <button type="button" class="density-btn is-active" data-whitespace="normal">Balanced</button>
+                <button type="button" class="density-btn" data-whitespace="moderate" title="[Airy composition with generous negative space]">Airy</button>
+                <button type="button" class="density-btn" data-whitespace="high" title="[Abundant negative space, minimalist cropped focus on key details]">Minimal</button>
               </div>
             </div>
           </div>
@@ -471,7 +471,7 @@ dialog::backdrop{{background:#000a}}
             </div>
             <div class="form-group">
               <label for="input-channel" class="form-label">Distribution Channel:</label>
-              <input type="text" id="input-channel" class="text-input" placeholder="e.g. Instagram / Print poster / Event standee...">
+              <input type="text" id="input-channel" class="text-input" placeholder="e.g. Instagram / Print poster / Roll-up banner / Newsletter...">
             </div>
           </div>
 
@@ -479,23 +479,23 @@ dialog::backdrop{{background:#000a}}
           <div class="extra-fields-grid single-col" id="photo-extra-fields" hidden>
             <div class="form-group mood-form-group">
               <div class="selector-options-row">
-                <label for="input-shoot-type" class="form-label">Shoot Type:</label>
-                <div class="mood-presets-row" role="group" aria-label="Shoot Type Presets">
+                <label for="input-shoot-type" class="form-label">Photography Style:</label>
+                <div class="mood-presets-row" role="group" aria-label="Photography Style Presets">
                   <button type="button" class="shoot-type-preset-btn" data-type="Couple">Couple</button>
                   <button type="button" class="shoot-type-preset-btn" data-type="Wedding">Wedding</button>
                   <button type="button" class="shoot-type-preset-btn" data-type="Solo Portrait">Solo Portrait</button>
                   <button type="button" class="shoot-type-preset-btn" data-type="Family">Family</button>
                   <button type="button" class="shoot-type-preset-btn" data-type="Editorial Fashion">Editorial Fashion</button>
                   <button type="button" class="shoot-type-preset-btn" data-type="Street Documentary">Street Documentary</button>
-                  <button type="button" class="shoot-type-preset-btn" data-type="Vintage Film">Vintage Film</button>
+                  <button type="button" class="shoot-type-preset-btn" data-type="Analog Film">Analog Film</button>
                   <button type="button" class="shoot-type-preset-btn" data-type="Cosplay">Cosplay</button>
-                  <button type="button" class="shoot-type-preset-btn" data-type="Travel Snapshot">Travel Snapshot</button>
-                  <button type="button" class="shoot-type-preset-btn" data-type="Professional Portrait">Professional Portrait</button>
+                  <button type="button" class="shoot-type-preset-btn" data-type="Candid Travel">Candid Travel</button>
+                  <button type="button" class="shoot-type-preset-btn" data-type="Headshot">Headshot</button>
                 </div>
               </div>
               <div class="ratio-input-wrap" style="max-width:100%">
-                <input type="text" id="input-shoot-type" class="text-input ratio-input" placeholder="Click tags above, or type/edit shoot type...">
-                <button type="button" id="btn-clear-shoot-type" class="ratio-clear-btn" title="Clear shoot type" aria-label="Clear shoot type" hidden>×</button>
+                <input type="text" id="input-shoot-type" class="text-input ratio-input" placeholder="Click tags above, or type a custom photography style...">
+                <button type="button" id="btn-clear-shoot-type" class="ratio-clear-btn" title="Clear photography style" aria-label="Clear photography style" hidden>×</button>
               </div>
             </div>
           </div>
@@ -517,16 +517,17 @@ dialog::backdrop{{background:#000a}}
               <label for="input-ratio" class="form-label">Aspect Ratio:</label>
               <div class="ratio-presets-row" role="group" aria-label="Aspect Ratio Presets">
                 <button type="button" class="ratio-preset-btn is-active" data-ratio="3:4">Social Portrait (3:4)</button>
-                <button type="button" class="ratio-preset-btn" data-ratio="2.35:1">Editorial Cover (2.35:1)</button>
+                <button type="button" class="ratio-preset-btn" data-ratio="16:9">Widescreen / Blog / YouTube (16:9)</button>
+                <button type="button" class="ratio-preset-btn" data-ratio="1.91:1">Open Graph / Social Link (1.91:1)</button>
                 <button type="button" class="ratio-preset-btn" data-ratio="5:2">X Article Cover (5:2)</button>
                 <button type="button" class="ratio-preset-btn" data-ratio="4:3">Article Illustration (4:3)</button>
                 <button type="button" class="ratio-preset-btn" data-ratio="1:1">Square (1:1)</button>
                 <button type="button" class="ratio-preset-btn" data-ratio="9:16">Vertical Story / Reels (9:16)</button>
-                <button type="button" class="ratio-preset-btn" data-ratio="16:9">Widescreen / YouTube (16:9)</button>
+                <button type="button" class="ratio-preset-btn" data-ratio="2.35:1">Cinemascope / Ultra-Wide (2.35:1)</button>
               </div>
             </div>
             <div class="ratio-input-wrap">
-              <input type="text" id="input-ratio" class="text-input ratio-input" value="3:4" placeholder="Enter or click preset, e.g. 3:4, 5:2, 16:9 (customizable)">
+              <input type="text" id="input-ratio" class="text-input ratio-input" value="3:4" placeholder="Enter or click a preset, e.g. 3:4, 16:9, 5:2 (customizable)">
               <button type="button" id="btn-clear-ratio" class="ratio-clear-btn" title="Clear ratio" aria-label="Clear ratio">×</button>
             </div>
           </div>
@@ -536,13 +537,14 @@ dialog::backdrop{{background:#000a}}
             <div class="selector-options-row">
               <label for="input-mood" class="form-label">Mood:</label>
               <div class="mood-presets-row" role="group" aria-label="Mood Presets">
-                <button type="button" class="mood-preset-btn" data-mood="Healing">Healing</button>
-                <button type="button" class="mood-preset-btn" data-mood="Childlike">Childlike</button>
+                <button type="button" class="mood-preset-btn" data-mood="Cozy">Cozy</button>
+                <button type="button" class="mood-preset-btn" data-mood="Whimsical">Whimsical</button>
                 <button type="button" class="mood-preset-btn" data-mood="Relaxed">Relaxed</button>
                 <button type="button" class="mood-preset-btn" data-mood="Humorous">Humorous</button>
                 <button type="button" class="mood-preset-btn" data-mood="Poetic">Poetic</button>
                 <button type="button" class="mood-preset-btn" data-mood="Romantic">Romantic</button>
                 <button type="button" class="mood-preset-btn" data-mood="Vibrant">Vibrant</button>
+                <button type="button" class="mood-preset-btn" data-mood="Nostalgic">Nostalgic</button>
                 <button type="button" class="mood-preset-btn" data-mood="Melancholy">Melancholy</button>
                 <button type="button" class="mood-preset-btn" data-mood="Solitary">Solitary</button>
                 <button type="button" class="mood-preset-btn" data-mood="Tense">Tense</button>
@@ -554,7 +556,7 @@ dialog::backdrop{{background:#000a}}
               </div>
             </div>
             <div class="ratio-input-wrap">
-              <input type="text" id="input-mood" class="text-input ratio-input" placeholder="Type or pick moods above (multi-select, e.g. Healing, Relaxed)">
+              <input type="text" id="input-mood" class="text-input ratio-input" placeholder="Type or pick moods above (multi-select, e.g. Cozy, Relaxed)">
               <button type="button" id="btn-clear-mood" class="ratio-clear-btn" title="Clear mood" aria-label="Clear mood" hidden>×</button>
             </div>
           </div>
@@ -566,7 +568,7 @@ dialog::backdrop{{background:#000a}}
         <div class="step-header">
           <div class="step-title-wrap">
             <span class="step-badge">4</span>
-            <h2 class="step-title">Visual Assets &amp; Style Composition</h2>
+            <h2 class="step-title">Reference Assets &amp; Style Composition</h2>
             <label class="fusion-checkbox-wrap" id="fusion-checkbox-wrap">
               <input type="checkbox" id="checkbox-fusion" class="fusion-checkbox">
               <span class="fusion-checkbox-text">Style Fusion</span>
@@ -579,7 +581,7 @@ dialog::backdrop{{background:#000a}}
           <div class="step-toolbar">
             <button type="button" id="btn-gacha" class="btn-tool" title="Randomly pick layout, style, and color">
               <span>🎲</span>
-              <span>Random Gacha</span>
+              <span>Surprise Me</span>
             </button>
             <button type="button" id="btn-reset" class="btn-tool" title="Clear all selections">
               <span>🧹</span>
@@ -588,12 +590,12 @@ dialog::backdrop{{background:#000a}}
           </div>
         </div>
         <div class="step-body">
-          <!-- Visual Benchmark Assets Module (Multi-Asset Tray) -->
+          <!-- Reference Assets Module (Multi-Asset Tray) -->
           <div class="assets-module" id="assets-module">
             <div class="assets-module-header">
               <div class="assets-header-left">
                 <span class="assets-module-title">👤 <span>Custom Library</span></span>
-                <span class="assets-module-desc">Optional · Multi-select reference images to maintain consistent character, prop, and scene identity</span>
+                <span class="assets-module-desc">Optional · Multi-select reference sheets to maintain consistent character, prop, and scene identity</span>
               </div>
               <div class="assets-header-actions">
                 <button type="button" id="btn-clear-assets" class="btn-clear-assets" hidden>Clear Assets</button>
@@ -607,7 +609,7 @@ dialog::backdrop{{background:#000a}}
             <!-- Empty state: large dashed trigger -->
             <button type="button" id="assets-empty-trigger" class="assets-empty-trigger" data-picker="asset">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="16" y1="11" x2="22" y2="11"/></svg>
-              <span>Click to pick visual benchmark assets (Multi-select characters CH, props PR, scenes SCN)</span>
+              <span>Click to pick reference assets (multi-select characters CH, props PR, scenes SCN)</span>
             </button>
 
             <!-- Filled tray: cards flow -->
@@ -789,9 +791,9 @@ dialog::backdrop{{background:#000a}}
   </div>
 </section>
 
-<!-- Retained Guides -->
+<!-- Playbook & Recipes -->
 <section class="guides-section">
-  <h2 class="guides-title">📖 Practical Guides &amp; Principles</h2>
+  <h2 class="guides-title">📖 Prompting Playbook &amp; Recipes</h2>
   <div class="tutorials-list" id="tutorials-list">{cards_str}</div>
 </section>
 </main>
@@ -947,16 +949,16 @@ function updatePrompt() {{
   if (isFusionActive) {{
     parts.push('[Style Fusion Design]');
     if (currentMode === 'poster') parts.push('Poster mode');
-    else if (currentMode === 'graphic-text') parts.push('Graphic-text mode');
+    else if (currentMode === 'graphic-text') parts.push('Text + Image mode');
     else if (currentMode === 'article-illust') parts.push('Article illustration mode');
     else if (currentMode === 'article-cover') parts.push('Article cover mode');
-    else if (currentMode === 'photo') parts.push('Photo portrait mode, please first propose 3 candidate directions for me to choose from');
+    else if (currentMode === 'photo') parts.push('Photography mode — propose 3 creative concepts first for me to choose from');
   }} else {{
     if (currentMode === 'poster') parts.push('Please generate a poster prompt for me');
-    else if (currentMode === 'graphic-text') parts.push('Graphic-text mode');
+    else if (currentMode === 'graphic-text') parts.push('Text + Image mode');
     else if (currentMode === 'article-illust') parts.push('Article illustration mode');
     else if (currentMode === 'article-cover') parts.push('Please design an article cover');
-    else if (currentMode === 'photo') parts.push('Photo portrait mode, please first propose 3 candidate directions for me to choose from');
+    else if (currentMode === 'photo') parts.push('Photography mode — propose 3 creative concepts first for me to choose from');
   }}
 
   if (selectedAssets && selectedAssets.length > 0) {{
@@ -1004,16 +1006,16 @@ function updatePrompt() {{
   }}
 
   if (currentWhitespace === 'moderate') {{
-    parts.push('[Generous negative space]');
+    parts.push('[Airy composition with generous negative space]');
   }} else if (currentWhitespace === 'high') {{
-    parts.push('[Generous negative space, scene shows only essential parts, do not show in full]');
+    parts.push('[Abundant negative space, minimalist cropped focus on key details]');
   }}
 
   const missingStyleOrColor = isFusionActive
     ? (!selectedCharStyle || !selectedSceneStyle || !selectedColor)
     : (!selectedStyle || !selectedColor);
   if (missingStyleOrColor) {{
-    parts.push('pick the rest for me');
+    parts.push('auto-select remaining options');
   }}
 
   const themeVal = inputTheme.value.trim();
@@ -1023,13 +1025,15 @@ function updatePrompt() {{
     parts.push(`Article: ${{themeVal || '[Enter file/folder path or article text]'}}`);
     let scenario = 'Editorial Article Cover';
     if (ratioVal === '5:2') scenario = 'X Article Cover';
-    else if (ratioVal === '16:9') scenario = 'Video Thumbnail Cover';
+    else if (ratioVal === '1.91:1') scenario = 'Open Graph / Social Link Cover';
+    else if (ratioVal === '16:9') scenario = 'Blog / Substack / Video Cover';
+    else if (ratioVal === '2.35:1') scenario = 'Ultra-Wide Cinemascope Cover';
     else if (ratioVal === '3:4') scenario = 'Social Portrait Cover';
     else if (ratioVal === '9:16') scenario = 'Vertical Short Cover';
     parts.push(`Scenario: ${{scenario}}`);
   }} else if (currentMode === 'photo') {{
     const shootTypeVal = inputShootType ? inputShootType.value.trim() : '';
-    if (shootTypeVal) parts.push(`Shoot type: ${{shootTypeVal}}`);
+    if (shootTypeVal) parts.push(`Photography style: ${{shootTypeVal}}`);
     if (themeVal) parts.push(`Theme: ${{themeVal}}`);
   }} else {{
     parts.push(`Theme: ${{themeVal || '[Enter Theme]'}}`);
@@ -1155,7 +1159,7 @@ function setMode(mode) {{
     'graphic-text': '3:4',
     'poster': '9:16',
     'article-illust': '4:3',
-    'article-cover': '2.35:1',
+    'article-cover': '16:9',
     'photo': '3:4'
   }};
   const targetRatio = defaultRatios[mode];
@@ -1274,7 +1278,7 @@ function renderLayoutFilters() {{
     <button type="button" class="modal-filter-btn" data-filter="social-card">Social Cards (SC) (${{scCount}})</button>
     <button type="button" class="modal-filter-btn" data-filter="infographic">Infographics (IG) (${{igCount}})</button>
     <button type="button" class="modal-filter-btn" data-filter="comic-storyboard">Comic Storyboards (SB) (${{sbCount}})</button>
-    <button type="button" class="modal-filter-btn" data-filter="ip-character">IP Design (IP) (${{ipCount}})</button>
+    <button type="button" class="modal-filter-btn" data-filter="ip-character">Characters &amp; Mascots (IP) (${{ipCount}})</button>
     <button type="button" class="modal-filter-btn" data-filter="ecommerce">E-commerce (EC) (${{ecCount}})</button>
     <button type="button" class="modal-filter-btn" data-filter="logo">Logo Design (LG) (${{logoCount}})</button>
   `;

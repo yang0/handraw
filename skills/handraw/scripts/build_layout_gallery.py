@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the offline pure-English layout gallery from canonical layout index."""
+"""Build the offline layout gallery from canonical layout index."""
 from __future__ import annotations
 
 import html
@@ -17,7 +17,7 @@ CATEGORIES = (
     ("social-card", "Social Cards", "Airy visual breathing room with low cognitive load, ideal for Instagram carousels, newsletters, and quote cards."),
     ("infographic", "Infographics", "Clear hierarchical logic and visual data structures, ideal for knowledge explainers, checklists, and guides."),
     ("comic-storyboard", "Comic Storyboards", "Multi-panel continuous sequential narrative with crisp camera pacing for strips and webtoons."),
-    ("ip-character", "IP Design", "IP Design Workflow: Start with IP-001 turnaround, archive to your Custom Library, then reference it across series."),
+    ("ip-character", "Characters & Mascots", "Character Workflow: Start with IP-002 (3-view turnaround), save it to your Custom Library, then reuse it across scenes."),
     ("ecommerce", "E-commerce", "Product hero compositions, spec sheets, lifestyle frames, and feature callout layouts."),
     ("logo", "Logo Design", "18 brand mark archetypes across symbol marks, wordmarks, emblems, monoline icons, negative space, and badges."),
 )
@@ -47,7 +47,7 @@ def gallery_html(layouts: list[dict[str, object]]) -> str:
 
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Layout Numbered Gallery</title>
+<title>Handraw Layout Gallery</title>
 {BRAND_HEAD_TAGS}
 <script src="layouts-thumbnails.js"></script>{IMAGE_FALLBACK_SCRIPT}
 <style>
@@ -71,7 +71,7 @@ dialog{{width:min(94vw,1100px);max-height:92vh;overflow-y:auto;box-sizing:border
 </header>
 <main>
 <div class="gallery-title-bar">
-<h1>Layout Numbered Gallery</h1>
+<h1>Handraw Layout Gallery</h1>
 <div class="size-switcher" role="group" aria-label="Thumbnail Size">
 <span class="size-label">Size</span>
 <div class="size-btn-group">

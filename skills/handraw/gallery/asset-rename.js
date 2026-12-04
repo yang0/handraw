@@ -23,6 +23,7 @@
     return Array.isArray(items) ? items.find(item => item && item.id === id) : undefined;
   }
   function displayName(card, name) {
+    card.dataset.name = name;
     card.dataset.nameEn = name;
     const title = card.querySelector(".char-name");
     if (title) {
@@ -36,7 +37,7 @@
 
   const overrides = readOverrides();
   for (const card of cards) {
-    const category = categories[card.closest(".asset-panel")?.id];
+    const category = categories[card.closest(".tab-panel, .asset-panel")?.id];
     const id = card.dataset.id;
     if (!category || !id) continue;
     const asset = assetFor(category, id);
@@ -99,7 +100,7 @@
   let selected = null;
 
   cards.forEach(card => {
-    const category = categories[card.closest(".asset-panel")?.id];
+    const category = categories[card.closest(".tab-panel, .asset-panel")?.id];
     const id = card.dataset.id;
     const actions = card.querySelector(".char-card-actions");
     if (!category || !id || !actions || !assetFor(category, id)) return;
@@ -109,7 +110,7 @@
     button.textContent = "Rename";
     button.addEventListener("click", () => {
       selected = { card, category, id };
-      input.value = card.dataset.nameEn || "";
+      input.value = card.dataset.name || card.dataset.nameEn || "";
       status.textContent = "";
       dialog.showModal();
       input.focus();
