@@ -245,6 +245,33 @@ def main() -> None:
             leaks = custom_leak_re.findall(text)
             if leaks:
                 fail(f"Custom asset leaked into {rel}: {leaks}")
+        if p.name == "tutorials.html":
+            tut_text = p.read_text(encoding="utf-8", errors="ignore")
+            required_assembler_tokens = [
+                "assembler-box",
+                "picker-dialog",
+                "assets-module",
+                "slot-layout",
+                "slot-style",
+                "slot-char-style",
+                "slot-scene-style",
+                "slot-color",
+                "slot-tone",
+                "checkbox-fusion",
+                "checkbox-tone",
+                "checkbox-batch",
+                "checkbox-mix-layouts",
+                "btn-gacha",
+                "btn-reset",
+                "assembled-text",
+                "tutorials-list",
+                "formula-box",
+                "copy-btn",
+                'src="../../../images/custom/custom_assets.js"',
+            ]
+            for tok in required_assembler_tokens:
+                if tok not in tut_text:
+                    fail(f"tutorials.html missing Prompt Assembler UI token: {tok}")
 
     print(
         f"PASS: {len(styles)} styles, {len(layouts)} layouts, {len(colors)} colors, "
