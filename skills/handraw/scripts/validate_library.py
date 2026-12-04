@@ -245,6 +245,13 @@ def main() -> None:
             leaks = custom_leak_re.findall(text)
             if leaks:
                 fail(f"Custom asset leaked into {rel}: {leaks}")
+        if rel.startswith("skills/handraw/gallery/") and p.suffix == ".html" and p.name != "characters.html":
+            gal_text = p.read_text(encoding="utf-8", errors="ignore")
+            if re.search(r"object-fit\s*:\s*cover", gal_text, re.I) or re.search(r"aspect-ratio\s*:\s*1\s*/\s*1", gal_text, re.I):
+                fail(f"Non-adaptive cropping CSS found in {rel}")
+            if p.name in {"index.html", "layouts.html", "colors.html", "assets.html"}:
+                if not re.search(r'<img[^>]*\bwidth="\d+"[^>]*\bheight="\d+"', gal_text):
+                    fail(f"Missing intrinsic width/height attributes on gallery card images in {rel}")
         if p.name == "tutorials.html":
             tut_text = p.read_text(encoding="utf-8", errors="ignore")
             required_assembler_tokens = [

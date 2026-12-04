@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 from brand_assets import BRAND_HEAD_TAGS
-from gallery_common import IMAGE_FALLBACK_SCRIPT, SHARED_NAV_CSS, build_site_nav
+from gallery_common import IMAGE_FALLBACK_SCRIPT, SHARED_NAV_CSS, build_site_nav, get_image_dims
 
 SKILL = Path(__file__).resolve().parents[1]
 GALLERY = SKILL / "gallery" / "tutorials.html"
@@ -87,15 +87,22 @@ def build_html() -> str:
     except Exception:
         pass
 
+    def with_dims(entry: dict[str, object], img_src: str) -> dict[str, object]:
+        dims = get_image_dims(img_src)
+        if dims:
+            entry["w"], entry["h"] = dims
+        return entry
+
     def to_preset_asset(p: dict[str, object], category: str) -> dict[str, object]:
-        return {
+        img_src = str(p.get("image", ""))
+        return with_dims({
             "id": str(p.get("id", "")),
             "name": str(p.get("name_en") or p.get("name", "")),
             "cat": category,
-            "img": str(p.get("image", "")),
+            "img": img_src,
             "tags": p.get("tags", []),
             "is_custom": False,
-        }
+        }, img_src)
 
     # Static HTML strictly contains official presets only (never bake local custom assets into Git)
     assets_data = (
@@ -105,47 +112,47 @@ def build_html() -> str:
     )
 
     styles_data = [
-        {
+        with_dims({
             "id": str(s["number"]),
             "name": str(s["generation_name"]),
             "ref": str(s.get("reference", "")),
             "group": str(s["number"]).split("-")[0],
             "group_name": str(s.get("group", "")),
             "img": individual_image_path(str(s["number"])),
-        }
+        }, individual_image_path(str(s["number"])))
         for s in styles_raw
     ]
 
     layouts_data = [
-        {
+        with_dims({
             "id": str(l["id"]),
             "name": str(l.get("name_en") or l.get("name", "")),
             "cat": str(l.get("category", "social-card")),
             "img": str(l["image"]),
-        }
+        }, str(l["image"]))
         for l in layouts_raw
     ]
 
     colors_data = [
-        {
+        with_dims({
             "id": str(c["id"]),
             "name": str(c["name"]),
             "cat": str(c.get("category", "all")),
             "cat_name": str(c.get("category_name", "")),
             "img": str(c["image"]),
-        }
+        }, str(c["image"]))
         for c in colors_raw
     ]
 
     tones_data = [
-        {
+        with_dims({
             "id": str(t["id"]),
             "name": str(t["name"]),
             "cat": str(t.get("category", "atmosphere")),
             "cat_name": str(t.get("category_name", "")),
             "desc": str(t.get("desc", "")),
             "img": str(t["image"]),
-        }
+        }, str(t["image"]))
         for t in tones_raw
     ]
 
@@ -266,11 +273,11 @@ main{{max-width:1240px;margin:auto;padding:24px 30px 50px}}
 .btn-add-assets:hover{{background:#cf4f33;border-color:#cf4f33}}
 .assets-empty-trigger{{width:100%;min-height:76px;border:2px dashed #dcd5ca;border-radius:10px;background:#fffdfa;display:flex;align-items:center;justify-content:center;gap:10px;cursor:pointer;color:#786f65;font:inherit;font-size:13.5px;font-weight:700;padding:16px 20px;transition:all .15s}}
 .assets-empty-trigger:hover{{border-color:#b74227;color:#b74227;background:#fff8f5}}
-.assets-tray-cards{{display:flex;flex-wrap:wrap;gap:12px;align-items:stretch}}
+.assets-tray-cards{{display:flex;flex-wrap:wrap;gap:12px;align-items:center}}
 .asset-tray-card{{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #ded8cf;border-radius:10px;padding:8px 10px;box-shadow:0 1px 4px rgba(0,0,0,0.03);position:relative;transition:all .15s;max-width:280px;min-width:0;overflow:hidden;flex:0 0 auto}}
 .asset-tray-card:hover{{border-color:#b74227;box-shadow:0 2px 8px rgba(183,66,39,0.08)}}
-.asset-tray-thumb-wrap{{width:52px;height:52px;min-width:52px;max-width:52px;min-height:52px;max-height:52px;border-radius:6px;overflow:hidden;background:#eee;border:1px solid #ded8cf;flex-shrink:0;display:flex;align-items:center;justify-content:center}}
-.asset-tray-img{{width:100%;height:100%;object-fit:cover;display:block}}
+.asset-tray-thumb-wrap{{width:68px;height:auto;border-radius:6px;overflow:hidden;background:#f2ede5;border:1px solid #ded8cf;flex-shrink:0}}
+.asset-tray-img{{width:100%;height:auto;display:block}}
 .asset-tray-info{{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1;overflow:hidden}}
 .asset-badge{{font-size:11px;font-weight:800;padding:1px 5px;border-radius:4px;letter-spacing:0.3px;white-space:nowrap;width:fit-content}}
 .asset-badge.is-char{{background:#fff0eb;color:#b74227;border:1px solid #fedcd3}}
@@ -283,7 +290,7 @@ main{{max-width:1240px;margin:auto;padding:24px 30px 50px}}
 .asset-tray-more:hover{{border-color:#b74227;color:#b74227;background:#fff8f5}}
 
 /* Slots Grid */
-.slots-grid{{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:0}}
+.slots-grid{{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:0;align-items:start}}
 .slots-grid.is-fusion{{grid-template-columns:repeat(4,1fr)}}
 .slots-grid.is-tone{{grid-template-columns:repeat(4,1fr)}}
 .slots-grid.is-fusion.is-tone{{grid-template-columns:repeat(5,1fr)}}
@@ -302,9 +309,9 @@ main{{max-width:1240px;margin:auto;padding:24px 30px 50px}}
 .slot-optional{{font-size:11px;font-weight:600;color:#8c8276;background:#eee8df;padding:1px 5px;border-radius:3px}}
 .slot-trigger{{width:100%;min-height:92px;border:2px dashed #c9c1b6;border-radius:8px;background:#fffdfa;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;cursor:pointer;color:#786f65;font:inherit;font-size:13px;font-weight:650;transition:all .15s}}
 .slot-trigger:hover{{border-color:#b74227;color:#b74227;background:#fff8f5}}
-.slot-filled{{display:flex;align-items:center;gap:10px;min-height:92px;box-sizing:border-box;background:#fff;border-radius:8px}}
-.slot-img-wrap{{position:relative;width:72px;height:72px;border-radius:6px;overflow:hidden;flex-shrink:0;background:#eee;border:1px solid #dcd5ca}}
-.slot-img-wrap img{{width:100%;height:100%;object-fit:cover;display:block}}
+.slot-filled{{display:flex;align-items:center;gap:10px;min-height:92px;height:auto;padding:4px 0;box-sizing:border-box;background:#fff;border-radius:8px}}
+.slot-img-wrap{{position:relative;width:76px;height:auto;border-radius:6px;overflow:hidden;flex-shrink:0;background:#f2ede5;border:1px solid #dcd5ca}}
+.slot-img-wrap img{{width:100%;height:auto;display:block}}
 .slot-count-badge{{position:absolute;top:4px;right:4px;background:#b74227;color:#fff;font-size:10px;font-weight:800;padding:1px 5px;border-radius:10px;line-height:1.2;box-shadow:0 1px 3px rgba(0,0,0,0.3);z-index:2}}
 .slot-meta{{display:flex;flex-direction:column;gap:3px;flex:1;min-width:0}}
 .slot-code{{font-size:12px;font-weight:800;color:#b74227}}
@@ -339,13 +346,13 @@ dialog::backdrop{{background:#000a}}
 .modal-filter-btn.is-active{{background:#b74227;color:#fff;border-color:#b74227}}
 .modal-search-wrap{{margin-bottom:14px}}
 .modal-search{{width:100%;box-sizing:border-box;border:1px solid #c9c1b6;border-radius:7px;padding:8px 12px;font:inherit;font-size:13.5px}}
-.modal-grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(115px,1fr));gap:10px;max-height:54vh;overflow-y:auto;padding-right:4px}}
-.picker-card{{display:flex;flex-direction:column;box-sizing:border-box;padding:0;border:1px solid #ded8cf;border-radius:8px;background:#fff;cursor:pointer;overflow:hidden;text-align:left;position:relative;transition:transform .15s,box-shadow .15s,border-color .15s}}
+.modal-grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;align-items:start;grid-auto-rows:max-content;max-height:58vh;overflow-y:auto;padding-right:4px}}
+.picker-card{{appearance:none;-webkit-appearance:none;display:flex;flex-direction:column;height:auto;flex-shrink:0;box-sizing:border-box;padding:0;border:1px solid #ded8cf;border-radius:8px;background:#fff;cursor:pointer;overflow:hidden;text-align:left;position:relative;transition:transform .15s,box-shadow .15s,border-color .15s}}
 .picker-card:hover{{transform:translateY(-2px);border-color:#b74227;box-shadow:0 4px 12px rgba(0,0,0,0.1)}}
 .picker-card.is-selected{{border-color:#b74227;box-shadow:0 0 0 2px #b74227}}
 .picker-card.is-selected .picker-card-check{{display:flex}}
 .picker-card-check{{display:none;position:absolute;top:6px;right:6px;width:20px;height:20px;border-radius:50%;background:#2a854a;color:#fff;align-items:center;justify-content:center;font-size:11px;font-weight:900;box-shadow:0 1px 4px rgba(0,0,0,0.25);z-index:2}}
-.picker-card-img{{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:top;display:block;background:#eee}}
+.picker-card-img{{width:100%;height:auto;flex-shrink:0;display:block;background:#f2ede5}}
 .picker-card-info{{padding:5px 6px;background:#fffdfa;display:flex;flex-direction:column;gap:1px}}
 .picker-card-id{{font-size:10.5px;font-weight:800;color:#b74227}}
 .picker-card-name{{font-size:11px;font-weight:700;color:#24211e;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;line-height:1.2}}
@@ -389,7 +396,7 @@ dialog::backdrop{{background:#000a}}
   .step-toolbar{{margin-left:0;width:100%;justify-content:flex-start}}
   .output-actions{{margin-left:0;width:100%}}
   .copy-main-btn{{width:100%;justify-content:center}}
-  .modal-grid{{grid-template-columns:repeat(auto-fill,minmax(95px,1fr))}}
+  .modal-grid{{grid-template-columns:repeat(auto-fill,minmax(105px,1fr))}}
 }}
 </style>
 {IMAGE_FALLBACK_SCRIPT}
@@ -1359,11 +1366,12 @@ function renderPickerItems() {{
 
   pickerGrid.innerHTML = filtered.map(item => {{
     const displayName = item.name;
+    const dimAttrs = (item.w && item.h) ? ` width="${{item.w}}" height="${{item.h}}"` : '';
     if (currentPickerType === 'asset') {{
       const isSel = selectedAssets.some(x => x.id === item.id);
       return `
         <button type="button" class="picker-card${{isSel ? ' is-selected' : ''}}" data-id="${{item.id}}">
-          <img class="picker-card-img" src="${{item.img}}" alt="${{displayName}}" loading="lazy">
+          <img class="picker-card-img" src="${{item.img}}"${{dimAttrs}} alt="${{displayName}}" loading="lazy">
           <span class="picker-card-check">✓</span>
           <div class="picker-card-info">
             <span class="picker-card-id">${{item.id}}</span>
@@ -1377,7 +1385,7 @@ function renderPickerItems() {{
       const isSel = selectedTones.some(x => x.id === item.id);
       return `
         <button type="button" class="picker-card${{isSel ? ' is-selected' : ''}}" data-id="${{item.id}}" title="${{item.desc || displayName}}">
-          <img class="picker-card-img" src="${{item.img}}" alt="${{displayName}}" loading="lazy">
+          <img class="picker-card-img" src="${{item.img}}"${{dimAttrs}} alt="${{displayName}}" loading="lazy">
           <span class="picker-card-check">✓</span>
           <div class="picker-card-info">
             <span class="picker-card-id">${{item.id}}</span>
@@ -1392,7 +1400,7 @@ function renderPickerItems() {{
     const badgeHtml = badge ? `<span class="picker-card-id">${{badge}}</span>` : '';
     return `
       <button type="button" class="picker-card${{isSel ? ' is-selected' : ''}}" data-id="${{item.id}}">
-        <img class="picker-card-img" src="${{item.img}}" alt="${{displayName}}" loading="lazy">
+        <img class="picker-card-img" src="${{item.img}}"${{dimAttrs}} alt="${{displayName}}" loading="lazy">
         <div class="picker-card-info">
           ${{badgeHtml}}
           <span class="picker-card-name" title="${{displayName}}">${{displayName}}</span>

@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 from brand_assets import BRAND_HEAD_TAGS
-from gallery_common import IMAGE_FALLBACK_SCRIPT, SHARED_NAV_CSS, build_site_nav
+from gallery_common import IMAGE_FALLBACK_SCRIPT, SHARED_NAV_CSS, build_site_nav, img_dim_attrs
 from gallery_thumbnails import write_thumbnail_fallback
 from layout_library import load_layouts
 
@@ -37,7 +37,7 @@ def gallery_html(layouts: list[dict[str, object]]) -> str:
         f'data-prompt="{html.escape(str(l["prompt"]), quote=True)}" '
         f'data-name="{html.escape(str(l.get("name_en") or l["name"]), quote=True)}" '
         f'aria-label="View {l["id"]} {html.escape(str(l.get("name_en") or l["name"]), quote=True)}">'
-        f'<img src="{html.escape(str(l["image"]), quote=True)}" alt="{l["id"]} {html.escape(str(l.get("name_en") or l["name"]), quote=True)}" loading="lazy">'
+        f'<img src="{html.escape(str(l["image"]), quote=True)}"{img_dim_attrs(str(l["image"]))} alt="{l["id"]} {html.escape(str(l.get("name_en") or l["name"]), quote=True)}" loading="lazy">'
         f'<span class="layout-info"><span class="layout-id">{l["id"]}</span>'
         f'<span class="layout-name">{html.escape(str(l.get("name_en") or l["name"]))}</span></span></button>'
         for l in layouts
@@ -58,12 +58,12 @@ def gallery_html(layouts: list[dict[str, object]]) -> str:
 .size-switcher{{display:inline-flex;align-items:center;gap:6px;background:#eee8df;padding:3px 6px;border-radius:8px;border:1px solid #dcd5ca;margin-left:auto}} .size-label{{font-size:12px;color:#786f65;font-weight:700;line-height:1;margin-left:2px}} .size-btn-group{{display:inline-flex;align-items:center;gap:3px}} .size-btn{{border:1px solid transparent;background:transparent;color:#514a43;font:inherit;font-size:12px;font-weight:750;padding:2px 8px;border-radius:5px;cursor:pointer}} .size-btn:hover{{color:#b74227;background:#ffffffa0}} .size-btn.is-active{{background:#b74227;color:#fff;border-color:#b74227}}
 .lead{{margin:8px 0 20px;color:#665f57}}
 .gallery{{--columns:4;--gap:18px;display:grid;grid-template-columns:repeat(var(--columns),minmax(0,1fr));gap:var(--gap);align-items:start}} .masonry-column{{display:flex;flex-direction:column;gap:var(--gap);min-width:0}}
-.layout-card{{display:block;box-sizing:border-box;position:relative;width:100%;margin:0;padding:0;border:0;border-radius:12px;background:#fff;box-shadow:0 1px 5px #0002;overflow:hidden;cursor:zoom-in;text-align:left}} .layout-card:focus-visible,.filter:focus-visible,.copy:focus-visible,.close:focus-visible{{outline:3px solid #d67d4d;outline-offset:3px}}
-.layout-card img{{display:block;width:100%;height:auto}} .layout-info{{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:10px 12px;background:#fffdf9}} .layout-id{{color:#b74227;font-weight:850;font-variant-numeric:tabular-nums;white-space:nowrap}} .layout-name{{overflow:hidden;color:#514a43;font-size:13px;text-overflow:ellipsis;white-space:nowrap}}
+.layout-card{{appearance:none;-webkit-appearance:none;display:block;box-sizing:border-box;position:relative;width:100%;height:auto;margin:0;padding:0;border:0;border-radius:12px;background:#fff;box-shadow:0 1px 5px #0002;overflow:hidden;cursor:zoom-in;text-align:left}} .layout-card:focus-visible,.filter:focus-visible,.copy:focus-visible,.close:focus-visible{{outline:3px solid #d67d4d;outline-offset:3px}}
+.layout-card img{{display:block;width:100%;height:auto;background:#ede8e1}} .layout-info{{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:10px 12px;background:#fffdf9}} .layout-id{{color:#b74227;font-weight:850;font-variant-numeric:tabular-nums;white-space:nowrap}} .layout-name{{overflow:hidden;color:#514a43;font-size:13px;text-overflow:ellipsis;white-space:nowrap}}
 @media(max-width:1100px){{.gallery{{--columns:3}}}} @media(max-width:720px){{main{{padding:16px 20px 20px}} .site-nav{{padding:10px 20px;flex-wrap:wrap;gap:8px}} .nav-right{{width:100%;margin-left:0}} .sub-nav{{padding:8px 20px;overflow-x:auto}} .gallery{{--columns:2;--gap:12px}}}} @media(max-width:420px){{.gallery{{--columns:1}}}}
 [data-size="1x"] .gallery{{--columns:8;--gap:10px}} [data-size="1x"] .layout-card{{border-radius:8px}} [data-size="1x"] .layout-info{{padding:6px 8px}} [data-size="1x"] .layout-id,[data-size="1x"] .layout-name{{font-size:11.5px}}
 @media(max-width:1200px){{[data-size="1x"] .gallery{{--columns:6;--gap:9px}}}} @media(max-width:960px){{[data-size="1x"] .gallery{{--columns:5;--gap:8px}}}} @media(max-width:720px){{[data-size="1x"] .gallery{{--columns:4;--gap:8px}}}} @media(max-width:480px){{[data-size="1x"] .gallery{{--columns:2;--gap:6px}}}}
-dialog{{width:min(94vw,1100px);padding:14px;border:0;border-radius:14px;background:#171513;color:#fff;box-shadow:0 20px 70px #0008}} dialog::backdrop{{background:#000b}} dialog img{{display:block;max-width:100%;max-height:78vh;margin:auto;object-fit:contain}} .dialog-actions{{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-start;margin-top:10px}} .dialog-label{{margin:0;font-weight:700;margin-right:auto}} .copy,.close{{border:0;border-radius:7px;padding:7px 12px;font:inherit;font-size:13.5px;font-weight:600;cursor:pointer}} .copy{{background:#b74227;color:#fff}} .copy:hover{{background:#cf4f33}} .close{{background:#332f2b;color:#ded8cf}} .close:hover{{background:#47423d;color:#fff}} .dialog-tip{{margin:8px 0 0;font-size:12px;color:#a8a199;text-align:center}} [hidden]{{display:none!important}}
+dialog{{width:min(94vw,1100px);max-height:92vh;overflow-y:auto;box-sizing:border-box;padding:14px;border:0;border-radius:14px;background:#171513;color:#fff;box-shadow:0 20px 70px #0008}} dialog::backdrop{{background:#000b}} dialog img{{display:block;width:auto;height:auto;max-width:100%;max-height:76vh;margin:auto;object-fit:contain;border-radius:8px}} .dialog-actions{{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-start;margin-top:10px}} .dialog-label{{margin:0;font-weight:700;margin-right:auto}} .copy,.close{{border:0;border-radius:7px;padding:7px 12px;font:inherit;font-size:13.5px;font-weight:600;cursor:pointer}} .copy{{background:#b74227;color:#fff}} .copy:hover{{background:#cf4f33}} .close{{background:#332f2b;color:#ded8cf}} .close:hover{{background:#47423d;color:#fff}} .dialog-tip{{margin:8px 0 0;font-size:12px;color:#a8a199;text-align:center}} [hidden]{{display:none!important}}
 </style></head><body>
 <header class="sticky-header">
 {build_site_nav("layouts.html")}

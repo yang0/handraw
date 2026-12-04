@@ -8,7 +8,8 @@ import sys
 from pathlib import Path
 
 from brand_assets import BRAND_HEAD_TAGS
-from gallery_common import IMAGE_FALLBACK_SCRIPT, SHARED_NAV_CSS, build_site_nav
+from gallery_common import IMAGE_FALLBACK_SCRIPT, SHARED_NAV_CSS, build_site_nav, img_dim_attrs
+from gallery_thumbnails import write_thumbnail_fallback
 
 SKILL = Path(__file__).resolve().parents[1]
 CHARACTERS_JSON = SKILL / "references" / "characters.json"
@@ -44,7 +45,7 @@ def render_cards(items: list[dict[str, object]], category_label: str) -> str:
 
         cards.append(f'''<article class="char-card" data-id="{item_id}" data-name="{name_en}" data-image="{img_src}">
   <div class="char-thumb-wrap" tabindex="0" role="button" aria-label="View {name_en} reference sheet">
-    <img src="{img_src}" alt="{name_en}" loading="lazy">
+    <img src="{img_src}"{img_dim_attrs(str(item.get("image", "")))} alt="{name_en}" loading="lazy">
     <span class="view-badge">{category_label}</span>
   </div>
   <div class="char-card-body">
@@ -88,7 +89,7 @@ def build_assets_gallery() -> None:
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Custom Asset Library - Handraw</title>
 {BRAND_HEAD_TAGS}
-{IMAGE_FALLBACK_SCRIPT}
+<script src="assets-thumbnails.js"></script>{IMAGE_FALLBACK_SCRIPT}
 <script src="../../../images/custom/custom_assets.js"></script>
 <style>
 :root {{
@@ -116,11 +117,11 @@ body {{ margin: 0; }} main {{ max-width: 1440px; margin: auto; padding: 20px 30p
 .init-notice-banner {{ margin: 0 0 12px; padding: 10px 14px; border-radius: 8px; background: #fff4ef; color: #6e2d1d; font-size: 13.5px; }}
 .guide-steps-list {{ margin: 0; padding-left: 20px; color: #514a43; font-size: 14px; line-height: 1.65; }}
 .char-grid-title {{ font-size: 16px; font-weight: 800; color: #3b352f; margin: 14px 0 12px; display: flex; align-items: center; gap: 8px; }}
-.char-grid {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px; }}
+.char-grid {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; align-items: start; }}
 .char-card {{ background: #fff; border: 1px solid #e3dcd0; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 2px 8px rgba(0,0,0,0.04); transition: transform .15s, box-shadow .15s; }}
 .char-card:hover {{ transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,0.09); }}
-.char-thumb-wrap {{ position: relative; aspect-ratio: 1/1; background: #f2ede5; cursor: zoom-in; overflow: hidden; }}
-.char-thumb-wrap img {{ width: 100%; height: 100%; object-fit: contain; display: block; }}
+.char-thumb-wrap {{ position: relative; width: 100%; height: auto; flex-shrink: 0; background: #f2ede5; cursor: zoom-in; overflow: hidden; }}
+.char-thumb-wrap img {{ width: 100%; height: auto; display: block; }}
 .view-badge {{ position: absolute; bottom: 8px; left: 8px; padding: 2px 8px; border-radius: 6px; background: rgba(23,21,19,0.75); color: #fff; font-size: 11px; font-weight: 700; }}
 .char-card-body {{ padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; flex: 1; }}
 .char-card-header {{ display: flex; align-items: center; justify-content: space-between; gap: 6px; }}
@@ -138,9 +139,9 @@ body {{ margin: 0; }} main {{ max-width: 1440px; margin: auto; padding: 20px 30p
 .use-char-btn:hover {{ background: var(--accent-hover); color: #fff; }}
 .empty-state-card {{ background: #fffdf9; border: 1px dashed #d3cabe; border-radius: 12px; padding: 28px; text-align: center; color: #665f57; }}
 .tab-panel {{ display: none; }} .tab-panel.is-active {{ display: block; }}
-dialog#preview-dialog {{ width: min(94vw, 900px); padding: 16px; border: 0; border-radius: 14px; background: #171513; color: #fff; box-shadow: 0 20px 70px #0008; }}
+dialog#preview-dialog {{ width: min(94vw, 900px); max-height: 92vh; overflow-y: auto; box-sizing: border-box; padding: 16px; border: 0; border-radius: 14px; background: #171513; color: #fff; box-shadow: 0 20px 70px #0008; }}
 dialog::backdrop {{ background: #000b; }}
-dialog img {{ display: block; max-width: 100%; max-height: 75vh; margin: 0 auto 12px; object-fit: contain; border-radius: 8px; }}
+dialog img {{ display: block; width: auto; height: auto; max-width: 100%; max-height: 75vh; margin: 0 auto 12px; object-fit: contain; border-radius: 8px; }}
 .dialog-actions {{ display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }}
 .dialog-close {{ margin-left: auto; border: 0; border-radius: 7px; padding: 7px 14px; background: #332f2b; color: #ded8cf; cursor: pointer; font: inherit; font-weight: 600; }}
 @media(max-width:760px){{main{{padding:14px 16px}} .site-nav{{padding:10px 16px;flex-wrap:wrap}} .nav-right{{width:100%;margin-left:0}} .sub-library-nav{{padding:8px 16px;overflow-x:auto}}}}
@@ -303,6 +304,7 @@ hydrateCustomAssets();
 
     OUTPUT_HTML.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_HTML.write_text(page_html, encoding="utf-8")
+    write_thumbnail_fallback(OUTPUT_HTML)
     print(f"Built custom assets gallery: {OUTPUT_HTML}")
 
     redirect_html_content = '''<!doctype html>

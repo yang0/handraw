@@ -2,7 +2,45 @@
 """Shared pure-English UI chrome, navigation, and image fallback helpers for Handraw galleries."""
 from __future__ import annotations
 
+from functools import lru_cache
+from pathlib import Path
+
+from PIL import Image
+
 from brand_assets import BRAND_NAV_CSS, BRAND_NAV_HTML
+
+ROOT = Path(__file__).resolve().parents[3]
+
+
+@lru_cache(maxsize=1024)
+def get_image_dims(rel_src: str) -> tuple[int, int] | None:
+    """Resolve natural (width, height) pixels for a gallery-relative image path."""
+    if not rel_src:
+        return None
+    normalized = rel_src.replace("\\", "/")
+    if "images/" in normalized:
+        sub = "images/" + normalized.split("images/", 1)[1]
+    else:
+        sub = normalized.lstrip("./")
+        while sub.startswith("../"):
+            sub = sub[3:]
+    path = ROOT / sub
+    if not path.is_file():
+        return None
+    try:
+        with Image.open(path) as img:
+            return img.size
+    except Exception:
+        return None
+
+
+def img_dim_attrs(rel_src: str) -> str:
+    """Return HTML width/height attributes for intrinsic aspect-ratio reservation."""
+    dims = get_image_dims(rel_src)
+    if not dims:
+        return ""
+    w, h = dims
+    return f' width="{w}" height="{h}"'
 
 GITHUB_SVG = (
     '<svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" '
