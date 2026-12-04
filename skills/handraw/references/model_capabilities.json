@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "description": "Model-specific ability to activate a curated style from its title or visual traits. Calibrated models emit rich copyright-safe English visual traits directly; unknown third-party models also include the 4-grid reference image fallback.",
+  "default": {
+    "name_activation": "weak",
+    "traits_activation": "strong",
+    "use_reference_image": true,
+    "note": "No explicit calibration available for this model. Include visual traits and fallback reference image for faithful reproduction."
+  },
+  "models": {
+    "gpt-image-2": {
+      "name_activation": "weak",
+      "traits_activation": "strong",
+      "use_reference_image": false,
+      "note": "Use the descriptive style label plus full positive visual traits for every curated style. Empty-trait entries fall back to the reference image.",
+      "styles": {}
+    },
+    "gpt-image-2.6": {
+      "name_activation": "weak",
+      "traits_activation": "strong",
+      "use_reference_image": false,
+      "note": "Use the descriptive style label plus full positive visual traits for every curated style.",
+      "styles": {}
+    }
+  }
+}

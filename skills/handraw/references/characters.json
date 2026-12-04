@@ -1,0 +1,13 @@
+[
+  {
+    "id": "CH-001",
+    "name": "Black Cat Butler",
+    "image": "../../../images/characters/CH-001.webp",
+    "layout": "IP-002",
+    "tags": [
+      "Official Preset",
+      "Anthropomorphic",
+      "Turnaround Sheet"
+    ]
+  }
+]

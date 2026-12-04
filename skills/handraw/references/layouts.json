@@ -1,0 +1,2994 @@
+[
+  {
+    "id": "SB-001",
+    "category": "comic-storyboard",
+    "name": "Regular Grid",
+    "image": "../../../images/layouts/comic-storyboards/SB-001.webp",
+    "prompt_file": "layouts/SB-001.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Regular Grid",
+      "Regular",
+      "Grid",
+      "Comic",
+      "storyboard",
+      "panels"
+    ]
+  },
+  {
+    "id": "SB-002",
+    "category": "comic-storyboard",
+    "name": "Four-Panel Kish\u014dtenketsu",
+    "image": "../../../images/layouts/comic-storyboards/SB-002.webp",
+    "prompt_file": "layouts/SB-002.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Four-Panel Kish\u014dtenketsu",
+      "Four-Panel",
+      "Kish",
+      "tenketsu",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-003",
+    "category": "comic-storyboard",
+    "name": "Hero Panel + Inset Panels",
+    "image": "../../../images/layouts/comic-storyboards/SB-003.webp",
+    "prompt_file": "layouts/SB-003.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Hero Panel + Inset Panels",
+      "Hero",
+      "Panel",
+      "Inset",
+      "Panels",
+      "Comic"
+    ]
+  },
+  {
+    "id": "SB-004",
+    "category": "comic-storyboard",
+    "name": "Top Splash Panel Opening",
+    "image": "../../../images/layouts/comic-storyboards/SB-004.webp",
+    "prompt_file": "layouts/SB-004.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Top Splash Panel Opening",
+      "Top",
+      "Splash",
+      "Panel",
+      "Opening",
+      "Comic"
+    ]
+  },
+  {
+    "id": "SB-005",
+    "category": "comic-storyboard",
+    "name": "Bottom Climax Panel Ending",
+    "image": "../../../images/layouts/comic-storyboards/SB-005.webp",
+    "prompt_file": "layouts/SB-005.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Bottom Climax Panel Ending",
+      "Bottom",
+      "Climax",
+      "Panel",
+      "Ending",
+      "Comic"
+    ]
+  },
+  {
+    "id": "SB-006",
+    "category": "comic-storyboard",
+    "name": "Center Focal Panel",
+    "image": "../../../images/layouts/comic-storyboards/SB-006.webp",
+    "prompt_file": "layouts/SB-006.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Center Focal Panel",
+      "Center",
+      "Focal",
+      "Panel",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-007",
+    "category": "comic-storyboard",
+    "name": "Diagonal Dynamic Split",
+    "image": "../../../images/layouts/comic-storyboards/SB-007.webp",
+    "prompt_file": "layouts/SB-007.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Diagonal Dynamic Split",
+      "Diagonal",
+      "Dynamic",
+      "Split",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-008",
+    "category": "comic-storyboard",
+    "name": "Z-Pattern Reading Flow",
+    "image": "../../../images/layouts/comic-storyboards/SB-008.webp",
+    "prompt_file": "layouts/SB-008.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Z-Pattern Reading Flow",
+      "Z-Pattern",
+      "Reading",
+      "Flow",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-009",
+    "category": "comic-storyboard",
+    "name": "S-Curve Narrative Flow",
+    "image": "../../../images/layouts/comic-storyboards/SB-009.webp",
+    "prompt_file": "layouts/SB-009.md",
+    "keywords": [
+      "Comic Storyboard",
+      "S-Curve Narrative Flow",
+      "S-Curve",
+      "Narrative",
+      "Flow",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-010",
+    "category": "comic-storyboard",
+    "name": "Spiral Inward Flow",
+    "image": "../../../images/layouts/comic-storyboards/SB-010.webp",
+    "prompt_file": "layouts/SB-010.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Spiral Inward Flow",
+      "Spiral",
+      "Inward",
+      "Flow",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-011",
+    "category": "comic-storyboard",
+    "name": "Radial Converging Panels",
+    "image": "../../../images/layouts/comic-storyboards/SB-011.webp",
+    "prompt_file": "layouts/SB-011.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Radial Converging Panels",
+      "Radial",
+      "Converging",
+      "Panels",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-012",
+    "category": "comic-storyboard",
+    "name": "Shattered Glass Panels",
+    "image": "../../../images/layouts/comic-storyboards/SB-012.webp",
+    "prompt_file": "layouts/SB-012.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Shattered Glass Panels",
+      "Shattered",
+      "Glass",
+      "Panels",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-013",
+    "category": "comic-storyboard",
+    "name": "Border Break",
+    "image": "../../../images/layouts/comic-storyboards/SB-013.webp",
+    "prompt_file": "layouts/SB-013.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Border Break",
+      "Border",
+      "Break",
+      "Comic",
+      "storyboard",
+      "characters"
+    ]
+  },
+  {
+    "id": "SB-014",
+    "category": "comic-storyboard",
+    "name": "Multi-Panel Spanning Character",
+    "image": "../../../images/layouts/comic-storyboards/SB-014.webp",
+    "prompt_file": "layouts/SB-014.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Multi-Panel Spanning Character",
+      "Multi-Panel",
+      "Spanning",
+      "Character",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-015",
+    "category": "comic-storyboard",
+    "name": "Continuous Background Across Panels",
+    "image": "../../../images/layouts/comic-storyboards/SB-015.webp",
+    "prompt_file": "layouts/SB-015.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Continuous Background Across Panels",
+      "Continuous",
+      "Background",
+      "Across",
+      "Panels",
+      "Comic"
+    ]
+  },
+  {
+    "id": "SB-016",
+    "category": "comic-storyboard",
+    "name": "Single Continuous Take",
+    "image": "../../../images/layouts/comic-storyboards/SB-016.webp",
+    "prompt_file": "layouts/SB-016.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Single Continuous Take",
+      "Single",
+      "Continuous",
+      "Take",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-017",
+    "category": "comic-storyboard",
+    "name": "Cinematic Filmstrip",
+    "image": "../../../images/layouts/comic-storyboards/SB-017.webp",
+    "prompt_file": "layouts/SB-017.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Cinematic Filmstrip",
+      "Cinematic",
+      "Filmstrip",
+      "Comic",
+      "storyboard",
+      "sequential"
+    ]
+  },
+  {
+    "id": "SB-018",
+    "category": "comic-storyboard",
+    "name": "Widescreen Horizontal Panels",
+    "image": "../../../images/layouts/comic-storyboards/SB-018.webp",
+    "prompt_file": "layouts/SB-018.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Widescreen Horizontal Panels",
+      "Widescreen",
+      "Horizontal",
+      "Panels",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-019",
+    "category": "comic-storyboard",
+    "name": "Vertical Skyscraper Panels",
+    "image": "../../../images/layouts/comic-storyboards/SB-019.webp",
+    "prompt_file": "layouts/SB-019.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Vertical Skyscraper Panels",
+      "Vertical",
+      "Skyscraper",
+      "Panels",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-020",
+    "category": "comic-storyboard",
+    "name": "Ultra-Slim Reaction Insets",
+    "image": "../../../images/layouts/comic-storyboards/SB-020.webp",
+    "prompt_file": "layouts/SB-020.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Ultra-Slim Reaction Insets",
+      "Ultra-Slim",
+      "Reaction",
+      "Insets",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-021",
+    "category": "comic-storyboard",
+    "name": "Eye Close-Up Sequence",
+    "image": "../../../images/layouts/comic-storyboards/SB-021.webp",
+    "prompt_file": "layouts/SB-021.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Eye Close-Up Sequence",
+      "Eye",
+      "Close-Up",
+      "Sequence",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-022",
+    "category": "comic-storyboard",
+    "name": "Hand Action Sequence",
+    "image": "../../../images/layouts/comic-storyboards/SB-022.webp",
+    "prompt_file": "layouts/SB-022.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Hand Action Sequence",
+      "Hand",
+      "Action",
+      "Sequence",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-023",
+    "category": "comic-storyboard",
+    "name": "Long Shot to Extreme Close-Up",
+    "image": "../../../images/layouts/comic-storyboards/SB-023.webp",
+    "prompt_file": "layouts/SB-023.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Long Shot to Extreme Close-Up",
+      "Long",
+      "Shot",
+      "Extreme",
+      "Close-Up",
+      "Comic"
+    ]
+  },
+  {
+    "id": "SB-024",
+    "category": "comic-storyboard",
+    "name": "Extreme Close-Up to Wide Reveal",
+    "image": "../../../images/layouts/comic-storyboards/SB-024.webp",
+    "prompt_file": "layouts/SB-024.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Extreme Close-Up to Wide Reveal",
+      "Extreme",
+      "Close-Up",
+      "Wide",
+      "Reveal",
+      "Comic"
+    ]
+  },
+  {
+    "id": "SB-025",
+    "category": "comic-storyboard",
+    "name": "Shot-Reverse-Shot",
+    "image": "../../../images/layouts/comic-storyboards/SB-025.webp",
+    "prompt_file": "layouts/SB-025.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Shot-Reverse-Shot",
+      "Comic",
+      "storyboard",
+      "alternating",
+      "character",
+      "close-ups"
+    ]
+  },
+  {
+    "id": "SB-026",
+    "category": "comic-storyboard",
+    "name": "Triple Rapid Close-Ups",
+    "image": "../../../images/layouts/comic-storyboards/SB-026.webp",
+    "prompt_file": "layouts/SB-026.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Triple Rapid Close-Ups",
+      "Triple",
+      "Rapid",
+      "Close-Ups",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-027",
+    "category": "comic-storyboard",
+    "name": "Action Breakdown",
+    "image": "../../../images/layouts/comic-storyboards/SB-027.webp",
+    "prompt_file": "layouts/SB-027.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Action Breakdown",
+      "Action",
+      "Breakdown",
+      "Comic",
+      "storyboard",
+      "single"
+    ]
+  },
+  {
+    "id": "SB-028",
+    "category": "comic-storyboard",
+    "name": "Motion Trail Strobe Sequence",
+    "image": "../../../images/layouts/comic-storyboards/SB-028.webp",
+    "prompt_file": "layouts/SB-028.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Motion Trail Strobe Sequence",
+      "Motion",
+      "Trail",
+      "Strobe",
+      "Sequence",
+      "Comic"
+    ]
+  },
+  {
+    "id": "SB-029",
+    "category": "comic-storyboard",
+    "name": "Static Panel Repetition",
+    "image": "../../../images/layouts/comic-storyboards/SB-029.webp",
+    "prompt_file": "layouts/SB-029.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Static Panel Repetition",
+      "Static",
+      "Panel",
+      "Repetition",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-030",
+    "category": "comic-storyboard",
+    "name": "Sudden Pacing Halt",
+    "image": "../../../images/layouts/comic-storyboards/SB-030.webp",
+    "prompt_file": "layouts/SB-030.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Sudden Pacing Halt",
+      "Sudden",
+      "Pacing",
+      "Halt",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-031",
+    "category": "comic-storyboard",
+    "name": "Post-Climax Negative Space",
+    "image": "../../../images/layouts/comic-storyboards/SB-031.webp",
+    "prompt_file": "layouts/SB-031.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Post-Climax Negative Space",
+      "Post-Climax",
+      "Negative",
+      "Space",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-032",
+    "category": "comic-storyboard",
+    "name": "Vertical Mirroring",
+    "image": "../../../images/layouts/comic-storyboards/SB-032.webp",
+    "prompt_file": "layouts/SB-032.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Vertical Mirroring",
+      "Vertical",
+      "Mirroring",
+      "Comic",
+      "storyboard",
+      "top"
+    ]
+  },
+  {
+    "id": "SB-033",
+    "category": "comic-storyboard",
+    "name": "Split-Side Confrontation",
+    "image": "../../../images/layouts/comic-storyboards/SB-033.webp",
+    "prompt_file": "layouts/SB-033.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Split-Side Confrontation",
+      "Split-Side",
+      "Confrontation",
+      "Comic",
+      "storyboard",
+      "opposing"
+    ]
+  },
+  {
+    "id": "SB-034",
+    "category": "comic-storyboard",
+    "name": "Dual Parallel Storylines",
+    "image": "../../../images/layouts/comic-storyboards/SB-034.webp",
+    "prompt_file": "layouts/SB-034.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Dual Parallel Storylines",
+      "Dual",
+      "Parallel",
+      "Storylines",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-035",
+    "category": "comic-storyboard",
+    "name": "Cross-Cutting Parallel Action",
+    "image": "../../../images/layouts/comic-storyboards/SB-035.webp",
+    "prompt_file": "layouts/SB-035.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Cross-Cutting Parallel Action",
+      "Cross-Cutting",
+      "Parallel",
+      "Action",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-036",
+    "category": "comic-storyboard",
+    "name": "Inset Memory Flashback",
+    "image": "../../../images/layouts/comic-storyboards/SB-036.webp",
+    "prompt_file": "layouts/SB-036.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Inset Memory Flashback",
+      "Inset",
+      "Memory",
+      "Flashback",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-037",
+    "category": "comic-storyboard",
+    "name": "Inset Fantasy Bubble",
+    "image": "../../../images/layouts/comic-storyboards/SB-037.webp",
+    "prompt_file": "layouts/SB-037.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Inset Fantasy Bubble",
+      "Inset",
+      "Fantasy",
+      "Bubble",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-038",
+    "category": "comic-storyboard",
+    "name": "Multi-CCTV Security Grid",
+    "image": "../../../images/layouts/comic-storyboards/SB-038.webp",
+    "prompt_file": "layouts/SB-038.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Multi-CCTV Security Grid",
+      "Multi-CCTV",
+      "Security",
+      "Grid",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-039",
+    "category": "comic-storyboard",
+    "name": "Smartphone Chat Overlay",
+    "image": "../../../images/layouts/comic-storyboards/SB-039.webp",
+    "prompt_file": "layouts/SB-039.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Smartphone Chat Overlay",
+      "Smartphone",
+      "Chat",
+      "Overlay",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-040",
+    "category": "comic-storyboard",
+    "name": "Detective Case File Collage",
+    "image": "../../../images/layouts/comic-storyboards/SB-040.webp",
+    "prompt_file": "layouts/SB-040.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Detective Case File Collage",
+      "Detective",
+      "Case",
+      "File",
+      "Collage",
+      "Comic"
+    ]
+  },
+  {
+    "id": "SB-041",
+    "category": "comic-storyboard",
+    "name": "Editorial Magazine Layout",
+    "image": "../../../images/layouts/comic-storyboards/SB-041.webp",
+    "prompt_file": "layouts/SB-041.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Editorial Magazine Layout",
+      "Editorial",
+      "Magazine",
+      "Comic",
+      "storyboard",
+      "bold"
+    ]
+  },
+  {
+    "id": "SB-042",
+    "category": "comic-storyboard",
+    "name": "Infographic Comic Hybrid",
+    "image": "../../../images/layouts/comic-storyboards/SB-042.webp",
+    "prompt_file": "layouts/SB-042.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Infographic Comic Hybrid",
+      "Infographic",
+      "Comic",
+      "Hybrid",
+      "storyboard",
+      "storytelling"
+    ]
+  },
+  {
+    "id": "SB-043",
+    "category": "comic-storyboard",
+    "name": "Map & Trail Journey",
+    "image": "../../../images/layouts/comic-storyboards/SB-043.webp",
+    "prompt_file": "layouts/SB-043.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Map & Trail Journey",
+      "Map",
+      "Trail",
+      "Journey",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-044",
+    "category": "comic-storyboard",
+    "name": "Chronological Timeline Progression",
+    "image": "../../../images/layouts/comic-storyboards/SB-044.webp",
+    "prompt_file": "layouts/SB-044.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Chronological Timeline Progression",
+      "Chronological",
+      "Timeline",
+      "Progression",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-045",
+    "category": "comic-storyboard",
+    "name": "Clock Face Radial Layout",
+    "image": "../../../images/layouts/comic-storyboards/SB-045.webp",
+    "prompt_file": "layouts/SB-045.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Clock Face Radial Layout",
+      "Clock",
+      "Face",
+      "Radial",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-046",
+    "category": "comic-storyboard",
+    "name": "Central Anchor Prop",
+    "image": "../../../images/layouts/comic-storyboards/SB-046.webp",
+    "prompt_file": "layouts/SB-046.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Central Anchor Prop",
+      "Central",
+      "Anchor",
+      "Prop",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-047",
+    "category": "comic-storyboard",
+    "name": "Central Anchor Protagonist",
+    "image": "../../../images/layouts/comic-storyboards/SB-047.webp",
+    "prompt_file": "layouts/SB-047.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Central Anchor Protagonist",
+      "Central",
+      "Anchor",
+      "Protagonist",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-048",
+    "category": "comic-storyboard",
+    "name": "Circular Loop Narrative",
+    "image": "../../../images/layouts/comic-storyboards/SB-048.webp",
+    "prompt_file": "layouts/SB-048.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Circular Loop Narrative",
+      "Circular",
+      "Loop",
+      "Narrative",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-049",
+    "category": "comic-storyboard",
+    "name": "Downward Plunge Flow",
+    "image": "../../../images/layouts/comic-storyboards/SB-049.webp",
+    "prompt_file": "layouts/SB-049.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Downward Plunge Flow",
+      "Downward",
+      "Plunge",
+      "Flow",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-050",
+    "category": "comic-storyboard",
+    "name": "Stepped Staircase Progression",
+    "image": "../../../images/layouts/comic-storyboards/SB-050.webp",
+    "prompt_file": "layouts/SB-050.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Stepped Staircase Progression",
+      "Stepped",
+      "Staircase",
+      "Progression",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-051",
+    "category": "comic-storyboard",
+    "name": "Undulating Wave Flow",
+    "image": "../../../images/layouts/comic-storyboards/SB-051.webp",
+    "prompt_file": "layouts/SB-051.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Undulating Wave Flow",
+      "Undulating",
+      "Wave",
+      "Flow",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-052",
+    "category": "comic-storyboard",
+    "name": "Free-Floating Unframed Panels",
+    "image": "../../../images/layouts/comic-storyboards/SB-052.webp",
+    "prompt_file": "layouts/SB-052.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Free-Floating Unframed Panels",
+      "Free-Floating",
+      "Unframed",
+      "Panels",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-053",
+    "category": "comic-storyboard",
+    "name": "Frameless Organic Narrative",
+    "image": "../../../images/layouts/comic-storyboards/SB-053.webp",
+    "prompt_file": "layouts/SB-053.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Frameless Organic Narrative",
+      "Frameless",
+      "Organic",
+      "Narrative",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-054",
+    "category": "comic-storyboard",
+    "name": "Generous Negative Space",
+    "image": "../../../images/layouts/comic-storyboards/SB-054.webp",
+    "prompt_file": "layouts/SB-054.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Generous Negative Space",
+      "Generous",
+      "Negative",
+      "Space",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-055",
+    "category": "comic-storyboard",
+    "name": "Full-Bleed Splash Page",
+    "image": "../../../images/layouts/comic-storyboards/SB-055.webp",
+    "prompt_file": "layouts/SB-055.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Full-Bleed Splash Page",
+      "Full-Bleed",
+      "Splash",
+      "Page",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-056",
+    "category": "comic-storyboard",
+    "name": "Simulated Double-Page Spread",
+    "image": "../../../images/layouts/comic-storyboards/SB-056.webp",
+    "prompt_file": "layouts/SB-056.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Simulated Double-Page Spread",
+      "Simulated",
+      "Double-Page",
+      "Spread",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-057",
+    "category": "comic-storyboard",
+    "name": "Poster-Style Narrative",
+    "image": "../../../images/layouts/comic-storyboards/SB-057.webp",
+    "prompt_file": "layouts/SB-057.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Poster-Style Narrative",
+      "Poster-Style",
+      "Narrative",
+      "Comic",
+      "storyboard",
+      "strong"
+    ]
+  },
+  {
+    "id": "SB-058",
+    "category": "comic-storyboard",
+    "name": "Magazine Cover Narrative",
+    "image": "../../../images/layouts/comic-storyboards/SB-058.webp",
+    "prompt_file": "layouts/SB-058.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Magazine Cover Narrative",
+      "Magazine",
+      "Cover",
+      "Narrative",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-059",
+    "category": "comic-storyboard",
+    "name": "Fixed Proscenium Stage",
+    "image": "../../../images/layouts/comic-storyboards/SB-059.webp",
+    "prompt_file": "layouts/SB-059.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Fixed Proscenium Stage",
+      "Fixed",
+      "Proscenium",
+      "Stage",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-060",
+    "category": "comic-storyboard",
+    "name": "Horizontal Continuous Scroll",
+    "image": "../../../images/layouts/comic-storyboards/SB-060.webp",
+    "prompt_file": "layouts/SB-060.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Horizontal Continuous Scroll",
+      "Horizontal",
+      "Continuous",
+      "Scroll",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-061",
+    "category": "comic-storyboard",
+    "name": "Vertical Hanging Scroll",
+    "image": "../../../images/layouts/comic-storyboards/SB-061.webp",
+    "prompt_file": "layouts/SB-061.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Vertical Hanging Scroll",
+      "Vertical",
+      "Hanging",
+      "Scroll",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-062",
+    "category": "comic-storyboard",
+    "name": "Mirror Reflection Dualism",
+    "image": "../../../images/layouts/comic-storyboards/SB-062.webp",
+    "prompt_file": "layouts/SB-062.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Mirror Reflection Dualism",
+      "Mirror",
+      "Reflection",
+      "Dualism",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-063",
+    "category": "comic-storyboard",
+    "name": "Architectural Window Framing",
+    "image": "../../../images/layouts/comic-storyboards/SB-063.webp",
+    "prompt_file": "layouts/SB-063.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Architectural Window Framing",
+      "Architectural",
+      "Window",
+      "Framing",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-064",
+    "category": "comic-storyboard",
+    "name": "Foreground Silhouette Framing",
+    "image": "../../../images/layouts/comic-storyboards/SB-064.webp",
+    "prompt_file": "layouts/SB-064.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Foreground Silhouette Framing",
+      "Foreground",
+      "Silhouette",
+      "Framing",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-065",
+    "category": "comic-storyboard",
+    "name": "Typographic Scaffold Layout",
+    "image": "../../../images/layouts/comic-storyboards/SB-065.webp",
+    "prompt_file": "layouts/SB-065.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Typographic Scaffold Layout",
+      "Typographic",
+      "Scaffold",
+      "Comic",
+      "storyboard",
+      "monumental"
+    ]
+  },
+  {
+    "id": "SB-066",
+    "category": "comic-storyboard",
+    "name": "Onomatopoeia Trail",
+    "image": "../../../images/layouts/comic-storyboards/SB-066.webp",
+    "prompt_file": "layouts/SB-066.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Onomatopoeia Trail",
+      "Onomatopoeia",
+      "Trail",
+      "Comic",
+      "storyboard",
+      "giant"
+    ]
+  },
+  {
+    "id": "SB-067",
+    "category": "comic-storyboard",
+    "name": "Color Block Panel Partitions",
+    "image": "../../../images/layouts/comic-storyboards/SB-067.webp",
+    "prompt_file": "layouts/SB-067.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Color Block Panel Partitions",
+      "Color",
+      "Block",
+      "Panel",
+      "Partitions",
+      "Comic"
+    ]
+  },
+  {
+    "id": "SB-068",
+    "category": "comic-storyboard",
+    "name": "Non-Rectangular Geometric Mosaic",
+    "image": "../../../images/layouts/comic-storyboards/SB-068.webp",
+    "prompt_file": "layouts/SB-068.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Non-Rectangular Geometric Mosaic",
+      "Non-Rectangular",
+      "Geometric",
+      "Mosaic",
+      "Comic",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "SB-069",
+    "category": "comic-storyboard",
+    "name": "Two-Panel Vertical Lifestyle Comic Storyboard",
+    "image": "../../../images/layouts/comic-storyboards/SB-069.webp",
+    "prompt_file": "layouts/SB-069.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Two-Panel Vertical Lifestyle Comic Storyboard",
+      "Two-Panel",
+      "Vertical",
+      "Lifestyle",
+      "Comic",
+      "Storyboard"
+    ]
+  },
+  {
+    "id": "SB-070",
+    "category": "comic-storyboard",
+    "name": "Four-Panel Vertical Lifestyle Comic Storyboard",
+    "image": "../../../images/layouts/comic-storyboards/SB-070.webp",
+    "prompt_file": "layouts/SB-070.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Four-Panel Vertical Lifestyle Comic Storyboard",
+      "Four-Panel",
+      "Vertical",
+      "Lifestyle",
+      "Comic",
+      "Storyboard"
+    ]
+  },
+  {
+    "id": "SB-071",
+    "category": "comic-storyboard",
+    "name": "Three-Panel Vertical Lifestyle Comic Storyboard",
+    "image": "../../../images/layouts/comic-storyboards/SB-071.webp",
+    "prompt_file": "layouts/SB-071.md",
+    "keywords": [
+      "Comic Storyboard",
+      "Three-Panel Vertical Lifestyle Comic Storyboard",
+      "Three-Panel",
+      "Vertical",
+      "Lifestyle",
+      "Comic",
+      "Storyboard"
+    ]
+  },
+  {
+    "id": "EC-001",
+    "category": "ecommerce",
+    "name": "Single Product Hero Image",
+    "image": "../../../images/layouts/ecommerce/EC-001.webp",
+    "prompt_file": "layouts/EC-001.md",
+    "keywords": [
+      "Ecommerce",
+      "Single Product Hero Image",
+      "Single",
+      "Product",
+      "Hero",
+      "Image",
+      "E-commerce"
+    ]
+  },
+  {
+    "id": "EC-002",
+    "category": "ecommerce",
+    "name": "Multi-Angle Display Image",
+    "image": "../../../images/layouts/ecommerce/EC-002.webp",
+    "prompt_file": "layouts/EC-002.md",
+    "keywords": [
+      "Ecommerce",
+      "Multi-Angle Display Image",
+      "Multi-Angle",
+      "Display",
+      "Image",
+      "E-commerce",
+      "Core"
+    ]
+  },
+  {
+    "id": "EC-003",
+    "category": "ecommerce",
+    "name": "Detail Closeup Image",
+    "image": "../../../images/layouts/ecommerce/EC-003.webp",
+    "prompt_file": "layouts/EC-003.md",
+    "keywords": [
+      "Ecommerce",
+      "Detail Closeup Image",
+      "Detail",
+      "Closeup",
+      "Image",
+      "E-commerce",
+      "Core"
+    ]
+  },
+  {
+    "id": "EC-004",
+    "category": "ecommerce",
+    "name": "Packaging / Set / Contents Display Image",
+    "image": "../../../images/layouts/ecommerce/EC-004.webp",
+    "prompt_file": "layouts/EC-004.md",
+    "keywords": [
+      "Ecommerce",
+      "Packaging / Set / Contents Display Image",
+      "Packaging",
+      "Set",
+      "Contents",
+      "Display",
+      "Image"
+    ]
+  },
+  {
+    "id": "EC-005",
+    "category": "ecommerce",
+    "name": "Feature Callout Image",
+    "image": "../../../images/layouts/ecommerce/EC-005.webp",
+    "prompt_file": "layouts/EC-005.md",
+    "keywords": [
+      "Ecommerce",
+      "Feature Callout Image",
+      "Feature",
+      "Callout",
+      "Image",
+      "E-commerce",
+      "Core"
+    ]
+  },
+  {
+    "id": "EC-006",
+    "category": "ecommerce",
+    "name": "Function Demonstration Image",
+    "image": "../../../images/layouts/ecommerce/EC-006.webp",
+    "prompt_file": "layouts/EC-006.md",
+    "keywords": [
+      "Ecommerce",
+      "Function Demonstration Image",
+      "Function",
+      "Demonstration",
+      "Image",
+      "E-commerce",
+      "Core"
+    ]
+  },
+  {
+    "id": "EC-007",
+    "category": "ecommerce",
+    "name": "Specification & Dimension Image",
+    "image": "../../../images/layouts/ecommerce/EC-007.webp",
+    "prompt_file": "layouts/EC-007.md",
+    "keywords": [
+      "Ecommerce",
+      "Specification & Dimension Image",
+      "Specification",
+      "Dimension",
+      "Image",
+      "E-commerce",
+      "Core"
+    ]
+  },
+  {
+    "id": "EC-008",
+    "category": "ecommerce",
+    "name": "Material / Structure Exploded Image",
+    "image": "../../../images/layouts/ecommerce/EC-008.webp",
+    "prompt_file": "layouts/EC-008.md",
+    "keywords": [
+      "Ecommerce",
+      "Material / Structure Exploded Image",
+      "Material",
+      "Structure",
+      "Exploded",
+      "Image",
+      "E-commerce"
+    ]
+  },
+  {
+    "id": "EC-009",
+    "category": "ecommerce",
+    "name": "Lifestyle Scenario Image",
+    "image": "../../../images/layouts/ecommerce/EC-009.webp",
+    "prompt_file": "layouts/EC-009.md",
+    "keywords": [
+      "Ecommerce",
+      "Lifestyle Scenario Image",
+      "Lifestyle",
+      "Scenario",
+      "Image",
+      "E-commerce",
+      "Core"
+    ]
+  },
+  {
+    "id": "EC-010",
+    "category": "ecommerce",
+    "name": "In-Use Demonstration Image",
+    "image": "../../../images/layouts/ecommerce/EC-010.webp",
+    "prompt_file": "layouts/EC-010.md",
+    "keywords": [
+      "Ecommerce",
+      "In-Use Demonstration Image",
+      "In-Use",
+      "Demonstration",
+      "Image",
+      "E-commerce",
+      "Core"
+    ]
+  },
+  {
+    "id": "EC-011",
+    "category": "ecommerce",
+    "name": "Multi-Scenario Application Image",
+    "image": "../../../images/layouts/ecommerce/EC-011.webp",
+    "prompt_file": "layouts/EC-011.md",
+    "keywords": [
+      "Ecommerce",
+      "Multi-Scenario Application Image",
+      "Multi-Scenario",
+      "Application",
+      "Image",
+      "E-commerce",
+      "Core"
+    ]
+  },
+  {
+    "id": "EC-012",
+    "category": "ecommerce",
+    "name": "Usage Steps / Tutorial Image",
+    "image": "../../../images/layouts/ecommerce/EC-012.webp",
+    "prompt_file": "layouts/EC-012.md",
+    "keywords": [
+      "Ecommerce",
+      "Usage Steps / Tutorial Image",
+      "Usage",
+      "Steps",
+      "Tutorial",
+      "Image",
+      "E-commerce"
+    ]
+  },
+  {
+    "id": "EC-013",
+    "category": "ecommerce",
+    "name": "Comparative Advantage Image",
+    "image": "../../../images/layouts/ecommerce/EC-013.webp",
+    "prompt_file": "layouts/EC-013.md",
+    "keywords": [
+      "Ecommerce",
+      "Comparative Advantage Image",
+      "Comparative",
+      "Advantage",
+      "Image",
+      "E-commerce",
+      "Core"
+    ]
+  },
+  {
+    "id": "EC-014",
+    "category": "ecommerce",
+    "name": "Model / SKU Comparison Image",
+    "image": "../../../images/layouts/ecommerce/EC-014.webp",
+    "prompt_file": "layouts/EC-014.md",
+    "keywords": [
+      "Ecommerce",
+      "Model / SKU Comparison Image",
+      "Model",
+      "SKU",
+      "Comparison",
+      "Image",
+      "E-commerce"
+    ]
+  },
+  {
+    "id": "EC-015",
+    "category": "ecommerce",
+    "name": "Fit / Selection Guide Image",
+    "image": "../../../images/layouts/ecommerce/EC-015.webp",
+    "prompt_file": "layouts/EC-015.md",
+    "keywords": [
+      "Ecommerce",
+      "Fit / Selection Guide Image",
+      "Fit",
+      "Selection",
+      "Guide",
+      "Image",
+      "E-commerce"
+    ]
+  },
+  {
+    "id": "EC-016",
+    "category": "ecommerce",
+    "name": "FAQ / Precautions Image",
+    "image": "../../../images/layouts/ecommerce/EC-016.webp",
+    "prompt_file": "layouts/EC-016.md",
+    "keywords": [
+      "Ecommerce",
+      "FAQ / Precautions Image",
+      "FAQ",
+      "Precautions",
+      "Image",
+      "E-commerce",
+      "Core"
+    ]
+  },
+  {
+    "id": "EC-017",
+    "category": "ecommerce",
+    "name": "Quality & Craftsmanship Explanatory Image",
+    "image": "../../../images/layouts/ecommerce/EC-017.webp",
+    "prompt_file": "layouts/EC-017.md",
+    "keywords": [
+      "Ecommerce",
+      "Quality & Craftsmanship Explanatory Image",
+      "Quality",
+      "Craftsmanship",
+      "Explanatory",
+      "Image",
+      "E-commerce"
+    ]
+  },
+  {
+    "id": "EC-018",
+    "category": "ecommerce",
+    "name": "Certification & Data Proof Image",
+    "image": "../../../images/layouts/ecommerce/EC-018.webp",
+    "prompt_file": "layouts/EC-018.md",
+    "keywords": [
+      "Ecommerce",
+      "Certification & Data Proof Image",
+      "Certification",
+      "Data",
+      "Proof",
+      "Image",
+      "E-commerce"
+    ]
+  },
+  {
+    "id": "EC-019",
+    "category": "ecommerce",
+    "name": "Review & Word-of-Mouth Image",
+    "image": "../../../images/layouts/ecommerce/EC-019.webp",
+    "prompt_file": "layouts/EC-019.md",
+    "keywords": [
+      "Ecommerce",
+      "Review & Word-of-Mouth Image",
+      "Review",
+      "Word-of-Mouth",
+      "Image",
+      "E-commerce",
+      "Core"
+    ]
+  },
+  {
+    "id": "EC-020",
+    "category": "ecommerce",
+    "name": "Brand & Origin Story Image",
+    "image": "../../../images/layouts/ecommerce/EC-020.webp",
+    "prompt_file": "layouts/EC-020.md",
+    "keywords": [
+      "Ecommerce",
+      "Brand & Origin Story Image",
+      "Brand",
+      "Origin",
+      "Story",
+      "Image",
+      "E-commerce"
+    ]
+  },
+  {
+    "id": "EC-021",
+    "category": "ecommerce",
+    "name": "New Arrival Launch Image",
+    "image": "../../../images/layouts/ecommerce/EC-021.webp",
+    "prompt_file": "layouts/EC-021.md",
+    "keywords": [
+      "Ecommerce",
+      "New Arrival Launch Image",
+      "New",
+      "Arrival",
+      "Launch",
+      "Image",
+      "E-commerce"
+    ]
+  },
+  {
+    "id": "EC-022",
+    "category": "ecommerce",
+    "name": "Promotion & Sales Event Image",
+    "image": "../../../images/layouts/ecommerce/EC-022.webp",
+    "prompt_file": "layouts/EC-022.md",
+    "keywords": [
+      "Ecommerce",
+      "Promotion & Sales Event Image",
+      "Promotion",
+      "Sales",
+      "Event",
+      "Image",
+      "E-commerce"
+    ]
+  },
+  {
+    "id": "EC-023",
+    "category": "ecommerce",
+    "name": "Content Seeding & UGC Image",
+    "image": "../../../images/layouts/ecommerce/EC-023.webp",
+    "prompt_file": "layouts/EC-023.md",
+    "keywords": [
+      "Ecommerce",
+      "Content Seeding & UGC Image",
+      "Content",
+      "Seeding",
+      "UGC",
+      "Image",
+      "E-commerce"
+    ]
+  },
+  {
+    "id": "EC-024",
+    "category": "ecommerce",
+    "name": "Key Visual & Hero Art (KV)",
+    "image": "../../../images/layouts/ecommerce/EC-024.webp",
+    "prompt_file": "layouts/EC-024.md",
+    "keywords": [
+      "Ecommerce",
+      "Key Visual & Hero Art (KV)",
+      "Key",
+      "Visual",
+      "Hero",
+      "Art",
+      "E-commerce"
+    ]
+  },
+  {
+    "id": "IG-001",
+    "category": "infographic",
+    "name": "Pyramid Hierarchy Icon Infographic",
+    "image": "../../../images/layouts/infographics/IG-001.webp",
+    "prompt_file": "layouts/IG-001.md",
+    "keywords": [
+      "Infographic",
+      "Pyramid Hierarchy Icon Infographic",
+      "Pyramid",
+      "Hierarchy",
+      "Icon",
+      "Instagram",
+      "Pinterest"
+    ]
+  },
+  {
+    "id": "IG-002",
+    "category": "infographic",
+    "name": "Central Hero Callout Infographic",
+    "image": "../../../images/layouts/infographics/IG-002.webp",
+    "prompt_file": "layouts/IG-002.md",
+    "keywords": [
+      "Infographic",
+      "Central Hero Callout Infographic",
+      "Central",
+      "Hero",
+      "Callout",
+      "Instagram",
+      "Pinterest"
+    ]
+  },
+  {
+    "id": "IG-003",
+    "category": "infographic",
+    "name": "Multi-Row Left-Text Right-Image Infographic",
+    "image": "../../../images/layouts/infographics/IG-003.webp",
+    "prompt_file": "layouts/IG-003.md",
+    "keywords": [
+      "Infographic",
+      "Multi-Row Left-Text Right-Image Infographic",
+      "Multi-Row",
+      "Left-Text",
+      "Right-Image",
+      "Instagram",
+      "Pinterest"
+    ]
+  },
+  {
+    "id": "IG-004",
+    "category": "infographic",
+    "name": "Two-Column Multi-Row Comparison",
+    "image": "../../../images/layouts/infographics/IG-004.webp",
+    "prompt_file": "layouts/IG-004.md",
+    "keywords": [
+      "Infographic",
+      "Two-Column Multi-Row Comparison",
+      "Two-Column",
+      "Multi-Row",
+      "Comparison",
+      "Instagram",
+      "Pinterest"
+    ]
+  },
+  {
+    "id": "IG-005",
+    "category": "infographic",
+    "name": "Hero Visual Catalog Infographic",
+    "image": "../../../images/layouts/infographics/IG-005.webp",
+    "prompt_file": "layouts/IG-005.md",
+    "keywords": [
+      "Infographic",
+      "Hero Visual Catalog Infographic",
+      "Hero",
+      "Visual",
+      "Catalog",
+      "Instagram",
+      "Pinterest"
+    ]
+  },
+  {
+    "id": "IG-006",
+    "category": "infographic",
+    "name": "Multi-Tier Headline Icon Comparison",
+    "image": "../../../images/layouts/infographics/IG-006.webp",
+    "prompt_file": "layouts/IG-006.md",
+    "keywords": [
+      "Infographic",
+      "Multi-Tier Headline Icon Comparison",
+      "Multi-Tier",
+      "Headline",
+      "Icon",
+      "Comparison",
+      "Instagram"
+    ]
+  },
+  {
+    "id": "IG-007",
+    "category": "infographic",
+    "name": "Bold Headline Tag Cards",
+    "image": "../../../images/layouts/infographics/IG-007.webp",
+    "prompt_file": "layouts/IG-007.md",
+    "keywords": [
+      "Infographic",
+      "Bold Headline Tag Cards",
+      "Bold",
+      "Headline",
+      "Tag",
+      "Cards",
+      "Instagram"
+    ]
+  },
+  {
+    "id": "IG-008",
+    "category": "infographic",
+    "name": "Multi-Path Process Step Flow",
+    "image": "../../../images/layouts/infographics/IG-008.webp",
+    "prompt_file": "layouts/IG-008.md",
+    "keywords": [
+      "Infographic",
+      "Multi-Path Process Step Flow",
+      "Multi-Path",
+      "Process",
+      "Step",
+      "Flow",
+      "Instagram"
+    ]
+  },
+  {
+    "id": "IG-009",
+    "category": "infographic",
+    "name": "Timeline Milestone Infographic",
+    "image": "../../../images/layouts/infographics/IG-009.webp",
+    "prompt_file": "layouts/IG-009.md",
+    "keywords": [
+      "Infographic",
+      "Timeline Milestone Infographic",
+      "Timeline",
+      "Milestone",
+      "Instagram",
+      "Pinterest",
+      "include"
+    ]
+  },
+  {
+    "id": "IG-010",
+    "category": "infographic",
+    "name": "Stage Progression Infographic",
+    "image": "../../../images/layouts/infographics/IG-010.webp",
+    "prompt_file": "layouts/IG-010.md",
+    "keywords": [
+      "Infographic",
+      "Stage Progression Infographic",
+      "Stage",
+      "Progression",
+      "Instagram",
+      "Pinterest",
+      "emphasizing"
+    ]
+  },
+  {
+    "id": "IG-011",
+    "category": "infographic",
+    "name": "Before & After Comparison Infographic",
+    "image": "../../../images/layouts/infographics/IG-011.webp",
+    "prompt_file": "layouts/IG-011.md",
+    "keywords": [
+      "Infographic",
+      "Before & After Comparison Infographic",
+      "Before",
+      "After",
+      "Comparison",
+      "Instagram",
+      "Pinterest"
+    ]
+  },
+  {
+    "id": "IG-012",
+    "category": "infographic",
+    "name": "Layered Hierarchy Infographic",
+    "image": "../../../images/layouts/infographics/IG-012.webp",
+    "prompt_file": "layouts/IG-012.md",
+    "keywords": [
+      "Infographic",
+      "Layered Hierarchy Infographic",
+      "Layered",
+      "Hierarchy",
+      "Instagram",
+      "Pinterest",
+      "structure"
+    ]
+  },
+  {
+    "id": "IG-013",
+    "category": "infographic",
+    "name": "Conversion Funnel Infographic",
+    "image": "../../../images/layouts/infographics/IG-013.webp",
+    "prompt_file": "layouts/IG-013.md",
+    "keywords": [
+      "Infographic",
+      "Conversion Funnel Infographic",
+      "Conversion",
+      "Funnel",
+      "Instagram",
+      "Pinterest",
+      "funnel-shaped"
+    ]
+  },
+  {
+    "id": "IG-014",
+    "category": "infographic",
+    "name": "Four-Quadrant Matrix Infographic",
+    "image": "../../../images/layouts/infographics/IG-014.webp",
+    "prompt_file": "layouts/IG-014.md",
+    "keywords": [
+      "Infographic",
+      "Four-Quadrant Matrix Infographic",
+      "Four-Quadrant",
+      "Matrix",
+      "Instagram",
+      "Pinterest",
+      "type"
+    ]
+  },
+  {
+    "id": "IG-015",
+    "category": "infographic",
+    "name": "Coordinate Scatter Plot Infographic",
+    "image": "../../../images/layouts/infographics/IG-015.webp",
+    "prompt_file": "layouts/IG-015.md",
+    "keywords": [
+      "Infographic",
+      "Coordinate Scatter Plot Infographic",
+      "Coordinate",
+      "Scatter",
+      "Plot",
+      "Instagram",
+      "Pinterest"
+    ]
+  },
+  {
+    "id": "IG-016",
+    "category": "infographic",
+    "name": "Categorical Tree Hierarchy Infographic",
+    "image": "../../../images/layouts/infographics/IG-016.webp",
+    "prompt_file": "layouts/IG-016.md",
+    "keywords": [
+      "Infographic",
+      "Categorical Tree Hierarchy Infographic",
+      "Categorical",
+      "Tree",
+      "Hierarchy",
+      "Instagram",
+      "Pinterest"
+    ]
+  },
+  {
+    "id": "IG-017",
+    "category": "infographic",
+    "name": "Mind Map Radial Infographic",
+    "image": "../../../images/layouts/infographics/IG-017.webp",
+    "prompt_file": "layouts/IG-017.md",
+    "keywords": [
+      "Infographic",
+      "Mind Map Radial Infographic",
+      "Mind",
+      "Map",
+      "Radial",
+      "Instagram",
+      "Pinterest"
+    ]
+  },
+  {
+    "id": "IG-018",
+    "category": "infographic",
+    "name": "Relationship Network Infographic",
+    "image": "../../../images/layouts/infographics/IG-018.webp",
+    "prompt_file": "layouts/IG-018.md",
+    "keywords": [
+      "Infographic",
+      "Relationship Network Infographic",
+      "Relationship",
+      "Network",
+      "Instagram",
+      "Pinterest",
+      "multiple"
+    ]
+  },
+  {
+    "id": "IG-019",
+    "category": "infographic",
+    "name": "Closed-Loop Cycle Infographic",
+    "image": "../../../images/layouts/infographics/IG-019.webp",
+    "prompt_file": "layouts/IG-019.md",
+    "keywords": [
+      "Infographic",
+      "Closed-Loop Cycle Infographic",
+      "Closed-Loop",
+      "Cycle",
+      "Instagram",
+      "Pinterest",
+      "several"
+    ]
+  },
+  {
+    "id": "IG-020",
+    "category": "infographic",
+    "name": "Narrative Route Map Infographic",
+    "image": "../../../images/layouts/infographics/IG-020.webp",
+    "prompt_file": "layouts/IG-020.md",
+    "keywords": [
+      "Infographic",
+      "Narrative Route Map Infographic",
+      "Narrative",
+      "Route",
+      "Map",
+      "Instagram",
+      "Pinterest"
+    ]
+  },
+  {
+    "id": "IG-021",
+    "category": "infographic",
+    "name": "Geographic Map with Annotations",
+    "image": "../../../images/layouts/infographics/IG-021.webp",
+    "prompt_file": "layouts/IG-021.md",
+    "keywords": [
+      "Infographic",
+      "Geographic Map with Annotations",
+      "Geographic",
+      "Map",
+      "Annotations",
+      "Instagram",
+      "Pinterest"
+    ]
+  },
+  {
+    "id": "IG-022",
+    "category": "infographic",
+    "name": "Big Number Stat Highlight Infographic",
+    "image": "../../../images/layouts/infographics/IG-022.webp",
+    "prompt_file": "layouts/IG-022.md",
+    "keywords": [
+      "Infographic",
+      "Big Number Stat Highlight Infographic",
+      "Big",
+      "Number",
+      "Stat",
+      "Highlight",
+      "Instagram"
+    ]
+  },
+  {
+    "id": "IG-023",
+    "category": "infographic",
+    "name": "Leaderboard Ranking Infographic",
+    "image": "../../../images/layouts/infographics/IG-023.webp",
+    "prompt_file": "layouts/IG-023.md",
+    "keywords": [
+      "Infographic",
+      "Leaderboard Ranking Infographic",
+      "Leaderboard",
+      "Ranking",
+      "Instagram",
+      "Pinterest",
+      "type"
+    ]
+  },
+  {
+    "id": "IG-024",
+    "category": "infographic",
+    "name": "Part-to-Whole Composition Infographic",
+    "image": "../../../images/layouts/infographics/IG-024.webp",
+    "prompt_file": "layouts/IG-024.md",
+    "keywords": [
+      "Infographic",
+      "Part-to-Whole Composition Infographic",
+      "Part-to-Whole",
+      "Composition",
+      "Instagram",
+      "Pinterest",
+      "donut"
+    ]
+  },
+  {
+    "id": "IG-025",
+    "category": "infographic",
+    "name": "Scale Comparison Infographic",
+    "image": "../../../images/layouts/infographics/IG-025.webp",
+    "prompt_file": "layouts/IG-025.md",
+    "keywords": [
+      "Infographic",
+      "Scale Comparison Infographic",
+      "Scale",
+      "Comparison",
+      "Instagram",
+      "Pinterest",
+      "arranging"
+    ]
+  },
+  {
+    "id": "IG-026",
+    "category": "infographic",
+    "name": "Exploded Assembly View Infographic",
+    "image": "../../../images/layouts/infographics/IG-026.webp",
+    "prompt_file": "layouts/IG-026.md",
+    "keywords": [
+      "Infographic",
+      "Exploded Assembly View Infographic",
+      "Exploded",
+      "Assembly",
+      "View",
+      "Instagram",
+      "Pinterest"
+    ]
+  },
+  {
+    "id": "IG-027",
+    "category": "infographic",
+    "name": "Cutaway Sectional View Infographic",
+    "image": "../../../images/layouts/infographics/IG-027.webp",
+    "prompt_file": "layouts/IG-027.md",
+    "keywords": [
+      "Infographic",
+      "Cutaway Sectional View Infographic",
+      "Cutaway",
+      "Sectional",
+      "View",
+      "Instagram",
+      "Pinterest"
+    ]
+  },
+  {
+    "id": "IG-028",
+    "category": "infographic",
+    "name": "Continuous Scene Panoramic Infographic",
+    "image": "../../../images/layouts/infographics/IG-028.webp",
+    "prompt_file": "layouts/IG-028.md",
+    "keywords": [
+      "Infographic",
+      "Continuous Scene Panoramic Infographic",
+      "Continuous",
+      "Scene",
+      "Panoramic",
+      "Instagram",
+      "Pinterest"
+    ]
+  },
+  {
+    "id": "IG-029",
+    "category": "infographic",
+    "name": "Character Ensemble Label Infographic",
+    "image": "../../../images/layouts/infographics/IG-029.webp",
+    "prompt_file": "layouts/IG-029.md",
+    "keywords": [
+      "Infographic",
+      "Character Ensemble Label Infographic",
+      "Character",
+      "Ensemble",
+      "Label",
+      "Instagram",
+      "Pinterest"
+    ]
+  },
+  {
+    "id": "IG-030",
+    "category": "infographic",
+    "name": "Core Hero Knowledge Map Infographic",
+    "image": "../../../images/layouts/infographics/IG-030.webp",
+    "prompt_file": "layouts/IG-030.md",
+    "keywords": [
+      "Infographic",
+      "Core Hero Knowledge Map Infographic",
+      "Core",
+      "Hero",
+      "Knowledge",
+      "Map",
+      "Place"
+    ]
+  },
+  {
+    "id": "IG-031",
+    "category": "infographic",
+    "name": "Encyclopedic Specimen Information Card",
+    "image": "../../../images/layouts/infographics/IG-031.webp",
+    "prompt_file": "layouts/IG-031.md",
+    "keywords": [
+      "Infographic",
+      "Encyclopedic Specimen Information Card",
+      "Encyclopedic",
+      "Specimen",
+      "Information",
+      "Instagram",
+      "Pinterest"
+    ]
+  },
+  {
+    "id": "IG-032",
+    "category": "infographic",
+    "name": "Hand-Drawn Editorial Knowledge Infographic",
+    "image": "../../../images/layouts/infographics/IG-032.webp",
+    "prompt_file": "layouts/IG-032.md",
+    "keywords": [
+      "Infographic",
+      "Hand-Drawn Editorial Knowledge Infographic",
+      "Hand-Drawn",
+      "Editorial",
+      "Knowledge",
+      "Instagram",
+      "Pinterest"
+    ]
+  },
+  {
+    "id": "IG-033",
+    "category": "infographic",
+    "name": "High-Density Handout Analytical Infographic",
+    "image": "../../../images/layouts/infographics/IG-033.webp",
+    "prompt_file": "layouts/IG-033.md",
+    "keywords": [
+      "Infographic",
+      "High-Density Handout Analytical Infographic",
+      "High-Density",
+      "Handout",
+      "Analytical",
+      "Instagram",
+      "Pinterest"
+    ]
+  },
+  {
+    "id": "IG-034",
+    "category": "infographic",
+    "name": "Editorial Isometric Illustrated Map Infographic",
+    "image": "../../../images/layouts/infographics/IG-034.webp",
+    "prompt_file": "layouts/IG-034.md",
+    "keywords": [
+      "Infographic",
+      "Editorial Isometric Illustrated Map Infographic",
+      "Editorial",
+      "Isometric",
+      "Illustrated",
+      "Map",
+      "Instagram"
+    ]
+  },
+  {
+    "id": "IG-035",
+    "category": "infographic",
+    "name": "2.5D Isometric Miniature Scene",
+    "image": "../../../images/layouts/infographics/IG-035.webp",
+    "prompt_file": "layouts/IG-035.md",
+    "keywords": [
+      "Infographic",
+      "2.5D Isometric Miniature Scene",
+      "Isometric",
+      "Miniature",
+      "Scene",
+      "perspective",
+      "composition"
+    ]
+  },
+  {
+    "id": "IG-036",
+    "category": "infographic",
+    "name": "Maze Detective High-Density Isometric Exploration Infographic",
+    "image": "../../../images/layouts/infographics/IG-036.webp",
+    "prompt_file": "layouts/IG-036.md",
+    "keywords": [
+      "Infographic",
+      "Maze Detective High-Density Isometric Exploration Infographic",
+      "Maze",
+      "Detective",
+      "High-Density",
+      "Isometric",
+      "Exploration"
+    ]
+  },
+  {
+    "id": "IG-037",
+    "category": "infographic",
+    "name": "High-Detail Isometric Travel Guide Map Infographic",
+    "image": "../../../images/layouts/infographics/IG-037.webp",
+    "prompt_file": "layouts/IG-037.md",
+    "keywords": [
+      "Infographic",
+      "High-Detail Isometric Travel Guide Map Infographic",
+      "High-Detail",
+      "Isometric",
+      "Travel",
+      "Guide",
+      "Map"
+    ]
+  },
+  {
+    "id": "IG-038",
+    "category": "infographic",
+    "name": "Universal Infographic",
+    "image": "../../../images/layouts/infographics/IG-038.webp",
+    "prompt_file": "layouts/IG-038.md",
+    "keywords": [
+      "Infographic",
+      "Universal Infographic",
+      "Universal",
+      "Please",
+      "design",
+      "most",
+      "suitable"
+    ]
+  },
+  {
+    "id": "IP-001",
+    "category": "ip-character",
+    "name": "IP Positioning Card",
+    "image": "../../../images/layouts/ip-characters/IP-001.webp",
+    "prompt_file": "layouts/IP-001.md",
+    "keywords": [
+      "Ip Character",
+      "IP Positioning Card",
+      "Positioning",
+      "Core",
+      "purpose",
+      "Answer",
+      "why"
+    ]
+  },
+  {
+    "id": "IP-002",
+    "category": "ip-character",
+    "name": "Character Model Sheet & Turnaround",
+    "image": "../../../images/layouts/ip-characters/IP-002.webp",
+    "prompt_file": "layouts/IP-002.md",
+    "keywords": [
+      "Ip Character",
+      "Character Model Sheet & Turnaround",
+      "Character",
+      "Model",
+      "Sheet",
+      "Turnaround",
+      "horizontal"
+    ]
+  },
+  {
+    "id": "IP-003",
+    "category": "ip-character",
+    "name": "16-Grid Character Reaction Sticker Sheet",
+    "image": "../../../images/layouts/ip-characters/IP-003.webp",
+    "prompt_file": "layouts/IP-003.md",
+    "keywords": [
+      "Ip Character",
+      "16-Grid Character Reaction Sticker Sheet",
+      "Grid",
+      "Character",
+      "Reaction",
+      "Sticker",
+      "Sheet"
+    ]
+  },
+  {
+    "id": "IP-004",
+    "category": "ip-character",
+    "name": "IP Outfit & Props Card",
+    "image": "../../../images/layouts/ip-characters/IP-004.webp",
+    "prompt_file": "layouts/IP-004.md",
+    "keywords": [
+      "Ip Character",
+      "IP Outfit & Props Card",
+      "Outfit",
+      "Props",
+      "Character",
+      "Design",
+      "Perform"
+    ]
+  },
+  {
+    "id": "IP-005",
+    "category": "ip-character",
+    "name": "IP Content Communication Showcase Card",
+    "image": "../../../images/layouts/ip-characters/IP-005.webp",
+    "prompt_file": "layouts/IP-005.md",
+    "keywords": [
+      "Ip Character",
+      "IP Content Communication Showcase Card",
+      "Content",
+      "Communication",
+      "Showcase",
+      "Character",
+      "Design"
+    ]
+  },
+  {
+    "id": "IP-006",
+    "category": "ip-character",
+    "name": "IP Character Family Lineup Card",
+    "image": "../../../images/layouts/ip-characters/IP-006.webp",
+    "prompt_file": "layouts/IP-006.md",
+    "keywords": [
+      "Ip Character",
+      "IP Character Family Lineup Card",
+      "Character",
+      "Family",
+      "Lineup",
+      "Design",
+      "Uses"
+    ]
+  },
+  {
+    "id": "IP-007",
+    "category": "ip-character",
+    "name": "IP Commercial Mockup Card",
+    "image": "../../../images/layouts/ip-characters/IP-007.webp",
+    "prompt_file": "layouts/IP-007.md",
+    "keywords": [
+      "Ip Character",
+      "IP Commercial Mockup Card",
+      "Commercial",
+      "Mockup",
+      "Character",
+      "Design",
+      "Application"
+    ]
+  },
+  {
+    "id": "IP-008",
+    "category": "ip-character",
+    "name": "IP Character Relationship Card",
+    "image": "../../../images/layouts/ip-characters/IP-008.webp",
+    "prompt_file": "layouts/IP-008.md",
+    "keywords": [
+      "Ip Character",
+      "IP Character Relationship Card",
+      "Character",
+      "Relationship",
+      "Design",
+      "Core",
+      "purpose"
+    ]
+  },
+  {
+    "id": "IP-009",
+    "category": "ip-character",
+    "name": "IP Character A Day in the Life Photo Album",
+    "image": "../../../images/layouts/ip-characters/IP-009.webp",
+    "prompt_file": "layouts/IP-009.md",
+    "keywords": [
+      "Ip Character",
+      "IP Character A Day in the Life Photo Album",
+      "Character",
+      "Day",
+      "Life",
+      "Photo",
+      "Album"
+    ]
+  },
+  {
+    "id": "IP-010",
+    "category": "ip-character",
+    "name": "IP Character Social Feed Card",
+    "image": "../../../images/layouts/ip-characters/IP-010.webp",
+    "prompt_file": "layouts/IP-010.md",
+    "keywords": [
+      "Ip Character",
+      "IP Character Social Feed Card",
+      "Character",
+      "Social",
+      "Feed",
+      "Show",
+      "media"
+    ]
+  },
+  {
+    "id": "IP-011",
+    "category": "ip-character",
+    "name": "IP Character Messaging Group Chat Card",
+    "image": "../../../images/layouts/ip-characters/IP-011.webp",
+    "prompt_file": "layouts/IP-011.md",
+    "keywords": [
+      "Ip Character",
+      "IP Character Messaging Group Chat Card",
+      "Character",
+      "Messaging",
+      "Group",
+      "Chat",
+      "Show"
+    ]
+  },
+  {
+    "id": "IP-012",
+    "category": "ip-character",
+    "name": "IP Character Creator Profile Card",
+    "image": "../../../images/layouts/ip-characters/IP-012.webp",
+    "prompt_file": "layouts/IP-012.md",
+    "keywords": [
+      "Ip Character",
+      "IP Character Creator Profile Card",
+      "Character",
+      "Creator",
+      "Profile",
+      "Show",
+      "Instagram"
+    ]
+  },
+  {
+    "id": "IP-013",
+    "category": "ip-character",
+    "name": "IP Signature Poses & Action Lines Card",
+    "image": "../../../images/layouts/ip-characters/IP-013.webp",
+    "prompt_file": "layouts/IP-013.md",
+    "keywords": [
+      "Ip Character",
+      "IP Signature Poses & Action Lines Card",
+      "Signature",
+      "Poses",
+      "Action",
+      "Lines",
+      "Perform"
+    ]
+  },
+  {
+    "id": "LG-001",
+    "category": "logo",
+    "name": "Standalone Symbol Mark",
+    "image": "../../../images/layouts/logo/LG-001.webp",
+    "prompt_file": "layouts/LG-001.md",
+    "keywords": [
+      "Logo",
+      "Standalone Symbol Mark",
+      "Standalone",
+      "Symbol",
+      "Mark",
+      "pure",
+      "graphic"
+    ]
+  },
+  {
+    "id": "LG-002",
+    "category": "logo",
+    "name": "Custom Brand Wordmark",
+    "image": "../../../images/layouts/logo/LG-002.webp",
+    "prompt_file": "layouts/LG-002.md",
+    "keywords": [
+      "Logo",
+      "Custom Brand Wordmark",
+      "Custom",
+      "Brand",
+      "Wordmark",
+      "typographic",
+      "built"
+    ]
+  },
+  {
+    "id": "LG-003",
+    "category": "logo",
+    "name": "Symbol & Wordmark Lockup",
+    "image": "../../../images/layouts/logo/LG-003.webp",
+    "prompt_file": "layouts/LG-003.md",
+    "keywords": [
+      "Logo",
+      "Symbol & Wordmark Lockup",
+      "Symbol",
+      "Wordmark",
+      "Lockup",
+      "independent",
+      "graphic"
+    ]
+  },
+  {
+    "id": "LG-004",
+    "category": "logo",
+    "name": "Classic Badge & Emblem",
+    "image": "../../../images/layouts/logo/LG-004.webp",
+    "prompt_file": "layouts/LG-004.md",
+    "keywords": [
+      "Logo",
+      "Classic Badge & Emblem",
+      "Classic",
+      "Badge",
+      "Emblem",
+      "brand",
+      "enclosing"
+    ]
+  },
+  {
+    "id": "LG-005",
+    "category": "logo",
+    "name": "Symbol-Integrated Wordmark",
+    "image": "../../../images/layouts/logo/LG-005.webp",
+    "prompt_file": "layouts/LG-005.md",
+    "keywords": [
+      "Logo",
+      "Symbol-Integrated Wordmark",
+      "Symbol-Integrated",
+      "Wordmark",
+      "where",
+      "brand",
+      "visual"
+    ]
+  },
+  {
+    "id": "LG-006",
+    "category": "logo",
+    "name": "Negative-Space Dual Mark",
+    "image": "../../../images/layouts/logo/LG-006.webp",
+    "prompt_file": "layouts/LG-006.md",
+    "keywords": [
+      "Logo",
+      "Negative-Space Dual Mark",
+      "Negative-Space",
+      "Dual",
+      "Mark",
+      "text-free",
+      "graphic"
+    ]
+  },
+  {
+    "id": "LG-007",
+    "category": "logo",
+    "name": "Monogram & Lettermark",
+    "image": "../../../images/layouts/logo/LG-007.webp",
+    "prompt_file": "layouts/LG-007.md",
+    "keywords": [
+      "Logo",
+      "Monogram & Lettermark",
+      "Monogram",
+      "Lettermark",
+      "compact",
+      "emblem",
+      "formed"
+    ]
+  },
+  {
+    "id": "LG-008",
+    "category": "logo",
+    "name": "Monoline Continuous Mark",
+    "image": "../../../images/layouts/logo/LG-008.webp",
+    "prompt_file": "layouts/LG-008.md",
+    "keywords": [
+      "Logo",
+      "Monoline Continuous Mark",
+      "Monoline",
+      "Continuous",
+      "Mark",
+      "airy",
+      "drawn"
+    ]
+  },
+  {
+    "id": "LG-009",
+    "category": "logo",
+    "name": "Modular Geometric Corporate Mark",
+    "image": "../../../images/layouts/logo/LG-009.webp",
+    "prompt_file": "layouts/LG-009.md",
+    "keywords": [
+      "Logo",
+      "Modular Geometric Corporate Mark",
+      "Modular",
+      "Geometric",
+      "Corporate",
+      "Mark",
+      "modern"
+    ]
+  },
+  {
+    "id": "LG-010",
+    "category": "logo",
+    "name": "Expressive Brush & Script Wordmark",
+    "image": "../../../images/layouts/logo/LG-010.webp",
+    "prompt_file": "layouts/LG-010.md",
+    "keywords": [
+      "Logo",
+      "Expressive Brush & Script Wordmark",
+      "Expressive",
+      "Brush",
+      "Script",
+      "Wordmark",
+      "Design"
+    ]
+  },
+  {
+    "id": "LG-011",
+    "category": "logo",
+    "name": "Vintage Stamp & Seal Mark",
+    "image": "../../../images/layouts/logo/LG-011.webp",
+    "prompt_file": "layouts/LG-011.md",
+    "keywords": [
+      "Logo",
+      "Vintage Stamp & Seal Mark",
+      "Vintage",
+      "Stamp",
+      "Seal",
+      "Mark",
+      "Design"
+    ]
+  },
+  {
+    "id": "LG-012",
+    "category": "logo",
+    "name": "Mascot-Integrated Sticker Mark",
+    "image": "../../../images/layouts/logo/LG-012.webp",
+    "prompt_file": "layouts/LG-012.md",
+    "keywords": [
+      "Logo",
+      "Mascot-Integrated Sticker Mark",
+      "Mascot-Integrated",
+      "Sticker",
+      "Mark",
+      "brand",
+      "mascot"
+    ]
+  },
+  {
+    "id": "LG-013",
+    "category": "logo",
+    "name": "Airy Micro-Icon Indie Wordmark",
+    "image": "../../../images/layouts/logo/LG-013.webp",
+    "prompt_file": "layouts/LG-013.md",
+    "keywords": [
+      "Logo",
+      "Airy Micro-Icon Indie Wordmark",
+      "Airy",
+      "Micro-Icon",
+      "Indie",
+      "Wordmark",
+      "delicate"
+    ]
+  },
+  {
+    "id": "LG-014",
+    "category": "logo",
+    "name": "Vintage Layered Crest Emblem",
+    "image": "../../../images/layouts/logo/LG-014.webp",
+    "prompt_file": "layouts/LG-014.md",
+    "keywords": [
+      "Logo",
+      "Vintage Layered Crest Emblem",
+      "Vintage",
+      "Layered",
+      "Crest",
+      "Emblem",
+      "heritage"
+    ]
+  },
+  {
+    "id": "LG-015",
+    "category": "logo",
+    "name": "Founder Portrait Brand Mark",
+    "image": "../../../images/layouts/logo/LG-015.webp",
+    "prompt_file": "layouts/LG-015.md",
+    "keywords": [
+      "Logo",
+      "Founder Portrait Brand Mark",
+      "Founder",
+      "Portrait",
+      "Brand",
+      "Mark",
+      "personal"
+    ]
+  },
+  {
+    "id": "LG-016",
+    "category": "logo",
+    "name": "App Icon Squircle Mark",
+    "image": "../../../images/layouts/logo/LG-016.webp",
+    "prompt_file": "layouts/LG-016.md",
+    "keywords": [
+      "Logo",
+      "App Icon Squircle Mark",
+      "App",
+      "Icon",
+      "Squircle",
+      "Mark",
+      "centered"
+    ]
+  },
+  {
+    "id": "LG-017",
+    "category": "logo",
+    "name": "Japanese Minimalist Mark",
+    "image": "../../../images/layouts/logo/LG-017.webp",
+    "prompt_file": "layouts/LG-017.md",
+    "keywords": [
+      "Logo",
+      "Japanese Minimalist Mark",
+      "Japanese",
+      "Minimalist",
+      "Mark",
+      "feature",
+      "simple"
+    ]
+  },
+  {
+    "id": "LG-018",
+    "category": "logo",
+    "name": "Standalone Mascot Mark",
+    "image": "../../../images/layouts/logo/LG-018.webp",
+    "prompt_file": "layouts/LG-018.md",
+    "keywords": [
+      "Logo",
+      "Standalone Mascot Mark",
+      "Standalone",
+      "Mascot",
+      "Mark",
+      "develop",
+      "original"
+    ]
+  },
+  {
+    "id": "SC-001",
+    "category": "social-card",
+    "name": "Text-Above-Image Social Card",
+    "image": "../../../images/layouts/social-cards/SC-001.webp",
+    "prompt_file": "layouts/SC-001.md",
+    "keywords": [
+      "Social Card",
+      "Text-Above-Image Social Card",
+      "Text-Above-Image",
+      "Social",
+      "Instagram",
+      "Pinterest",
+      "social-media"
+    ]
+  },
+  {
+    "id": "SC-002",
+    "category": "social-card",
+    "name": "Text-Dominant Bottom-Graphic Card",
+    "image": "../../../images/layouts/social-cards/SC-002.webp",
+    "prompt_file": "layouts/SC-002.md",
+    "keywords": [
+      "Social Card",
+      "Text-Dominant Bottom-Graphic Card",
+      "Text-Dominant",
+      "Bottom-Graphic",
+      "Instagram",
+      "Pinterest",
+      "social-media"
+    ]
+  },
+  {
+    "id": "SC-003",
+    "category": "social-card",
+    "name": "Two-Panel Stacked Card",
+    "image": "../../../images/layouts/social-cards/SC-003.webp",
+    "prompt_file": "layouts/SC-003.md",
+    "keywords": [
+      "Social Card",
+      "Two-Panel Stacked Card",
+      "Two-Panel",
+      "Stacked",
+      "Instagram",
+      "Pinterest",
+      "social-media"
+    ]
+  },
+  {
+    "id": "SC-004",
+    "category": "social-card",
+    "name": "Two-Panel Split Section Card",
+    "image": "../../../images/layouts/social-cards/SC-004.webp",
+    "prompt_file": "layouts/SC-004.md",
+    "keywords": [
+      "Social Card",
+      "Two-Panel Split Section Card",
+      "Two-Panel",
+      "Split",
+      "Section",
+      "Instagram",
+      "Pinterest"
+    ]
+  },
+  {
+    "id": "SC-005",
+    "category": "social-card",
+    "name": "Thought-Bubble Character Card",
+    "image": "../../../images/layouts/social-cards/SC-005.webp",
+    "prompt_file": "layouts/SC-005.md",
+    "keywords": [
+      "Social Card",
+      "Thought-Bubble Character Card",
+      "Thought-Bubble",
+      "Character",
+      "Instagram",
+      "Pinterest",
+      "social-media"
+    ]
+  },
+  {
+    "id": "SC-006",
+    "category": "social-card",
+    "name": "Three-Tier Headline Graphic Card",
+    "image": "../../../images/layouts/social-cards/SC-006.webp",
+    "prompt_file": "layouts/SC-006.md",
+    "keywords": [
+      "Social Card",
+      "Three-Tier Headline Graphic Card",
+      "Three-Tier",
+      "Headline",
+      "Graphic",
+      "Instagram",
+      "Pinterest"
+    ]
+  },
+  {
+    "id": "SC-007",
+    "category": "social-card",
+    "name": "Quote Keyword Typography Card",
+    "image": "../../../images/layouts/social-cards/SC-007.webp",
+    "prompt_file": "layouts/SC-007.md",
+    "keywords": [
+      "Social Card",
+      "Quote Keyword Typography Card",
+      "Quote",
+      "Keyword",
+      "Typography",
+      "Instagram",
+      "Pinterest"
+    ]
+  },
+  {
+    "id": "SC-008",
+    "category": "social-card",
+    "name": "Image-Above-Text Whitespace Card",
+    "image": "../../../images/layouts/social-cards/SC-008.webp",
+    "prompt_file": "layouts/SC-008.md",
+    "keywords": [
+      "Social Card",
+      "Image-Above-Text Whitespace Card",
+      "Image-Above-Text",
+      "Whitespace",
+      "Instagram",
+      "Pinterest",
+      "social-media"
+    ]
+  },
+  {
+    "id": "SC-009",
+    "category": "social-card",
+    "name": "Centered Text Corner Graphic Card",
+    "image": "../../../images/layouts/social-cards/SC-009.webp",
+    "prompt_file": "layouts/SC-009.md",
+    "keywords": [
+      "Social Card",
+      "Centered Text Corner Graphic Card",
+      "Centered",
+      "Text",
+      "Corner",
+      "Graphic",
+      "Instagram"
+    ]
+  },
+  {
+    "id": "SC-010",
+    "category": "social-card",
+    "name": "Two-Panel List & Graphic Card",
+    "image": "../../../images/layouts/social-cards/SC-010.webp",
+    "prompt_file": "layouts/SC-010.md",
+    "keywords": [
+      "Social Card",
+      "Two-Panel List & Graphic Card",
+      "Two-Panel",
+      "List",
+      "Graphic",
+      "Instagram",
+      "Pinterest"
+    ]
+  },
+  {
+    "id": "SC-011",
+    "category": "social-card",
+    "name": "Central Hero Multi-Scene Card",
+    "image": "../../../images/layouts/social-cards/SC-011.webp",
+    "prompt_file": "layouts/SC-011.md",
+    "keywords": [
+      "Social Card",
+      "Central Hero Multi-Scene Card",
+      "Central",
+      "Hero",
+      "Multi-Scene",
+      "Instagram",
+      "Pinterest"
+    ]
+  },
+  {
+    "id": "SC-012",
+    "category": "social-card",
+    "name": "Center Title Top-Bottom Icon Card",
+    "image": "../../../images/layouts/social-cards/SC-012.webp",
+    "prompt_file": "layouts/SC-012.md",
+    "keywords": [
+      "Social Card",
+      "Center Title Top-Bottom Icon Card",
+      "Center",
+      "Title",
+      "Top-Bottom",
+      "Icon",
+      "Instagram"
+    ]
+  },
+  {
+    "id": "SC-014",
+    "category": "social-card",
+    "name": "Whitespace-Driven Hero Information Card",
+    "image": "../../../images/layouts/social-cards/SC-014.webp",
+    "prompt_file": "layouts/SC-014.md",
+    "keywords": [
+      "Social Card",
+      "Whitespace-Driven Hero Information Card",
+      "Whitespace-Driven",
+      "Hero",
+      "Information",
+      "Instagram",
+      "Pinterest"
+    ]
+  },
+  {
+    "id": "SC-015",
+    "category": "social-card",
+    "name": "Two-Tier Progressive Short-Phrase Card",
+    "image": "../../../images/layouts/social-cards/SC-015.webp",
+    "prompt_file": "layouts/SC-015.md",
+    "keywords": [
+      "Social Card",
+      "Two-Tier Progressive Short-Phrase Card",
+      "Two-Tier",
+      "Progressive",
+      "Short-Phrase",
+      "Instagram",
+      "Pinterest"
+    ]
+  },
+  {
+    "id": "SC-016",
+    "category": "social-card",
+    "name": "Minimalist Big-Type Accent Card",
+    "image": "../../../images/layouts/social-cards/SC-016.webp",
+    "prompt_file": "layouts/SC-016.md",
+    "keywords": [
+      "Social Card",
+      "Minimalist Big-Type Accent Card",
+      "Minimalist",
+      "Big-Type",
+      "Accent",
+      "Instagram",
+      "Pinterest"
+    ]
+  },
+  {
+    "id": "SC-017",
+    "category": "social-card",
+    "name": "Freely Annotated Whitespace Card",
+    "image": "../../../images/layouts/social-cards/SC-017.webp",
+    "prompt_file": "layouts/SC-017.md",
+    "keywords": [
+      "Social Card",
+      "Freely Annotated Whitespace Card",
+      "Freely",
+      "Annotated",
+      "Whitespace",
+      "Instagram",
+      "Pinterest"
+    ]
+  },
+  {
+    "id": "SC-018",
+    "category": "social-card",
+    "name": "Center Hero Surrounding Info Card",
+    "image": "../../../images/layouts/social-cards/SC-018.webp",
+    "prompt_file": "layouts/SC-018.md",
+    "keywords": [
+      "Social Card",
+      "Center Hero Surrounding Info Card",
+      "Center",
+      "Hero",
+      "Surrounding",
+      "Info",
+      "Instagram"
+    ]
+  },
+  {
+    "id": "SC-019",
+    "category": "social-card",
+    "name": "Central Character Leader-Line Card",
+    "image": "../../../images/layouts/social-cards/SC-019.webp",
+    "prompt_file": "layouts/SC-019.md",
+    "keywords": [
+      "Social Card",
+      "Central Character Leader-Line Card",
+      "Central",
+      "Character",
+      "Leader-Line",
+      "Instagram",
+      "Pinterest"
+    ]
+  },
+  {
+    "id": "SC-020",
+    "category": "social-card",
+    "name": "Asymmetric Hero & Group Cluster Card",
+    "image": "../../../images/layouts/social-cards/SC-020.webp",
+    "prompt_file": "layouts/SC-020.md",
+    "keywords": [
+      "Social Card",
+      "Asymmetric Hero & Group Cluster Card",
+      "Asymmetric",
+      "Hero",
+      "Group",
+      "Cluster",
+      "Instagram"
+    ]
+  },
+  {
+    "id": "SC-021",
+    "category": "social-card",
+    "name": "Adaptive Split Photo-to-Art Social Card",
+    "image": "../../../images/layouts/social-cards/SC-021.webp",
+    "prompt_file": "layouts/SC-021.md",
+    "keywords": [
+      "Social Card",
+      "Adaptive Split Photo-to-Art Social Card",
+      "Adaptive",
+      "Split",
+      "Photo-to-Art",
+      "Social",
+      "Instagram"
+    ]
+  },
+  {
+    "id": "SC-022",
+    "category": "social-card",
+    "name": "Representative Scenario Knowledge Cover Card",
+    "image": "../../../images/layouts/social-cards/SC-022.webp",
+    "prompt_file": "layouts/SC-022.md",
+    "keywords": [
+      "Social Card",
+      "Representative Scenario Knowledge Cover Card",
+      "Representative",
+      "Scenario",
+      "Knowledge",
+      "Cover",
+      "Adopt"
+    ]
+  },
+  {
+    "id": "SC-023",
+    "category": "social-card",
+    "name": "Text-Above-Image Whitespace Card",
+    "image": "../../../images/layouts/social-cards/SC-023.webp",
+    "prompt_file": "layouts/SC-023.md",
+    "keywords": [
+      "Social Card",
+      "Text-Above-Image Whitespace Card",
+      "Text-Above-Image",
+      "Whitespace",
+      "Instagram",
+      "Pinterest",
+      "social-media"
+    ]
+  },
+  {
+    "id": "SC-024",
+    "category": "social-card",
+    "name": "Comic Dialogue Social Card",
+    "image": "../../../images/layouts/social-cards/SC-024.webp",
+    "prompt_file": "layouts/SC-024.md",
+    "keywords": [
+      "Social Card",
+      "Comic Dialogue Social Card",
+      "Comic",
+      "Dialogue",
+      "Social",
+      "Instagram",
+      "Pinterest"
+    ]
+  }
+]

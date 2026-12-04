@@ -1,0 +1,130 @@
+[
+  {
+    "id": "T-01",
+    "name": "High-key",
+    "category": "key",
+    "category_name": "Key & Exposure",
+    "desc": "Bright and light tones dominate, minimal shadows, clear and pure",
+    "image": "../../../images/tones/T-01.webp"
+  },
+  {
+    "id": "T-02",
+    "name": "Mid-key",
+    "category": "key",
+    "category_name": "Key & Exposure",
+    "desc": "Balanced lighting and natural gradations, realistic and true-to-life",
+    "image": "../../../images/tones/T-02.webp"
+  },
+  {
+    "id": "T-03",
+    "name": "Low-key",
+    "category": "key",
+    "category_name": "Key & Exposure",
+    "desc": "Deep and dark tones dominate, selective highlights, enigmatic and moody",
+    "image": "../../../images/tones/T-03.webp"
+  },
+  {
+    "id": "T-04",
+    "name": "Soft Tone",
+    "category": "contrast",
+    "category_name": "Contrast & Transition",
+    "desc": "Gentle transitions, delicate contrast, tender and subtle",
+    "image": "../../../images/tones/T-04.webp"
+  },
+  {
+    "id": "T-05",
+    "name": "Hard Tone",
+    "category": "contrast",
+    "category_name": "Contrast & Transition",
+    "desc": "Crisp and firm contrast, sharp light transitions, punchy and bold",
+    "image": "../../../images/tones/T-05.webp"
+  },
+  {
+    "id": "T-06",
+    "name": "High Contrast",
+    "category": "contrast",
+    "category_name": "Contrast & Transition",
+    "desc": "Brilliant highlights and deep blacks, striking dramatic impact",
+    "image": "../../../images/tones/T-06.webp"
+  },
+  {
+    "id": "T-07",
+    "name": "Medium Contrast",
+    "category": "contrast",
+    "category_name": "Contrast & Transition",
+    "desc": "Moderate contrast, rich gray gradation, comfortable and balanced",
+    "image": "../../../images/tones/T-07.webp"
+  },
+  {
+    "id": "T-08",
+    "name": "Low Contrast",
+    "category": "contrast",
+    "category_name": "Contrast & Transition",
+    "desc": "Subtle contrast, expansive mid-tones, serene, calm, and grounded",
+    "image": "../../../images/tones/T-08.webp"
+  },
+  {
+    "id": "T-09",
+    "name": "Gray Tone",
+    "category": "atmosphere",
+    "category_name": "Atmosphere & Style",
+    "desc": "Centered in refined mid-grays, restrained, understated elegance",
+    "image": "../../../images/tones/T-09.webp"
+  },
+  {
+    "id": "T-10",
+    "name": "Muted / Hazy Tone",
+    "category": "atmosphere",
+    "category_name": "Atmosphere & Style",
+    "desc": "Atmospheric haze, gentle dissipation of detail, poetic and dreamy",
+    "image": "../../../images/tones/T-10.webp"
+  },
+  {
+    "id": "T-11",
+    "name": "Dramatic Tone",
+    "category": "atmosphere",
+    "category_name": "Atmosphere & Style",
+    "desc": "Dramatic interplay of dark and light, stage-lit focus, intense storytelling",
+    "image": "../../../images/tones/T-11.webp"
+  },
+  {
+    "id": "T-12",
+    "name": "Silhouette Tone",
+    "category": "atmosphere",
+    "category_name": "Atmosphere & Style",
+    "desc": "Strong backlight silhouettes the subject, stark contours, profound aura",
+    "image": "../../../images/tones/T-12.webp"
+  },
+  {
+    "id": "T-13",
+    "name": "Luminous / Clear Tone",
+    "category": "atmosphere",
+    "category_name": "Atmosphere & Style",
+    "desc": "Crystal-clear lighting, ultra-high transparency, vivid, crisp and fresh",
+    "image": "../../../images/tones/T-13.webp"
+  },
+  {
+    "id": "T-14",
+    "name": "Film Tone",
+    "category": "atmosphere",
+    "category_name": "Atmosphere & Style",
+    "desc": "Analogue film color science, organic grain, nostalgic cinematic warmth",
+    "image": "../../../images/tones/T-14.webp"
+  },
+  {
+    "id": "T-15",
+    "name": "Moody / Somber Tone",
+    "category": "atmosphere",
+    "category_name": "Atmosphere & Style",
+    "desc": "Low ambient luminosity, brooding mood, mysterious and introspective",
+    "image": "../../../images/tones/T-15.webp"
+  },
+  {
+    "id": "T-16",
+    "name": "Soft Gray Tone",
+    "category": "atmosphere",
+    "category_name": "Atmosphere & Style",
+    "desc": "Low saturation soft gray grading, gentle highlights, peaceful and graceful",
+    "image": "../../../images/tones/T-16.webp"
+  }
+]

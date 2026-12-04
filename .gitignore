@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Temporary and preview files
+_preview-chrome/
+temp/
+downloads/
+output/
+outputs/
+dist/
+*.zip
+*.tmp
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local workspace agent configuration
+.agents/
+.codex/
+.env
+.env.*
+!.env.example
+credentials.json
+cookies.json
+id_rsa
+id_ed25519
+*.pem
+
+# Custom library local directory configuration & cache
+*custom_library_config.json
+images/custom/
+*custom_assets.js
+*custom_assets.json
+.pytest_cache/
+node_modules/
+tmp/
+logs/
+*.log
