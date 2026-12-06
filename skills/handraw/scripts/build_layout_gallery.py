@@ -57,7 +57,7 @@ def gallery_html(layouts: list[dict[str, object]]) -> str:
 .gallery-title-bar{{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:0 0 2px}} .gallery-title-bar h1{{margin:0;font-size:26px;font-weight:800;color:#24211e;line-height:1.2}}
 .size-switcher{{display:inline-flex;align-items:center;gap:6px;background:#eee8df;padding:3px 6px;border-radius:8px;border:1px solid #dcd5ca;margin-left:auto}} .size-label{{font-size:12px;color:#786f65;font-weight:700;line-height:1;margin-left:2px}} .size-btn-group{{display:inline-flex;align-items:center;gap:3px}} .size-btn{{border:1px solid transparent;background:transparent;color:#514a43;font:inherit;font-size:12px;font-weight:750;padding:2px 8px;border-radius:5px;cursor:pointer}} .size-btn:hover{{color:#b74227;background:#ffffffa0}} .size-btn.is-active{{background:#b74227;color:#fff;border-color:#b74227}}
 .lead{{margin:8px 0 20px;color:#665f57}}
-.gallery{{--columns:4;--gap:18px;display:grid;grid-template-columns:repeat(var(--columns),minmax(0,1fr));gap:var(--gap);align-items:start}} .masonry-column{{display:flex;flex-direction:column;gap:var(--gap);min-width:0}}
+.gallery{{--columns:4;--gap:18px;display:grid;grid-template-columns:repeat(var(--columns),minmax(0,1fr));gap:var(--gap);align-items:start;overflow-anchor:none}} .masonry-column{{display:flex;flex-direction:column;gap:var(--gap);min-width:0}}
 .layout-card{{appearance:none;-webkit-appearance:none;display:block;box-sizing:border-box;position:relative;width:100%;height:auto;margin:0;padding:0;border:0;border-radius:12px;background:#fff;box-shadow:0 1px 5px #0002;overflow:hidden;cursor:zoom-in;text-align:left}} .layout-card:focus-visible,.filter:focus-visible,.copy:focus-visible,.close:focus-visible{{outline:3px solid #d67d4d;outline-offset:3px}}
 .layout-card img{{display:block;width:100%;height:auto;background:#ede8e1}} .layout-info{{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:10px 12px;background:#fffdf9}} .layout-id{{color:#b74227;font-weight:850;font-variant-numeric:tabular-nums;white-space:nowrap}} .layout-name{{overflow:hidden;color:#514a43;font-size:13px;text-overflow:ellipsis;white-space:nowrap}}
 @media(max-width:1100px){{.gallery{{--columns:3}}}} @media(max-width:720px){{main{{padding:16px 20px 20px}} .site-nav{{padding:10px 20px;flex-wrap:wrap;gap:8px}} .nav-right{{width:100%;margin-left:0}} .sub-nav{{padding:8px 20px;overflow-x:auto}} .gallery{{--columns:2;--gap:12px}}}} @media(max-width:420px){{.gallery{{--columns:1}}}}
@@ -90,16 +90,26 @@ function scheduleLayout(){{if(!layoutFrame)layoutFrame=requestAnimationFrame(arr
 function arrangeCards(){{
   layoutFrame=0;
   const focused=document.activeElement;
+  const prevY=window.scrollY;
+  const prevH=gallery.offsetHeight;
+  if(prevH>0)gallery.style.minHeight=prevH+'px';
   const count=Number(getComputedStyle(gallery).getPropertyValue('--columns'))||1;
   const gap=parseFloat(getComputedStyle(gallery).getPropertyValue('--gap'))||0;
+  const colW=Math.max(120,((gallery.clientWidth||1200)-gap*(count-1))/count);
+  const infoH=document.body.dataset.size==='1x'?28:40;
   const columns=Array.from({{length:count}},()=>{{const c=document.createElement('div');c.className='masonry-column';return c;}});
-  gallery.replaceChildren(...columns);
   const heights=Array(count).fill(0);
   cards.filter(card=>!card.hidden).forEach(card=>{{
     const index=heights.indexOf(Math.min(...heights));
     columns[index].append(card);
-    heights[index]+=card.getBoundingClientRect().height+gap;
+    const img=card.querySelector('img');
+    const nw=Number(img&&img.getAttribute('width'))||(img&&img.naturalWidth)||2;
+    const nh=Number(img&&img.getAttribute('height'))||(img&&img.naturalHeight)||3;
+    heights[index]+=(colW*(nh/nw))+infoH+gap;
   }});
+  gallery.replaceChildren(...columns);
+  gallery.style.minHeight='';
+  if(Math.abs(window.scrollY-prevY)>2)window.scrollTo(0,prevY);
   if(cards.includes(focused)&&!focused.hidden)focused.focus({{preventScroll:true}});
 }}
 function setCategory(cat){{
@@ -107,13 +117,11 @@ function setCategory(cat){{
   filters.forEach(b=>b.classList.toggle('is-active',b.dataset.category===cat));
   cards.forEach(c=>{{c.hidden=c.dataset.category!==cat;}});
   if(leadEl)leadEl.textContent=LEADS[cat]||'';
-  scheduleLayout();
+  arrangeCards();
 }}
-cards.forEach(card=>{{const img=card.querySelector('img');img.addEventListener('load',scheduleLayout);img.addEventListener('error',scheduleLayout);}});
 let lastWidth=-1;
-new ResizeObserver(entries=>{{const w=entries[0].contentRect.width;if(w!==lastWidth){{lastWidth=w;scheduleLayout();}}}}).observe(gallery);
+new ResizeObserver(entries=>{{const w=Math.round(entries[0].contentRect.width);if(w>0&&w!==lastWidth){{lastWidth=w;scheduleLayout();}}}}).observe(gallery);
 window.addEventListener('resize',scheduleLayout);
-if(document.fonts)document.fonts.ready.then(scheduleLayout);
 function setSize(size){{const s=['1x','2x'].includes(size)?size:'2x';document.body.dataset.size=s;localStorage.setItem('handraw_layout_size',s);sizeBtns.forEach(b=>b.classList.toggle('is-active',b.dataset.size===s));scheduleLayout();}}
 sizeBtns.forEach(b=>b.addEventListener('click',()=>setSize(b.dataset.size)));
 setSize(localStorage.getItem('handraw_layout_size')||'2x');

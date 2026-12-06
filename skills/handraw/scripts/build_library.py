@@ -188,30 +188,39 @@ let activeCard=null,layoutFrame=0;
 function scheduleLayout(){{if(!layoutFrame)layoutFrame=requestAnimationFrame(arrangeCards);}}
 function arrangeCards(){{
   layoutFrame=0;
+  const prevY=window.scrollY;
+  const prevH=gallery.offsetHeight;
+  if(prevH>0)gallery.style.minHeight=prevH+'px';
   groupGalleries.forEach(grid=>{{
     if(grid.closest('.style-group').hidden)return;
     const count=Number(getComputedStyle(grid).getPropertyValue('--columns'))||1;
     const gap=parseFloat(getComputedStyle(grid).getPropertyValue('--gap'))||0;
+    const colW=Math.max(80,((grid.clientWidth||1200)-gap*(count-1))/count);
     const all=[...(grid.dataset.arranged?grid._cards:grid.querySelectorAll('.style-card'))];
     if(!grid._cards){{grid._cards=all;grid.dataset.arranged='1';}}
     const columns=Array.from({{length:count}},()=>{{const c=document.createElement('div');c.className='masonry-column';return c;}});
-    grid.replaceChildren(...columns);
     const heights=Array(count).fill(0);
     all.forEach(card=>{{
       const i=heights.indexOf(Math.min(...heights));
       columns[i].append(card);
-      heights[i]+=card.getBoundingClientRect().height+gap;
+      const img=card.querySelector('img');
+      const nw=Number(img&&img.getAttribute('width'))||(img&&img.naturalWidth)||1;
+      const nh=Number(img&&img.getAttribute('height'))||(img&&img.naturalHeight)||1;
+      heights[i]+=(colW*(nh/nw))+64+gap;
     }});
+    grid.replaceChildren(...columns);
   }});
+  gallery.style.minHeight='';
+  if(Math.abs(window.scrollY-prevY)>2)window.scrollTo(0,prevY);
 }}
 function setCategory(group){{
   filters.forEach(b=>b.classList.toggle('is-active',b.dataset.group===group));
   gallery.classList.toggle('is-filtered',group!=='all');
   styleGroups.forEach(s=>{{s.hidden=group!=='all'&&s.dataset.group!==group;}});
-  scheduleLayout();
+  arrangeCards();
 }}
-cards.forEach(card=>{{const img=card.querySelector('img');img.addEventListener('load',scheduleLayout);img.addEventListener('error',scheduleLayout);}});
-new ResizeObserver(scheduleLayout).observe(gallery);
+let lastWidth=-1;
+new ResizeObserver(entries=>{{const w=Math.round(entries[0].contentRect.width);if(w>0&&w!==lastWidth){{lastWidth=w;scheduleLayout();}}}}).observe(gallery);
 window.addEventListener('resize',scheduleLayout);
 function openPreview(card){{
   activeCard=card;

@@ -42,14 +42,16 @@ def gallery_html(colors: list[dict[str, object]]) -> str:
         quote = html.escape(str(c["quote"]))
         prompt = html.escape(str(c["prompt"]))
         img = html.escape(str(c["image"]))
+        hex_code = html.escape(str(c.get("hex", "")))
         cards.append(
             f'<article class="color-card" data-id="{c["id"]}" data-category="{c["category"]}" '
             f'data-name="{name}" data-quote="{quote}" data-prompt="{prompt}" data-image="{img}">'
             f'<button class="card-thumb-btn" type="button" aria-label="Zoom {c["id"]} {name}">'
             f'<img src="{img}"{img_dim_attrs(str(c["image"]))} alt="{c["id"]} {name}" loading="lazy">'
             f'</button>'
+            f'<div class="color-swatch-bar" style="background:{hex_code}" title="{hex_code}"></div>'
             f'<div class="color-info">'
-            f'<div class="color-header"><span class="color-id">{c["id"]}</span><h3 class="color-name">{name}</h3></div>'
+            f'<div class="color-header"><span class="color-id">{c["id"]}</span><h3 class="color-name">{name}</h3><span class="color-hex">{hex_code}</span></div>'
             f'<p class="color-quote">{quote}</p>'
             f'<button class="copy-btn" type="button">Copy Prompt</button>'
             f'</div></article>'
@@ -72,7 +74,8 @@ def gallery_html(colors: list[dict[str, object]]) -> str:
 .gallery{{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px;align-items:start}}
 .color-card{{display:flex;flex-direction:column;box-sizing:border-box;border-radius:12px;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,0.06);overflow:hidden;transition:transform .15s,box-shadow .15s}} .color-card:hover{{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,0.1)}}
 .card-thumb-btn{{appearance:none;-webkit-appearance:none;display:block;width:100%;height:auto;flex-shrink:0;margin:0;padding:0;border:0;background:#ede8e1;cursor:zoom-in;overflow:hidden}} .card-thumb-btn img{{display:block;width:100%;height:auto;transition:transform .2s}} .card-thumb-btn:hover img{{transform:scale(1.02)}}
-.color-info{{display:flex;flex-direction:column;flex-grow:1;padding:12px 14px;background:#fffdf9}} .color-header{{display:flex;align-items:baseline;gap:8px;margin-bottom:4px}} .color-id{{color:#b74227;font-weight:850;font-size:14px;font-variant-numeric:tabular-nums}} .color-name{{margin:0;font-size:15px;font-weight:750;color:#24211e}} .color-quote{{margin:0 0 12px;font-size:12.5px;color:#7a7268;line-height:1.4;flex-grow:1}}
+.color-swatch-bar{{height:7px;width:100%;flex-shrink:0;box-shadow:inset 0 -1px 0 rgba(0,0,0,0.06)}}
+.color-info{{display:flex;flex-direction:column;flex-grow:1;padding:12px 14px;background:#fffdf9}} .color-header{{display:flex;align-items:baseline;gap:8px;margin-bottom:4px}} .color-id{{color:#b74227;font-weight:850;font-size:14px;font-variant-numeric:tabular-nums}} .color-name{{margin:0;font-size:15px;font-weight:750;color:#24211e}} .color-hex{{margin-left:auto;font:11.5px/1 ui-monospace,SFMono-Regular,Consolas,monospace;color:#8a8177}} .color-quote{{margin:0 0 12px;font-size:12.5px;color:#7a7268;line-height:1.4;flex-grow:1}}
 .copy-btn{{width:100%;padding:7px 0;border:1px solid #d0c8be;border-radius:7px;background:#fcfaf7;color:#453e37;font:inherit;font-size:13px;font-weight:650;cursor:pointer;transition:all .15s;text-align:center}} .copy-btn:hover{{border-color:#b74227;background:#b74227;color:#fff}} .copy-btn.copied{{border-color:#2a854a;background:#2a854a;color:#fff}}
 [data-size="1x"] .gallery{{grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:10px}} [data-size="1x"] .color-card{{border-radius:8px}} [data-size="1x"] .color-info{{padding:6px 8px}} [data-size="1x"] .color-id{{font-size:11px}} [data-size="1x"] .color-name{{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}} [data-size="1x"] .color-quote{{margin:0 0 6px;font-size:11px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}} [data-size="1x"] .copy-btn{{padding:4px 0;border-radius:5px;font-size:11px}}
 dialog{{width:min(94vw,900px);max-height:92vh;overflow-y:auto;box-sizing:border-box;padding:16px;border:0;border-radius:14px;background:#171513;color:#fff;box-shadow:0 20px 70px #0008}} dialog::backdrop{{background:#000b}} dialog img{{display:block;width:auto;height:auto;max-width:100%;max-height:75vh;margin:0 auto 12px;object-fit:contain;border-radius:8px}} .dialog-actions{{display:flex;align-items:center;gap:8px;flex-wrap:wrap}} .dialog-title{{margin:0;font-size:17px;font-weight:700}} .dialog-quote{{margin:4px 0 0;font-size:13px;color:#bbb}} .dialog-copy{{border:0;border-radius:7px;padding:8px 14px;background:#b74227;color:#fff;font:inherit;font-size:13.5px;font-weight:700;cursor:pointer;margin-left:auto}} .dialog-copy:hover{{background:#d64a27}} .dialog-close{{border:0;border-radius:7px;padding:8px 12px;background:#444;color:#fff;font:inherit;cursor:pointer}} [hidden]{{display:none!important}}

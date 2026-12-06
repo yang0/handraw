@@ -20,6 +20,10 @@
 
 ---
 
+<p align="center">
+  <img src="images/cover-hero.webp" width="820" alt="Handraw — 329 Styles, 187 Layouts, 36 Palettes">
+</p>
+
 AI can generate gorgeous images — the hard part is describing the exact art style in words.
 
 **Handraw** organizes **329 copyright-safe styles**, **187 ready-to-use layouts**, and **36 classic color palettes** into an interactive offline gallery for **Claude Code, OpenAI Codex, Cursor, Windsurf, and Antigravity**.
@@ -40,18 +44,21 @@ That's it. Your agent sets everything up and opens the interactive visual galler
 
 ---
 
-## How It Works (One Line → Four Worlds)
+## How It Works (Short Code → Wildly Different Worlds)
 
-Type a style code and your idea:
+Just pair a style code, layout, or theme color with any idea:
 
 ```text
-Style: FA-001, Color: C-01, Theme: A late-night independent bookshop in the rain, an orange tabby cat sitting beside the brass cash register
+FA-001 + C-01   · Tired commuter under a personal raincloud ("MONDAY FORECAST")
+FE-001 + IG-026 · Exploded woodblock diagram of a vintage brass espresso machine
+FF-003 + IP-002 · Needle-felted wool astronaut frog in a brass diving helmet
+FG-026 + SB-007 · Cyberpunk fisheye skater grinding a midnight Tokyo rail
 ```
 
-Swap just the 6-character code (`FA-001` → `FB-003` / `FF-001` / `FG-026`) — same theme, four completely different visual worlds:
+Four short codes. Four completely different mediums, layouts, and palettes:
 
 <p align="center">
-  <img src="images/demo-same-theme-4styles.webp" width="760" alt="Same theme rendered in 4 Handraw styles">
+  <img src="images/demo-4worlds-showcase.webp" width="760" alt="Four wildly different Handraw worlds across FA-001, FE-001, FF-003, and FG-026">
 </p>
 
 Don't even want to pick a code? Just describe your idea in plain English:
